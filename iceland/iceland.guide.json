@@ -3153,6 +3153,46 @@
           }
         }
       }
+    },
+    {
+      "id": "l76",
+      "title": {
+        "en": "Seltjörn"
+      },
+      "subtitle": {
+        "en": "Grindavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 27231837
+        },
+        "location": {
+          "lat": 63.944906,
+          "lon": -22.442348
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Seltjörn",
+            "natural": "water"
+          }
+        }
+      }
     }
   ],
   "extensions": {
