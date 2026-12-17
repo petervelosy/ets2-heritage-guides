@@ -3011,6 +3011,48 @@
           }
         }
       }
+    },
+    {
+      "id": "l74",
+      "title": {
+        "en": "Njarðvík Harbour",
+        "is": "Njarðvíkurhöfn"
+      },
+      "subtitle": {
+        "en": "Njarðvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 19845279
+        },
+        "location": {
+          "lat": 63.985725,
+          "lon": -22.539615
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "industrial": "port",
+            "landuse": "industrial",
+            "name": "Njarðvíkurhöfn"
+          }
+        }
+      }
     }
   ],
   "extensions": {
