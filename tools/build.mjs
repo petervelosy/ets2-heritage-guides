@@ -84,10 +84,11 @@ if (fs.existsSync(roadsTsv)) {
     return { class: cls, ...(/_link$/.test(t.highway ?? "") ? { ramp: 1 } : {}),
       ...(t.bridge && t.bridge !== "no" ? { brunnel: "bridge" } : t.tunnel && t.tunnel !== "no" ? { brunnel: "tunnel" } : {}) };
   };
-  // Douglas-Peucker to a metre or two, and six decimals: the line is drawn over the map's own roads at street scale,
-  // where 15 m put it beside them. A closed way (a roundabout) is simplified as two halves: with its ends on one
+  // Douglas-Peucker to about 30 cm, and six decimals: the line is drawn over the map's own roads at street scale, the
+  // same width, so it has to follow them exactly. 15 m put it beside them; 2 m turned a roundabout into an octagon
+  // off its circle. Every node kept would cost Romania a fifth more. A closed way (a roundabout) is simplified as two halves: with its ends on one
   // point, it had no line to measure from and came out as nothing.
-  function simplify(pts, tol = 0.00002) {
+  function simplify(pts, tol = 0.000003) {
     if (pts.length < 3) return pts;
     if (pts.length > 3 && pts[0][0] === pts[pts.length - 1][0] && pts[0][1] === pts[pts.length - 1][1]) {
       const h = Math.floor(pts.length / 2);
