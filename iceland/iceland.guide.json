@@ -77,6 +77,16 @@
           "lon": -21.932078
         }
       },
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Gebaude_isla.jpg",
+          "credit": "Ennfermitt / Wikimedia Commons",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Gebaude_isla.jpg",
+          "width": 960,
+          "height": 774
+        }
+      ],
       "content": {
         "en": []
       },
@@ -100,6 +110,11 @@
             "wikipedia": "is:Seðlabanki Íslands"
           },
           "top": 15
+        },
+        "photo": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Gebaude_isla.jpg",
+          "from": "wikidata",
+          "file": "File:Gebaude isla.jpg"
         }
       }
     },
@@ -166,6 +181,16 @@
           "lon": -21.926673
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Hallgrimskirkja_mai_2026.jpg/960px-Hallgrimskirkja_mai_2026.jpg",
+          "credit": "Steinninn / Wikimedia Commons",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Hallgrimskirkja_mai_2026.jpg",
+          "width": 960,
+          "height": 843
+        }
+      ],
       "content": {
         "en": []
       },
@@ -206,6 +231,11 @@
             "wikipedia:is": "Hallgrímskirkja (Reykjavík)"
           },
           "top": 10
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Hallgrimskirkja_mai_2026.jpg/960px-Hallgrimskirkja_mai_2026.jpg",
+          "from": "wikidata",
+          "file": "File:Hallgrimskirkja mai 2026.jpg"
         }
       }
     },
@@ -230,6 +260,16 @@
           "lon": -21.932806
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%2ADas_Opern-_und_Konzerthaus_in_Reykjavik._04.jpg/960px-%2ADas_Opern-_und_Konzerthaus_in_Reykjavik._04.jpg",
+          "credit": "Holger Uwe Schmitt / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:*Das_Opern-_und_Konzerthaus_in_Reykjavik._04.jpg",
+          "width": 960,
+          "height": 452
+        }
+      ],
       "content": {
         "en": []
       },
@@ -261,6 +301,11 @@
             "wikipedia": "is:Harpa (tónlistar- og ráðstefnuhús)"
           },
           "top": 43
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%2ADas_Opern-_und_Konzerthaus_in_Reykjavik._04.jpg/960px-%2ADas_Opern-_und_Konzerthaus_in_Reykjavik._04.jpg",
+          "from": "wikidata",
+          "file": "File:*Das Opern- und Konzerthaus in Reykjavik. 04.jpg"
         }
       }
     },
@@ -328,6 +373,16 @@
           "lon": -21.948576
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Reykjav%C3%ADk_Maritime_Museum%2C_2020.jpg/960px-Reykjav%C3%ADk_Maritime_Museum%2C_2020.jpg",
+          "credit": "Photographer: Mosbatho / Wikimedia Commons",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_Maritime_Museum,_2020.jpg",
+          "width": 960,
+          "height": 543
+        }
+      ],
       "content": {
         "en": []
       },
@@ -353,6 +408,11 @@
             "wikipedia": "is:Sjóminjasafnið í Reykjavík"
           },
           "top": 9
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Reykjav%C3%ADk_Maritime_Museum%2C_2020.jpg/960px-Reykjav%C3%ADk_Maritime_Museum%2C_2020.jpg",
+          "from": "wikidata",
+          "file": "File:Reykjavík Maritime Museum, 2020.jpg"
         }
       }
     },
@@ -376,6 +436,16 @@
           "lon": -21.951339
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/The_Saga_Museum.jpg/960px-The_Saga_Museum.jpg",
+          "credit": "Grásíða / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Saga_Museum.jpg",
+          "width": 960,
+          "height": 720
+        }
+      ],
       "content": {
         "en": []
       },
@@ -404,6 +474,11 @@
             "wikidata": "Q16335762"
           },
           "top": 10
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/The_Saga_Museum.jpg/960px-The_Saga_Museum.jpg",
+          "from": "wikidata",
+          "file": "File:The Saga Museum.jpg"
         }
       }
     },
@@ -428,6 +503,16 @@
           "lon": -21.922261
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Rocks_on_the_coast_in_Reykjav%C3%ADk.JPG/960px-Rocks_on_the_coast_in_Reykjav%C3%ADk.JPG",
+          "credit": "Jakec / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Rocks_on_the_coast_in_Reykjav%C3%ADk.JPG",
+          "width": 960,
+          "height": 640
+        }
+      ],
       "content": {
         "en": []
       },
@@ -459,6 +544,11 @@
             "wikipedia:en": "The Sun Voyager",
             "wikipedia:fr": "Le Voyageur du Soleil"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Rocks_on_the_coast_in_Reykjav%C3%ADk.JPG/960px-Rocks_on_the_coast_in_Reykjav%C3%ADk.JPG",
+          "from": "wikidata",
+          "file": "File:Rocks on the coast in Reykjavík.JPG"
         }
       }
     },
@@ -528,6 +618,16 @@
           "lon": -18.091969
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Akureyri_%284796166410%29.jpg/960px-Akureyri_%284796166410%29.jpg",
+          "credit": "JasonParis from Toronto, Canada / Wikimedia Commons",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Akureyri_(4796166410).jpg",
+          "width": 960,
+          "height": 1280
+        }
+      ],
       "content": {
         "en": []
       },
@@ -558,6 +658,11 @@
             "wikipedia:en": "en:Akureyri Art Museum"
           },
           "top": 10
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Akureyri_%284796166410%29.jpg/960px-Akureyri_%284796166410%29.jpg",
+          "from": "wikidata",
+          "file": "File:Akureyri (4796166410).jpg"
         }
       }
     },
@@ -582,6 +687,16 @@
           "lon": -18.091094
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Akureyrarkirkja_-_panoramio_%281%29.jpg/960px-Akureyrarkirkja_-_panoramio_%281%29.jpg",
+          "credit": "Jon Gretarsson / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Akureyrarkirkja_-_panoramio_(1).jpg",
+          "width": 960,
+          "height": 640
+        }
+      ],
       "content": {
         "en": []
       },
@@ -611,6 +726,11 @@
             "wikipedia": "is:Akureyrarkirkja"
           },
           "top": 10
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Akureyrarkirkja_-_panoramio_%281%29.jpg/960px-Akureyrarkirkja_-_panoramio_%281%29.jpg",
+          "from": "wikidata",
+          "file": "File:Akureyrarkirkja - panoramio (1).jpg"
         }
       }
     },
@@ -635,6 +755,16 @@
           "lon": -18.070802
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/AkureyriAirport.JPG/960px-AkureyriAirport.JPG",
+          "credit": "TommyBee / Wikimedia Commons",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:AkureyriAirport.JPG",
+          "width": 960,
+          "height": 640
+        }
+      ],
       "content": {
         "en": []
       },
@@ -667,6 +797,11 @@
             "wikipedia": "is:Akureyrarflugvöllur",
             "wikipedia:en": "Akureyri Airport"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/AkureyriAirport.JPG/960px-AkureyriAirport.JPG",
+          "from": "wikidata",
+          "file": "File:AkureyriAirport.JPG"
         }
       }
     },
@@ -1473,6 +1608,16 @@
           "lon": -21.922628
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Minnismerki_um_%C3%9Eorger%C3%B0i_br%C3%A1k_-_4.jpg/960px-Minnismerki_um_%C3%9Eorger%C3%B0i_br%C3%A1k_-_4.jpg",
+          "credit": "ArniGael / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Minnismerki_um_%C3%9Eorger%C3%B0i_br%C3%A1k_-_4.jpg",
+          "width": 960,
+          "height": 721
+        }
+      ],
       "content": {
         "en": []
       },
@@ -1497,6 +1642,11 @@
             "subject:wikidata": "Q97260129",
             "tourism": "artwork"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Minnismerki_um_%C3%9Eorger%C3%B0i_br%C3%A1k_-_4.jpg/960px-Minnismerki_um_%C3%9Eorger%C3%B0i_br%C3%A1k_-_4.jpg",
+          "from": "osm:image",
+          "file": "File:Minnismerki um Þorgerði brák - 4.jpg"
         }
       }
     },
@@ -1521,6 +1671,16 @@
           "lon": -14.401762
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2014-05-04_12-31-18_Iceland_-_Egilsst%C3%B6%C3%B0um_Fellabaer.jpg/960px-2014-05-04_12-31-18_Iceland_-_Egilsst%C3%B6%C3%B0um_Fellabaer.jpg",
+          "credit": "Hansueli Krapf / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2014-05-04_12-31-18_Iceland_-_Egilsst%C3%B6%C3%B0um_Fellabaer.jpg",
+          "width": 960,
+          "height": 540
+        }
+      ],
       "content": {
         "en": []
       },
@@ -1551,6 +1711,11 @@
             "wikidata": "Q974363",
             "wikipedia": "is:Egilsstaðaflugvöllur"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2014-05-04_12-31-18_Iceland_-_Egilsst%C3%B6%C3%B0um_Fellabaer.jpg/960px-2014-05-04_12-31-18_Iceland_-_Egilsst%C3%B6%C3%B0um_Fellabaer.jpg",
+          "from": "wikidata",
+          "file": "File:2014-05-04 12-31-18 Iceland - Egilsstöðum Fellabaer.jpg"
         }
       }
     },
@@ -1575,6 +1740,16 @@
           "lon": -21.697818
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Holmavik_airport_20230718.jpg/960px-Holmavik_airport_20230718.jpg",
+          "credit": "BIL / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Holmavik_airport_20230718.jpg",
+          "width": 960,
+          "height": 540
+        }
+      ],
       "content": {
         "en": []
       },
@@ -1599,6 +1774,11 @@
             "wikidata": "Q12693056",
             "wikipedia": "en:Hólmavík Airport"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Holmavik_airport_20230718.jpg/960px-Holmavik_airport_20230718.jpg",
+          "from": "wikidata",
+          "file": "File:Holmavik airport 20230718.jpg"
         }
       }
     },
@@ -1623,6 +1803,16 @@
           "lon": -17.342227
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/HusavikChurch.jpg/960px-HusavikChurch.jpg",
+          "credit": "Andreas Tille / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HusavikChurch.jpg",
+          "width": 960,
+          "height": 833
+        }
+      ],
       "content": {
         "en": []
       },
@@ -1650,6 +1840,11 @@
             "wikipedia": "is:Húsavíkurkirkja"
           },
           "top": 6
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/HusavikChurch.jpg/960px-HusavikChurch.jpg",
+          "from": "wikidata",
+          "file": "File:HusavikChurch.jpg"
         }
       }
     },
@@ -1719,6 +1914,16 @@
           "lon": -23.141058
         }
       },
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/%C3%8Dsafj%C3%B6r%C3%B0ur_12_June_2019_%28cropped%29.jpg",
+          "credit": "Sturlast~iswiki / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%C3%8Dsafj%C3%B6r%C3%B0ur_12_June_2019_(cropped).jpg",
+          "width": 960,
+          "height": 1266
+        }
+      ],
       "content": {
         "en": []
       },
@@ -1747,6 +1952,11 @@
             "operator:type": "public",
             "wikidata": "Q1433313"
           }
+        },
+        "photo": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/%C3%8Dsafj%C3%B6r%C3%B0ur_12_June_2019_%28cropped%29.jpg",
+          "from": "wikidata",
+          "file": "File:Ísafjörður 12 June 2019 (cropped).jpg"
         }
       }
     },
@@ -1771,6 +1981,16 @@
           "lon": -23.124354
         }
       },
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/%C3%8Dsafjar%C3%B0arkirkja_2014_%28cropped%29.jpg",
+          "credit": "Banja-Frans Mulder / Wikimedia Commons",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%C3%8Dsafjar%C3%B0arkirkja_2014_(cropped).jpg",
+          "width": 960,
+          "height": 720
+        }
+      ],
       "content": {
         "en": []
       },
@@ -1799,6 +2019,11 @@
             "wikipedia": "is:Ísafjarðarkirkja"
           },
           "top": 10
+        },
+        "photo": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/%C3%8Dsafjar%C3%B0arkirkja_2014_%28cropped%29.jpg",
+          "from": "wikidata",
+          "file": "File:Ísafjarðarkirkja 2014 (cropped).jpg"
         }
       }
     },
@@ -1869,6 +2094,16 @@
           "lon": -22.628518
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Airport_Hotel_Aurora_Star.jpg/960px-Airport_Hotel_Aurora_Star.jpg",
+          "credit": "OhanaUnited Talk page / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Airport_Hotel_Aurora_Star.jpg",
+          "width": 960,
+          "height": 540
+        }
+      ],
       "content": {
         "en": []
       },
@@ -1901,6 +2136,11 @@
             "wikidata": "Q111409576"
           },
           "top": 21
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Airport_Hotel_Aurora_Star.jpg/960px-Airport_Hotel_Aurora_Star.jpg",
+          "from": "wikidata",
+          "file": "File:Airport Hotel Aurora Star.jpg"
         }
       }
     },
@@ -1925,6 +2165,16 @@
           "lon": -22.609009
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/SSJ100_Keflavik_runways_%285160518757%29.jpg/960px-SSJ100_Keflavik_runways_%285160518757%29.jpg",
+          "credit": "SuperJet International / Wikimedia Commons",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:SSJ100_Keflavik_runways_(5160518757).jpg",
+          "width": 960,
+          "height": 620
+        }
+      ],
       "content": {
         "en": []
       },
@@ -1961,6 +2211,11 @@
             "wikidata": "Q139921",
             "wikipedia": "is:Keflavíkurflugvöllur"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/SSJ100_Keflavik_runways_%285160518757%29.jpg/960px-SSJ100_Keflavik_runways_%285160518757%29.jpg",
+          "from": "wikidata",
+          "file": "File:SSJ100 Keflavik runways (5160518757).jpg"
         }
       }
     },
@@ -2162,6 +2417,16 @@
           "lon": -23.713299
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/%C3%93lafsv%C3%ADk_-_Chiesa.JPG/960px-%C3%93lafsv%C3%ADk_-_Chiesa.JPG",
+          "credit": "Bultro / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%C3%93lafsv%C3%ADk_-_Chiesa.JPG",
+          "width": 960,
+          "height": 720
+        }
+      ],
       "content": {
         "en": []
       },
@@ -2186,6 +2451,11 @@
             "wikidata": "Q25591298"
           },
           "top": 10
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/%C3%93lafsv%C3%ADk_-_Chiesa.JPG/960px-%C3%93lafsv%C3%ADk_-_Chiesa.JPG",
+          "from": "wikidata",
+          "file": "File:Ólafsvík - Chiesa.JPG"
         }
       }
     },
@@ -2256,6 +2526,16 @@
           "lon": -21.004663
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bridge_over_%C3%96lfus%C3%A1_%28%C3%96lfus%C3%A1rbr%C3%BA%29%2C_Selfoss.jpg/960px-Bridge_over_%C3%96lfus%C3%A1_%28%C3%96lfus%C3%A1rbr%C3%BA%29%2C_Selfoss.jpg",
+          "credit": "Olga Ernst / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Bridge_over_%C3%96lfus%C3%A1_(%C3%96lfus%C3%A1rbr%C3%BA),_Selfoss.jpg",
+          "width": 960,
+          "height": 636
+        }
+      ],
       "content": {
         "en": []
       },
@@ -2279,6 +2559,11 @@
             "wikidata": "Q16420552",
             "wikipedia": "is:Ölfusárbrú"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bridge_over_%C3%96lfus%C3%A1_%28%C3%96lfus%C3%A1rbr%C3%BA%29%2C_Selfoss.jpg/960px-Bridge_over_%C3%96lfus%C3%A1_%28%C3%96lfus%C3%A1rbr%C3%BA%29%2C_Selfoss.jpg",
+          "from": "wikidata",
+          "file": "File:Bridge over Ölfusá (Ölfusárbrú), Selfoss.jpg"
         }
       }
     },
@@ -2527,6 +2812,16 @@
           "lon": -19.002905
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Vik%2C_Iceland_-_panoramio.jpg/960px-Vik%2C_Iceland_-_panoramio.jpg",
+          "credit": "Michal Gorski / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Vik,_Iceland_-_panoramio.jpg",
+          "width": 960,
+          "height": 640
+        }
+      ],
       "content": {
         "en": []
       },
@@ -2550,6 +2845,11 @@
             "wikidata": "Q60673785"
           },
           "top": 10
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Vik%2C_Iceland_-_panoramio.jpg/960px-Vik%2C_Iceland_-_panoramio.jpg",
+          "from": "wikidata",
+          "file": "File:Vik, Iceland - panoramio.jpg"
         }
       }
     },
@@ -2615,6 +2915,16 @@
           "lon": -21.11383
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Thingvellir.jpg/960px-Thingvellir.jpg",
+          "credit": "Andreas Tille / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Thingvellir.jpg",
+          "width": 960,
+          "height": 570
+        }
+      ],
       "content": {
         "en": []
       },
@@ -2651,6 +2961,11 @@
             "wikidata": "Q107370",
             "wikipedia": "is:Þingvellir"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Thingvellir.jpg/960px-Thingvellir.jpg",
+          "from": "wikidata",
+          "file": "File:Thingvellir.jpg"
         }
       }
     },
@@ -2675,6 +2990,16 @@
           "lon": -20.300773
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Strokkur_Geysir_%2814135319580%29_%28cropped%29.jpg/960px-Strokkur_Geysir_%2814135319580%29_%28cropped%29.jpg",
+          "credit": "Christoph Strässler from Oberdorf BL, Schweiz / Wikimedia Commons",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Strokkur_Geysir_(14135319580)_(cropped).jpg",
+          "width": 960,
+          "height": 1282
+        }
+      ],
       "content": {
         "en": []
       },
@@ -2703,6 +3028,11 @@
             "wikidata": "Q1128186",
             "wikipedia": "is:Strokkur (hver)"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Strokkur_Geysir_%2814135319580%29_%28cropped%29.jpg/960px-Strokkur_Geysir_%2814135319580%29_%28cropped%29.jpg",
+          "from": "wikidata",
+          "file": "File:Strokkur Geysir (14135319580) (cropped).jpg"
         }
       }
     },
@@ -2727,6 +3057,16 @@
           "lon": -20.119103
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/GullfossOverview.jpg/960px-GullfossOverview.jpg",
+          "credit": "Andreas Tille / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:GullfossOverview.jpg",
+          "width": 960,
+          "height": 626
+        }
+      ],
       "content": {
         "en": []
       },
@@ -2754,6 +3094,11 @@
             "wikidata": "Q38519",
             "wikipedia": "is:Gullfoss"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/GullfossOverview.jpg/960px-GullfossOverview.jpg",
+          "from": "wikidata",
+          "file": "File:GullfossOverview.jpg"
         }
       }
     },
@@ -2778,6 +3123,16 @@
           "lon": -19.988169
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Seljalandsfoss_-_panoramio_%287%29.jpg/960px-Seljalandsfoss_-_panoramio_%287%29.jpg",
+          "credit": "Zoran Kurelić Rabko / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Seljalandsfoss_-_panoramio_(7).jpg",
+          "width": 960,
+          "height": 577
+        }
+      ],
       "content": {
         "en": []
       },
@@ -2804,6 +3159,11 @@
             "wikidata": "Q777882",
             "wikipedia": "is:Seljalandsfoss"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Seljalandsfoss_-_panoramio_%287%29.jpg/960px-Seljalandsfoss_-_panoramio_%287%29.jpg",
+          "from": "wikidata",
+          "file": "File:Seljalandsfoss - panoramio (7).jpg"
         }
       }
     },
@@ -2828,6 +3188,16 @@
           "lon": -16.210971
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/J%C3%B6kuls%C3%A1rl%C3%B3n_%283587109332%29.jpg/960px-J%C3%B6kuls%C3%A1rl%C3%B3n_%283587109332%29.jpg",
+          "credit": "Ulrich Latzenhofer from Perchtoldsdorf, Österreich / Wikimedia Commons",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:J%C3%B6kuls%C3%A1rl%C3%B3n_(3587109332).jpg",
+          "width": 960,
+          "height": 519
+        }
+      ],
       "content": {
         "en": []
       },
@@ -2858,6 +3228,11 @@
             "wikidata": "Q511933",
             "wikipedia": "is:Jökulsárlón"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/J%C3%B6kuls%C3%A1rl%C3%B3n_%283587109332%29.jpg/960px-J%C3%B6kuls%C3%A1rl%C3%B3n_%283587109332%29.jpg",
+          "from": "wikidata",
+          "file": "File:Jökulsárlón (3587109332).jpg"
         }
       }
     },
@@ -2881,6 +3256,16 @@
           "lon": -17.550624
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Go%C3%B0afoss_Island.jpg/960px-Go%C3%B0afoss_Island.jpg",
+          "credit": "Superbass / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Go%C3%B0afoss_Island.jpg",
+          "width": 960,
+          "height": 640
+        }
+      ],
       "content": {
         "en": []
       },
@@ -2903,6 +3288,11 @@
             "wikidata": "Q1137629",
             "wikipedia": "is:Goðafoss"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Go%C3%B0afoss_Island.jpg/960px-Go%C3%B0afoss_Island.jpg",
+          "from": "wikidata",
+          "file": "File:Goðafoss Island.jpg"
         }
       }
     },
@@ -2927,6 +3317,16 @@
           "lon": -15.308125
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Stu%C3%B0lagil_2.png/960px-Stu%C3%B0lagil_2.png",
+          "credit": "ArniGael / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Stu%C3%B0lagil_2.png",
+          "width": 960,
+          "height": 640
+        }
+      ],
       "content": {
         "en": []
       },
@@ -2950,6 +3350,11 @@
             "website": "https://hiticeland.com/places_and_photos_from_iceland/stu%C3%B0lagil-canyon-in-j%C3%B6kla",
             "wikidata": "Q97260351"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Stu%C3%B0lagil_2.png/960px-Stu%C3%B0lagil_2.png",
+          "from": "wikidata",
+          "file": "File:Stuðlagil 2.png"
         }
       }
     },
@@ -3060,6 +3465,16 @@
           "lon": -22.445918
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Blue_Lagoon_2012-08-23_%284%29.JPG/960px-Blue_Lagoon_2012-08-23_%284%29.JPG",
+          "credit": "Bloody-libu / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Blue_Lagoon_2012-08-23_(4).JPG",
+          "width": 960,
+          "height": 720
+        }
+      ],
       "content": {
         "en": []
       },
@@ -3095,6 +3510,11 @@
             "wikidata": "Q886946",
             "wikipedia": "en:Blue Lagoon (geothermal spa)"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Blue_Lagoon_2012-08-23_%284%29.JPG/960px-Blue_Lagoon_2012-08-23_%284%29.JPG",
+          "from": "wikidata",
+          "file": "File:Blue Lagoon 2012-08-23 (4).JPG"
         }
       }
     },
@@ -3158,6 +3578,16 @@
           "lon": -19.032672
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Reynisfjara_beach%2C_Reynisfjall_mountain%2C_Reynisdrangar_sea_stacks_Og_H%C3%A1lsanefshellir%2C_V%C3%ADk_%C3%AD_M%C3%BDrdal%2C_Su%C3%B0urland.jpg/960px-Reynisfjara_beach%2C_Reynisfjall_mountain%2C_Reynisdrangar_sea_stacks_Og_H%C3%A1lsanefshellir%2C_V%C3%ADk_%C3%AD_M%C3%BDrdal%2C_Su%C3%B0urland.jpg",
+          "credit": "JavierOlivares / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Reynisfjara_beach,_Reynisfjall_mountain,_Reynisdrangar_sea_stacks_Og_H%C3%A1lsanefshellir,_V%C3%ADk_%C3%AD_M%C3%BDrdal,_Su%C3%B0urland.jpg",
+          "width": 960,
+          "height": 409
+        }
+      ],
       "content": {
         "en": []
       },
@@ -3179,6 +3609,11 @@
             "wikidata": "Q16424328",
             "wikipedia": "is:Reynisfjall"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Reynisfjara_beach%2C_Reynisfjall_mountain%2C_Reynisdrangar_sea_stacks_Og_H%C3%A1lsanefshellir%2C_V%C3%ADk_%C3%AD_M%C3%BDrdal%2C_Su%C3%B0urland.jpg/960px-Reynisfjara_beach%2C_Reynisfjall_mountain%2C_Reynisdrangar_sea_stacks_Og_H%C3%A1lsanefshellir%2C_V%C3%ADk_%C3%AD_M%C3%BDrdal%2C_Su%C3%B0urland.jpg",
+          "from": "wikidata",
+          "file": "File:Reynisfjara beach, Reynisfjall mountain, Reynisdrangar sea stacks Og Hálsanefshellir, Vík í Mýrdal, Suðurland.jpg"
         }
       }
     },
@@ -3202,6 +3637,16 @@
           "lon": -23.307478
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kirkjufell_Mountain%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2853758051713%29.jpg/960px-Kirkjufell_Mountain%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2853758051713%29.jpg",
+          "credit": "Mustang Joe / Wikimedia Commons",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kirkjufell_Mountain,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(53758051713).jpg",
+          "width": 960,
+          "height": 641
+        }
+      ],
       "content": {
         "en": []
       },
@@ -3225,6 +3670,11 @@
             "wikimedia_commons": "File:Kirkjufell Mountain, Grundarfjörður, Iceland (53758051713).jpg",
             "wikipedia": "is:Kirkjufell"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kirkjufell_Mountain%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2853758051713%29.jpg/960px-Kirkjufell_Mountain%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2853758051713%29.jpg",
+          "from": "osm:wikimedia_commons",
+          "file": "File:Kirkjufell Mountain, Grundarfjörður, Iceland (53758051713).jpg"
         }
       }
     },
@@ -3376,6 +3826,16 @@
           "lon": -14.010603
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/The_Blue_Church_in_Sey%C3%B0isfj%C3%B6r%C3%B0ur%2C_Iceland_%2848359468331%29.jpg/960px-The_Blue_Church_in_Sey%C3%B0isfj%C3%B6r%C3%B0ur%2C_Iceland_%2848359468331%29.jpg",
+          "credit": "Mustang Joe / Wikimedia Commons",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Blue_Church_in_Sey%C3%B0isfj%C3%B6r%C3%B0ur,_Iceland_(48359468331).jpg",
+          "width": 960,
+          "height": 1438
+        }
+      ],
       "content": {
         "en": []
       },
@@ -3402,6 +3862,11 @@
             "wikimedia_commons": "Category:Seyðisfjarðarkirkja"
           },
           "top": 10
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/The_Blue_Church_in_Sey%C3%B0isfj%C3%B6r%C3%B0ur%2C_Iceland_%2848359468331%29.jpg/960px-The_Blue_Church_in_Sey%C3%B0isfj%C3%B6r%C3%B0ur%2C_Iceland_%2848359468331%29.jpg",
+          "from": "wikidata",
+          "file": "File:The Blue Church in Seyðisfjörður, Iceland (48359468331).jpg"
         }
       }
     },
@@ -3426,6 +3891,16 @@
           "lon": -21.892469
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Borgarfjar%C3%B0arbr%C3%BA_2024_%28cropped%29.jpg/960px-Borgarfjar%C3%B0arbr%C3%BA_2024_%28cropped%29.jpg",
+          "credit": "Steinninn / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Borgarfjar%C3%B0arbr%C3%BA_2024_(cropped).jpg",
+          "width": 960,
+          "height": 577
+        }
+      ],
       "content": {
         "en": []
       },
@@ -3448,6 +3923,11 @@
             "wikidata": "Q4945015",
             "wikipedia": "is:Borgarfjarðarbrúin"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Borgarfjar%C3%B0arbr%C3%BA_2024_%28cropped%29.jpg/960px-Borgarfjar%C3%B0arbr%C3%BA_2024_%28cropped%29.jpg",
+          "from": "wikidata",
+          "file": "File:Borgarfjarðarbrú 2024 (cropped).jpg"
         }
       }
     }

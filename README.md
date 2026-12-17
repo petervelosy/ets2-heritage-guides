@@ -20,6 +20,14 @@ What you can change by hand:
 
 A rebuild keeps whatever was written into a station by hand, except the fields the build makes itself: `title`, `subtitle`, `anchor`, `sources`, `extensions`. Titles and places therefore belong in `landmarks.tsv`.
 
+### Photos
+
+A landmark with no picture of its own gets one from Wikimedia Commons when it is built: the first of its OpenStreetMap `image` (a Commons file), its `wikimedia_commons` file, its Wikidata image (P18), or the picture of its Wikipedia article (from the `wikipedia` tag, else the Wikidata item's article in the guide's languages). The build writes it as the station's `images`, a 960 px Commons thumbnail with its author, licence and file page, and notes it in `extensions.photo`. The app shows it on the landmark's card where Basilical Heritage has no photo of its own.
+
+A rebuild picks the photo again, so a better one on Wikidata or Commons replaces it. To choose a photo yourself, write it into `images` with a different `url`, or add a second one: a rebuild then leaves the station's `images` alone. To have none, set `"images": []`.
+
+The build caches what it asked Wikidata, Wikipedia and Commons in `.cache/photos.json` (not committed). Delete the file to ask again.
+
 ## Building a guide
 
 Needs Node 18+ and [osmium-tool](https://osmcode.org/osmium-tool/), plus a [Geofabrik](https://download.geofabrik.de/europe.html) extract of the country:

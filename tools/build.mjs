@@ -16,12 +16,18 @@
 // Every landmark carries its OSM tags in `extensions.osm.tags`, so the app can say what it is. What was written into a
 // station by hand on GitHub (its text, links, pictures: any field this script does not make) is kept on a rebuild.
 //
+// A landmark with no picture written in by hand gets one from Wikimedia Commons (tools/photos.mjs): its OSM `image` or
+// `wikimedia_commons`, its Wikidata image, or its Wikipedia article's. The build marks the picture it chose in
+// `extensions.photo`, and a rebuild replaces only that one: a picture written in by hand (a different url, or more
+// than one) stays.
+//
 // Needs osmium (osmium-tool) on the PATH, and the network for the Heritage index (only to count which landmarks are
-// heritage sites on the map already).
+// heritage sites on the map already) and for Wikidata, Wikipedia and Commons.
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import { resolvePhotos } from "./photos.mjs";
 
 const [country, pbf] = process.argv.slice(2);
 if (!country || !pbf) { console.error("usage: node tools/build.mjs <country folder> <country.osm.pbf>"); process.exit(1); }
@@ -255,6 +261,29 @@ for (const r of rows) {
     extensions: { osm: { tags, ...(top !== undefined ? { top } : {}) } },
   });
 }
+
+// The pictures. One the build chose last time (`extensions.photo` names its url) is chosen again, so a better one on
+// Wikidata or Commons replaces it; one written in by hand stays as it is.
+const madeBefore = id => {
+  const p = previous?.stations?.find(s => s.id === id);
+  return p?.extensions?.photo?.url && p.images?.length === 1 && p.images[0]?.url === p.extensions.photo.url;
+};
+for (const s of stations) if (madeBefore(s.id)) delete s.images;
+const wanting = stations.filter(s => s.images === undefined);
+const photos = await resolvePhotos(wanting.map(s => ({ id: s.id, tags: s.extensions.osm.tags, wikidata: s.extensions.osm.tags.wikidata ?? s.anchor.wikidata })),
+  { languages: ["en", L], cacheFile: path.resolve(dir, "..", ".cache", "photos.json") });
+const photoFrom = {};
+for (const [i, s] of stations.entries()) {
+  const p = photos.get(s.id);
+  if (!p) continue;
+  photoFrom[p.from] = (photoFrom[p.from] ?? 0) + 1;
+  const { id, title, subtitle, anchor, images, extensions, ...rest } = s;
+  stations[i] = { id, title, subtitle, anchor, images: [p.image], ...rest, extensions: { ...extensions, photo: { url: p.image.url, from: p.from, file: p.file } } };
+}
+const handSet = stations.length - wanting.length;
+const noPhoto = stations.filter(s => s.images === undefined);
+console.log(`Photos: ${photos.size} from Commons (${Object.entries(photoFrom).map(([k, v]) => `${k} ${v}`).join(", ") || "none"}), ${handSet} set by hand, ${noPhoto.length} with none`);
+if (noPhoto.length) console.log(`  none: ${noPhoto.map(s => `${s.id} ${s.title.en}`).join("; ")}`);
 
 const lats = stations.map(s => s.anchor.location.lat), lons = stations.map(s => s.anchor.location.lon);
 const bbox = [Math.min(...lons), Math.min(...lats), Math.max(...lons), Math.max(...lats)].map(v => Math.round(v * 100) / 100);
