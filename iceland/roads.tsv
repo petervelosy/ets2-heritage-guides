@@ -13,6 +13,8 @@ ref	from	to
 1	Hvolsvöllur	Selfoss
 1	Selfoss	Reykjavík
 41	Reykjavík	Keflavík
+43	63.9626,-22.4202	63.8823,-22.4216
+49	64.1252,-21.8490	64.1246,-21.7895
 35	Selfoss	64.3127,-20.3008
 35	64.3127,-20.3008	64.3273,-20.1191
 38	Hveragerði	Þorlákshöfn
@@ -82,3 +84,4 @@ way/241706554
 way/1495957131		
 way/680106486		
 way/1495957130		
+way/1253609859		

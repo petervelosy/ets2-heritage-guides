@@ -171,7 +171,9 @@ if (fs.existsSync(roadsTsv)) {
     const at = v => /^-?\d+(\.\d+)?,-?\d+(\.\d+)?$/.test(v) ? v.split(",").map(Number).reverse() : towns.get(strip(v))?.c;
     const A = at(s.from), B = at(s.to);
     if (!A || !B) throw new Error(`roads.tsv: no place called ${!A ? s.from : s.to} in the extract`);
-    const reach = km(A, B) * 1.2 + 8;   // an ellipse with the two places as its foci
+    // An ellipse with the two places as its foci, with room for the road's bends: 8 km over a country, less on a
+    // stretch across a town, where 8 km took Route 49 on along Hringbraut past Route 41, its end (17 December 2026).
+    const reach = km(A, B) * 1.2 + Math.min(8, 0.3 + km(A, B) * 0.25);
     let length = 0;
     for (const line of roadLines) {
       if (!line.includes(`"${s.ref}`)) continue;   // cheap test before parsing
