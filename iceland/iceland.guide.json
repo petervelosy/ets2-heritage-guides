@@ -2954,62 +2954,6 @@
       }
     },
     {
-      "id": "l72",
-      "title": {
-        "en": "Lagoon Spa (Sky Lagoon)",
-        "is": "Sky Lagoon"
-      },
-      "subtitle": {
-        "en": "Kópavogur"
-      },
-      "anchor": {
-        "type": "osm",
-        "osm": {
-          "type": "node",
-          "id": 8685848380
-        },
-        "wikidata": "Q108179001",
-        "location": {
-          "lat": 64.116465,
-          "lon": -21.946435
-        }
-      },
-      "content": {
-        "en": []
-      },
-      "sources": [
-        {
-          "id": "wiki",
-          "title": "Euro Truck Simulator 2 - Iceland",
-          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
-          "publisher": "Truck Simulator Wiki",
-          "license": "CC-BY-SA-3.0"
-        }
-      ],
-      "extensions": {
-        "osm": {
-          "tags": {
-            "access": "customers",
-            "amenity": "public_bath",
-            "bath:open_air": "yes",
-            "bath:type": "thermal",
-            "fee": "yes",
-            "name": "Sky Lagoon",
-            "name:en": "Sky Lagoon",
-            "name:ja": "スカイラグーン",
-            "name:zh-Hans": "天空之湖",
-            "name:zh-Hant": "天空之湖",
-            "opening_hours": "Mo-Th 13:00-20:00; Fr 13:00-21:00; Sa 10:00-21:00",
-            "tourism": "attraction",
-            "website": "https://www.skylagoon.com/",
-            "wikidata": "Q108179001",
-            "wikipedia": "en:Sky Lagoon"
-          },
-          "top": 10
-        }
-      }
-    },
-    {
       "id": "l73",
       "title": {
         "en": "Keflavík Airport fuel storage facility"
