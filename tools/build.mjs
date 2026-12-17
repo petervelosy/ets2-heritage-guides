@@ -76,6 +76,14 @@ if (fs.existsSync(roadsTsv)) {
   const roadLines = fs.readFileSync(path.join(tmp, "roads.geojsonseq"), "utf8").split("\n").filter(Boolean);
   const km = (a, b) => { const r = Math.PI / 180; return 6371 * Math.hypot((b[0] - a[0]) * r * Math.cos((a[1] + b[1]) / 2 * r), (b[1] - a[1]) * r); };
   const refsOf = t => (t.ref ?? "").split(/[;,]/).map(x => x.replace(/\s+/g, "")).filter(Boolean);
+  // The road's class as the basemap (OpenMapTiles) has it, so the app can draw it at the width the map draws it:
+  // `class`, `ramp` for a slip road, `brunnel` for a bridge or a tunnel.
+  const kind = t => {
+    const h = (t.highway ?? "").replace(/_link$/, "");
+    const cls = ["motorway", "trunk", "primary", "secondary", "tertiary"].includes(h) ? h : "minor";
+    return { class: cls, ...(/_link$/.test(t.highway ?? "") ? { ramp: 1 } : {}),
+      ...(t.bridge && t.bridge !== "no" ? { brunnel: "bridge" } : t.tunnel && t.tunnel !== "no" ? { brunnel: "tunnel" } : {}) };
+  };
   // Douglas-Peucker to ~15 m, and six decimals: the line is drawn at country to town scale.
   function simplify(pts, tol = 0.00015) {
     if (pts.length < 3) return pts;
@@ -103,7 +111,7 @@ if (fs.existsSync(roadsTsv)) {
       const c = f.geometry.coordinates, mid = c[Math.floor(c.length / 2)];
       if (km(mid, A) + km(mid, B) > reach) continue;
       for (let i = 1; i < c.length; i++) length += km(c[i - 1], c[i]);
-      roadWays.set(f.properties["@id"], { type: "Feature", properties: { ref: s.ref, way: String(f.properties["@id"]) },
+      roadWays.set(f.properties["@id"], { type: "Feature", properties: { ref: s.ref, way: String(f.properties["@id"]), ...kind(f.properties) },
         geometry: { type: "LineString", coordinates: simplify(c).map(p => p.map(round)) } });
     }
     report.push(`${s.ref} ${s.from}–${s.to}: ${Math.round(length)} km${length < km(A, B) * 0.8 ? "  <-- shorter than the straight line: check the number" : ""}`);
@@ -116,7 +124,7 @@ if (fs.existsSync(roadsTsv)) {
       const f = JSON.parse(line), id = f.properties["@id"];
       if (!namedWays.includes(`way/${id}`)) continue;
       got.add(`way/${id}`);
-      roadWays.set(id, { type: "Feature", properties: { ref: f.properties.ref ?? f.properties.name ?? "", way: String(id) },
+      roadWays.set(id, { type: "Feature", properties: { ref: f.properties.ref ?? f.properties.name ?? "", way: String(id), ...kind(f.properties) },
         geometry: { type: "LineString", coordinates: simplify(f.geometry.coordinates).map(p => p.map(round)) } });
     }
     const missing = namedWays.filter(w => !got.has(w));
