@@ -84,9 +84,15 @@ if (fs.existsSync(roadsTsv)) {
     return { class: cls, ...(/_link$/.test(t.highway ?? "") ? { ramp: 1 } : {}),
       ...(t.bridge && t.bridge !== "no" ? { brunnel: "bridge" } : t.tunnel && t.tunnel !== "no" ? { brunnel: "tunnel" } : {}) };
   };
-  // Douglas-Peucker to ~15 m, and six decimals: the line is drawn at country to town scale.
-  function simplify(pts, tol = 0.00015) {
+  // Douglas-Peucker to a metre or two, and six decimals: the line is drawn over the map's own roads at street scale,
+  // where 15 m put it beside them. A closed way (a roundabout) is simplified as two halves: with its ends on one
+  // point, it had no line to measure from and came out as nothing.
+  function simplify(pts, tol = 0.00002) {
     if (pts.length < 3) return pts;
+    if (pts.length > 3 && pts[0][0] === pts[pts.length - 1][0] && pts[0][1] === pts[pts.length - 1][1]) {
+      const h = Math.floor(pts.length / 2);
+      return [...simplify(pts.slice(0, h + 1), tol).slice(0, -1), ...simplify(pts.slice(h), tol)];
+    }
     const [a, b] = [pts[0], pts[pts.length - 1]]; let best = -1, at = 0;
     for (let i = 1; i < pts.length - 1; i++) {
       const p = pts[i], dx = b[0] - a[0], dy = b[1] - a[1], l = Math.hypot(dx, dy) || 1e-12;
