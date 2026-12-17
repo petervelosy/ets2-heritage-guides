@@ -102,7 +102,8 @@
             "religion": "christian",
             "wikidata": "Q18538764",
             "wikipedia": "ro:Biserica Înălțarea Domnului din Bacău"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -401,7 +402,8 @@
             "wheelchair": "no",
             "wikidata": "Q390275",
             "wikipedia": "en:Bran Castle"
-          }
+          },
+          "top": 50
         }
       }
     },
@@ -584,7 +586,8 @@
             "ref:RO:lmi": "CT-II-m-A-02874",
             "religion": "muslim",
             "start_date": "1756"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -920,7 +923,8 @@
             "denomination": "orthodox",
             "name": "Biserica Intrarea în Biserică a Maicii Domnului",
             "religion": "christian"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -964,7 +968,8 @@
             "denomination": "orthodox",
             "name": "Biserica Nașterea Maicii Domnului",
             "religion": "christian"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1382,7 +1387,8 @@
             "internet_access": "no",
             "name": "Biserica „Sfânta Cuvioasă Parascheva\"",
             "religion": "christian"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1695,7 +1701,8 @@
             "public_transport": "stop_position",
             "railway": "tram_stop",
             "tram": "yes"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1740,7 +1747,8 @@
             "name": "Biserica Sfânta Maria",
             "religion": "christian",
             "start_date": "2005"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1781,7 +1789,8 @@
           "tags": {
             "name": "Muzeul Marinei Mangalia",
             "tourism": "museum"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1909,7 +1918,8 @@
           "tags": {
             "name": "Slava Mobila",
             "shop": "yes"
-          }
+          },
+          "top": 6
         }
       }
     },
@@ -2078,7 +2088,8 @@
             "amenity": "police",
             "building": "yes",
             "name": "Vama Pitești"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2216,7 +2227,8 @@
             "denomination": "orthodox",
             "name": "Catedrala Adormirii Maicii Domnului",
             "religion": "christian"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2260,7 +2272,8 @@
             "denomination": "lutheran",
             "name": "Biserica evanghelică C.A.",
             "religion": "christian"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2348,7 +2361,8 @@
             "religion": "christian",
             "wikidata": "Q12721838",
             "wikipedia": "ro:Biserica Maria Zăpezii din Reșița"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2532,7 +2546,8 @@
             "building": "yes",
             "name": "Universitatea Sapientia",
             "website": "https://ms.sapientia.ro/"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2666,7 +2681,8 @@
             "phone": "0365430988",
             "tourism": "hotel",
             "website": "https://www.arenahotel.ro/"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2893,7 +2909,8 @@
             "website": "https://www.mariaradna.com/",
             "wikidata": "Q20743936",
             "wikipedia": "ro:Mănăstirea Maria Radna"
-          }
+          },
+          "top": 10
         }
       }
     }

@@ -98,7 +98,8 @@
             "name": "Seðlabanki Íslands",
             "wikidata": "Q1195916",
             "wikipedia": "is:Seðlabanki Íslands"
-          }
+          },
+          "top": 15
         }
       }
     },
@@ -140,7 +141,8 @@
             "ref:HNITNUM": "10009285",
             "roof:colour": "white",
             "start_date": "1988"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -202,7 +204,8 @@
             "wikidata": "Q271466",
             "wikipedia": "en:Hallgrímskirkja",
             "wikipedia:is": "Hallgrímskirkja (Reykjavík)"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -256,7 +259,8 @@
             "wikidata": "Q1783706",
             "wikimedia_commons": "Category:Harpa (concert hall)",
             "wikipedia": "is:Harpa (tónlistar- og ráðstefnuhús)"
-          }
+          },
+          "top": 43
         }
       }
     },
@@ -347,7 +351,8 @@
             "website": "https://borgarsogusafn.is/",
             "wikidata": "Q7929434",
             "wikipedia": "is:Sjóminjasafnið í Reykjavík"
-          }
+          },
+          "top": 9
         }
       }
     },
@@ -397,7 +402,8 @@
             "tourism": "museum",
             "website": "https://sagamuseum.is/",
             "wikidata": "Q16335762"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -496,7 +502,8 @@
             "building:levels": "4",
             "roof:colour": "#A8A8A8",
             "start_date": "2008"
-          }
+          },
+          "top": 12
         }
       }
     },
@@ -549,7 +556,8 @@
             "wikidata": "Q1629739",
             "wikipedia": "is:Listasafnið á Akureyri",
             "wikipedia:en": "en:Akureyri Art Museum"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -601,7 +609,8 @@
             "wheelchair": "yes",
             "wikidata": "Q2301279",
             "wikipedia": "is:Akureyrarkirkja"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -698,7 +707,8 @@
           "tags": {
             "amenity": "theatre",
             "name": "Leikfélag Akureyrar"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -740,7 +750,8 @@
             "office": "travel_agent",
             "opening_hours": "Mo-Su 10:00-14:00",
             "shop": "travel_agency"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -781,7 +792,8 @@
           "tags": {
             "building": "apartments",
             "start_date": "2024"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -865,7 +877,8 @@
           "tags": {
             "building": "apartments",
             "start_date": "1930"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -905,7 +918,8 @@
           "tags": {
             "building": "yes",
             "start_date": "1900"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -945,7 +959,8 @@
           "tags": {
             "building": "yes",
             "start_date": "1909"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -991,7 +1006,8 @@
             "start_date": "2009",
             "toilets:wheelchair": "yes",
             "wheelchair": "yes"
-          }
+          },
+          "top": 12
         }
       }
     },
@@ -1038,7 +1054,8 @@
             "tourism": "hotel",
             "website": "https://www.keahotels.is/Hotel-Kea",
             "wheelchair": "yes"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1079,7 +1096,8 @@
           "tags": {
             "building": "yes",
             "start_date": "1922"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1119,7 +1137,8 @@
           "tags": {
             "building": "yes",
             "start_date": "1996"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1159,7 +1178,8 @@
           "tags": {
             "building": "yes",
             "start_date": "1907"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1200,7 +1220,8 @@
           "tags": {
             "building": "yes",
             "start_date": "1937"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1243,7 +1264,8 @@
             "leisure": "sailing_club",
             "name": "Siglingaklúbburinn Nökkvi",
             "sport": "sailing"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1334,7 +1356,8 @@
             "opening_hours": "Mo-Th 05:50-21:30; Fr 05:50-19:30; Sa 09:00-15:30; Su 14:00-17:30",
             "phone": "+354 461 4444",
             "website": "https://www.worldclass.is"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1382,7 +1405,8 @@
             "religion": "christian",
             "start_date": "1993-05-01",
             "wheelchair": "yes"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1424,7 +1448,8 @@
             "amenity": "hospital",
             "healthcare": "hospital",
             "name": "HSN Blönduós"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1623,7 +1648,8 @@
             "wheelchair": "no",
             "wikidata": "Q16429000",
             "wikipedia": "is:Húsavíkurkirkja"
-          }
+          },
+          "top": 6
         }
       }
     },
@@ -1771,7 +1797,8 @@
             "start_date": "1993",
             "wikidata": "Q4203742",
             "wikipedia": "is:Ísafjarðarkirkja"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1816,7 +1843,8 @@
             "name": "Sjúkrahúsið og heilsugæslan á Ísafirði",
             "operator": "Heilbrigðisstofnun Vestfjarða",
             "operator:type": "public"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -1871,7 +1899,8 @@
             "website": "https://hotelairport.is/",
             "wheelchair": "yes",
             "wikidata": "Q111409576"
-          }
+          },
+          "top": 21
         }
       }
     },
@@ -2067,7 +2096,8 @@
           "tags": {
             "building": "yes",
             "name": "Félagsheimili Klif"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2106,7 +2136,8 @@
         "osm": {
           "tags": {
             "building": "yes"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2153,7 +2184,8 @@
             "religion": "christian",
             "website": "https://www.kirkjanokkar.is/",
             "wikidata": "Q25591298"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2198,7 +2230,8 @@
             "internet_access": "wlan",
             "name": "Hotel Selfoss",
             "tourism": "hotel"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2292,7 +2325,8 @@
             "religion": "christian",
             "start_date": "1957",
             "wikidata": "Q16425161"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2336,7 +2370,8 @@
             "name": "Mjólkurbúið",
             "name:en": "The Old Dairy",
             "outdoor_seating": "yes"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2375,7 +2410,8 @@
         "osm": {
           "tags": {
             "building": "yes"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2419,7 +2455,8 @@
             "name": "Þórshafnarkirkja",
             "ref:HNITNUM": "10006229",
             "religion": "christian"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2464,7 +2501,8 @@
             "name": "Reykjahlíðarkirkja",
             "ref:HNITNUM": "10052741",
             "religion": "christian"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2510,7 +2548,8 @@
             "name": "Víkurkirkja",
             "religion": "christian",
             "wikidata": "Q60673785"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -2965,7 +3004,8 @@
             "website": "https://www.skylagoon.com/",
             "wikidata": "Q108179001",
             "wikipedia": "en:Sky Lagoon"
-          }
+          },
+          "top": 10
         }
       }
     },
@@ -3008,7 +3048,8 @@
             "man_made": "fuel_pump",
             "ref:HNITNUM": "10000201",
             "start_date": "1986"
-          }
+          },
+          "top": 3
         }
       }
     },

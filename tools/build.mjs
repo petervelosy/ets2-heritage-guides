@@ -51,6 +51,68 @@ for (const line of fs.readFileSync(path.join(tmp, "sel.geojsonseq"), "utf8").spl
   if (!prev || (prev.geometry.type === "LineString" && f.geometry.type !== "LineString")) objects.set(key, f);   // area wins
 }
 
+// How high a landmark's roof is, for its pin to stand on it in 3D (`extensions.osm.top`, metres above the ground). The
+// app draws every building from OpenStreetMap by the world build's rule, and this is the same rule: `height`, else 3 m
+// a level and the roof's own height or levels on top, else 10 m (a bare roof: 4 m). A landmark that is a point in a
+// building (a museum, a pub) takes the building's. A site in the Heritage tiles has its own `top` there, which wins.
+// A shaped roof with no height of its own gets one from the renderer, which this leaves out: the pin stands at the
+// eaves, not the ridge.
+const metresOf = v => { const m = /^\s*(-?\d+(?:\.\d+)?)\s*(m|metres?|meters?)?\s*$/.exec(v ?? ""); return m ? Number(m[1]) : undefined; };
+function buildingTop(t) {
+  if (!t.building && !t["building:part"]) return undefined;
+  if (t.building === "no") return undefined;
+  const own = metresOf(t.height);
+  if (own !== undefined) return own;
+  const levels = Number(t["building:levels"]);
+  if (Number.isFinite(levels) && levels > 0) {
+    const shaped = t["roof:shape"] && t["roof:shape"] !== "flat";
+    const roofLevels = Number(t["roof:levels"]);
+    const roof = shaped ? (metresOf(t["roof:height"]) ?? (Number.isFinite(roofLevels) && roofLevels > 0 ? roofLevels * 3 : 0)) : 0;
+    return levels * 3 + roof;
+  }
+  return t.building === "roof" ? 4 : 10;
+}
+function inRing(ring, x, y) {
+  let c = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[j];
+    if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c;
+  }
+  return c;
+}
+// The buildings the landmarks that are no building stand in: a point (a museum, a pub), or a small area drawn round a
+// building without saying it is one (Akureyri's art museum, `tourism=gallery`), at its middle. A big area -- an
+// airport, a park, a beach -- has no roof, however many buildings stand in it. Every building near one of them, in
+// one pass over the extract.
+const pointsIn = new Map();   // "node/1" -> the building's tags
+{
+  const span = g => { const pts = []; (function walk(c) { if (typeof c[0] === "number") pts.push(c); else c.forEach(walk); })(g.coordinates);
+    const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]), k = Math.cos(ys[0] * Math.PI / 180);
+    return Math.hypot((Math.max(...xs) - Math.min(...xs)) * k, Math.max(...ys) - Math.min(...ys)) * 111_320; };
+  const points = rows.filter(r => r.osm).map(r => ({ key: r.osm, f: objects.get(r.osm) }))
+    .filter(p => p.f && !p.f.properties.building && !p.f.properties["building:part"]
+      && (p.f.geometry.type === "Point" || (/Polygon/.test(p.f.geometry.type) && span(p.f.geometry) < 250)))
+    .map(p => { const c = centre(p.f.geometry); return { ...p, at: [c.lon, c.lat] }; });
+  if (points.length) {
+    const d = 0.003;
+    const bboxes = points.map(p => { const [x, y] = p.at; return [x - d, y - d, x + d, y + d]; });
+    const bb = [Math.min(...bboxes.map(b => b[0])), Math.min(...bboxes.map(b => b[1])), Math.max(...bboxes.map(b => b[2])), Math.max(...bboxes.map(b => b[3]))];
+    const cfg = { extracts: bboxes.map((b, i) => ({ output: `near${i}.osm.pbf`, bbox: b })), directory: tmp };
+    fs.writeFileSync(path.join(tmp, "near.json"), JSON.stringify(cfg));
+    execFileSync("osmium", ["tags-filter", "-O", pbf, "w/building", "r/building", "-o", path.join(tmp, "buildings.osm.pbf")]);
+    execFileSync("osmium", ["extract", "-O", "-s", "complete_ways", "-c", path.join(tmp, "near.json"), path.join(tmp, "buildings.osm.pbf")]);
+    points.forEach((p, i) => {
+      const out = path.join(tmp, `near${i}.geojsonseq`);
+      execFileSync("osmium", ["export", "-O", path.join(tmp, `near${i}.osm.pbf`), "-f", "geojsonseq", "--geometry-types=polygon", "-x", "print_record_separator=false", "-o", out]);
+      const [x, y] = p.at;
+      for (const line of fs.readFileSync(out, "utf8").split("\n").filter(Boolean)) {
+        const b = JSON.parse(line), polys = b.geometry.type === "Polygon" ? [b.geometry.coordinates] : b.geometry.coordinates;
+        if (polys.some(poly => inRing(poly[0], x, y) && !poly.slice(1).some(h => inRing(h, x, y)))) { pointsIn.set(p.key, b.properties); break; }
+      }
+    });
+  }
+}
+
 // The road network: places, then every numbered main road, then the stretches roads.tsv names.
 let roads = null;
 const roadsTsv = path.join(dir, "roads.tsv");
@@ -165,7 +227,7 @@ const kept = id => Object.fromEntries(Object.entries(previous?.stations?.find(s 
 
 const L = config.local;
 const stations = [], unplaced = [];
-let inIndex = 0;
+let inIndex = 0, withTop = 0;
 for (const r of rows) {
   const where = r.locality ? `${r.locality}, near ${r.city}` : r.city;
   const title = { en: r.en, ...(r.local && r.local !== r.en ? { [L]: r.local } : {}) };
@@ -176,6 +238,8 @@ for (const r of rows) {
   const tags = Object.fromEntries(Object.entries(f.properties).filter(([k]) => !k.startsWith("@") && !NOISE.test(k)));
   const c = centre(f.geometry);
   if (await inHeritageIndex(r.osm, c)) inIndex++;
+  const top = buildingTop(tags) ?? (pointsIn.has(r.osm) ? buildingTop(pointsIn.get(r.osm)) : undefined);
+  if (top !== undefined) withTop++;
   stations.push({
     id: `l${r.n}`,
     title,
@@ -186,7 +250,7 @@ for (const r of rows) {
     ...kept(`l${r.n}`),
     // Every station with its tags: the app makes a site of each station from the guide alone, and without them it
     // called everything a historic building (Piatra Teiului, a rock in a lake).
-    extensions: { osm: { tags } },
+    extensions: { osm: { tags, ...(top !== undefined ? { top } : {}) } },
   });
 }
 
@@ -228,4 +292,4 @@ fs.writeFileSync(outFile, JSON.stringify(doc, null, 2) + "\n");
 // One road per line: a diff shows which ways changed.
 if (roads) fs.writeFileSync(path.join(dir, "roads.geojson"),
   `{"type":"FeatureCollection","features":[\n${roads.features.map(f => JSON.stringify(f)).join(",\n")}\n]}\n`);
-console.log(`${stations.length} placed (${inIndex} of them heritage sites on the map already), ${unplaced.length} unplaced${roads ? `, ${roads.features.length} road lines` : ""} → ${path.relative(process.cwd(), outFile)}`);
+console.log(`${stations.length} placed (${inIndex} of them heritage sites on the map already, ${withTop} on a roof), ${unplaced.length} unplaced${roads ? `, ${roads.features.length} road lines` : ""} → ${path.relative(process.cwd(), outFile)}`);
