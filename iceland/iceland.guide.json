@@ -3094,6 +3094,65 @@
           }
         }
       }
+    },
+    {
+      "id": "l75",
+      "title": {
+        "en": "Blue Lagoon",
+        "is": "Bláa lónið"
+      },
+      "subtitle": {
+        "en": "Grindavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 6402507
+        },
+        "wikidata": "Q886946",
+        "location": {
+          "lat": 63.8805,
+          "lon": -22.445918
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "access": "customers",
+            "customers": "Blue Lagoon",
+            "fishing": "no",
+            "intermittent": "no",
+            "name": "Bláa lónið",
+            "name:da": "Den Blå Lagune",
+            "name:de": "Blaue Lagune",
+            "name:en": "Blue Lagoon",
+            "name:is": "Bláa Lónið",
+            "name:it": "Laguna Blu",
+            "name:ko": "블루라군",
+            "name:ru": "Голубая лагуна",
+            "name:zh": "蓝湖",
+            "natural": "water",
+            "salt": "no",
+            "tidal": "no",
+            "water": "basin",
+            "wikidata": "Q886946",
+            "wikipedia": "en:Blue Lagoon (geothermal spa)"
+          }
+        }
+      }
     }
   ],
   "extensions": {
