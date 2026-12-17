@@ -1,0 +1,3184 @@
+{
+  "guidejson": "1.0",
+  "id": "gj:basilical:guides/ets2/romania",
+  "kind": "collection",
+  "version": "1.0.0",
+  "title": {
+    "en": "Romania in Euro Truck Simulator 2",
+    "ro": "România în Euro Truck Simulator 2"
+  },
+  "subtitle": {
+    "en": "The real places behind the Road to the Black Sea map"
+  },
+  "description": {
+    "en": "The real-world landmarks the game's Romania recreates, from Bran Castle to the Anghel Saligny Bridge, on the map where they really stand. Landmark list from the Truck Simulator Wiki."
+  },
+  "languages": [
+    "en",
+    "ro"
+  ],
+  "defaultLanguage": "en",
+  "publisher": {
+    "name": "Basilical Heritage",
+    "url": "https://basilicalheritage.com"
+  },
+  "license": "CC-BY-SA-4.0",
+  "attribution": [
+    {
+      "text": "Map data © OpenStreetMap contributors, ODbL",
+      "url": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "text": "Landmark list: Truck Simulator Wiki, CC BY-SA 3.0",
+      "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania"
+    }
+  ],
+  "created": "2026-12-17",
+  "updated": "2026-12-17",
+  "region": {
+    "name": {
+      "en": "Romania"
+    },
+    "wikidata": "Q218",
+    "center": {
+      "lat": 45.9,
+      "lon": 25
+    },
+    "zoom": 6,
+    "bbox": [
+      21.24,
+      43.8,
+      28.66,
+      47.23
+    ]
+  },
+  "tags": [
+    "games"
+  ],
+  "stations": [
+    {
+      "id": "l2",
+      "title": {
+        "en": "Cathedral of the Ascension of our Lord",
+        "ro": "Catedrala Înălțarea Domnului"
+      },
+      "subtitle": {
+        "en": "Bacău"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 164832003
+        },
+        "wikidata": "Q18538764",
+        "location": {
+          "lat": 46.570132,
+          "lon": 26.910856
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "denomination": "romanian_orthodox",
+            "loc_name": "Catedrala „Înălțarea Domnului\"",
+            "name": "Biserica „Înălțarea Domnului\"",
+            "name:en": "Chuch of the Lord's Ascension",
+            "name:ro": "Biserica „Înălțarea Domnului\" din Bacău",
+            "religion": "christian",
+            "wikidata": "Q18538764",
+            "wikipedia": "ro:Biserica Înălțarea Domnului din Bacău"
+          }
+        }
+      }
+    },
+    {
+      "id": "l3",
+      "title": {
+        "en": "Statue of Stephen the Great",
+        "ro": "Statuia lui Ștefan cel Mare"
+      },
+      "subtitle": {
+        "en": "Bacău"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 1825548739
+        },
+        "wikidata": "Q18549733",
+        "location": {
+          "lat": 46.56938,
+          "lon": 26.910886
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "artist_name": "Mihai Marcu",
+            "artwork_type": "statue",
+            "material": "steel",
+            "memorial": "statue",
+            "name": "Ștefan cel Mare",
+            "start_date": "1997-10-05",
+            "tourism": "artwork",
+            "wikidata": "Q18549733"
+          }
+        }
+      }
+    },
+    {
+      "id": "l4",
+      "title": {
+        "en": "Bacău Reservoir",
+        "ro": "Acumularea Bacău"
+      },
+      "subtitle": {
+        "en": "Bacău"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 2326216
+        },
+        "location": {
+          "lat": 46.565299,
+          "lon": 26.926384
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Lacul de acumulare Bacău I",
+            "natural": "water"
+          }
+        }
+      }
+    },
+    {
+      "id": "l6",
+      "title": {
+        "en": "Poiana Teiului viaduct",
+        "ro": "Viaduct Poiana Teiului"
+      },
+      "subtitle": {
+        "en": "Poiana Largului, near Bacău"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 24994557
+        },
+        "location": {
+          "lat": 47.08912,
+          "lon": 25.960451
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "bridge": "viaduct",
+            "highway": "primary",
+            "lanes": "2",
+            "layer": "1",
+            "maxspeed": "90",
+            "name": "Viaductul Poiana Largului",
+            "oneway": "no",
+            "ref": "DN15",
+            "smoothness": "excellent",
+            "smoothness:date": "2024-11-07",
+            "surface": "asphalt",
+            "surface_survey": "2024NOV_Granata06@peundemerg.ro"
+          }
+        }
+      }
+    },
+    {
+      "id": "l7",
+      "title": {
+        "en": "Piatra Teiului"
+      },
+      "subtitle": {
+        "en": "Poiana Largului, near Bacău"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 1684032946
+        },
+        "location": {
+          "lat": 47.091068,
+          "lon": 25.961193
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "alt_name": "Piatra Dracului",
+            "name": "Piatra Teiului",
+            "natural": "peak",
+            "tourism": "attraction"
+          }
+        }
+      }
+    },
+    {
+      "id": "l9",
+      "title": {
+        "en": "Braniște Skete",
+        "ro": "Schitul Braniște"
+      },
+      "subtitle": {
+        "en": "Bacău"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 23123380
+        },
+        "location": {
+          "lat": 47.230042,
+          "lon": 26.22552
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "monastery",
+            "name": "Schitul Branişte",
+            "website": "https://braniste.mmb.ro"
+          }
+        }
+      }
+    },
+    {
+      "id": "l11",
+      "title": {
+        "en": "Bran Castle",
+        "ro": "Castelul Bran"
+      },
+      "subtitle": {
+        "en": "Bran, near Brașov"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 3300200
+        },
+        "wikidata": "Q390275",
+        "location": {
+          "lat": 45.515079,
+          "lon": 25.367022
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "SIRUTA:code": "40642",
+            "building": "yes",
+            "castle_type": "stately",
+            "codul_entității_muzeale": "6914700.0",
+            "email": "office@bran-castle.com;contact@muzeul-bran.ro",
+            "fax": "0268/237.702",
+            "fee": "yes",
+            "height": "50 m",
+            "heritage": "2",
+            "heritage:operator": "lmi",
+            "historic": "castle",
+            "image": "https://photos.app.goo.gl/cwsqsKev71WDrrCj8",
+            "name": "Castelul Bran",
+            "name:ca": "Castell de Bran",
+            "name:de": "Schloss Törzburg",
+            "name:en": "Bran Castle",
+            "name:hu": "Törcsvári kastély",
+            "name:it": "Castello di Bran",
+            "name:ml": "ഡ്രാക്കുള കോട്ട",
+            "name:pl": "Zamek Bran",
+            "name:ru": "Замок Бран",
+            "opening_hours": "Mo 12:00-18:00; Apr-Sep Tu-Su 09:00-18:00; Oct-Mar 09:00-16:00",
+            "phone": "0268/237.700 0268/237.701",
+            "ref:RO:lmi": "BV-II-m-B-11612.01",
+            "roof:height": "5",
+            "roof:shape": "hipped",
+            "start_date": "2009",
+            "tourism": "attraction",
+            "tourism_survey": "10.12.2013 13:53:11",
+            "url": "https://www.youtube.com/watch?v=UHRcQmQ_hK0",
+            "url:0": "https://youtu.be/Kj-iqz6lD4A",
+            "website": "https://bran-castle.com/",
+            "wheelchair": "no",
+            "wikidata": "Q390275",
+            "wikipedia": "en:Bran Castle"
+          }
+        }
+      }
+    },
+    {
+      "id": "l13",
+      "title": {
+        "en": "Fortified church",
+        "ro": "Biserica fortificata"
+      },
+      "subtitle": {
+        "en": "Saschiz, near Brașov"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 394138735
+        },
+        "wikidata": "Q16746430",
+        "location": {
+          "lat": 46.194158,
+          "lon": 24.96016
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "denomination": "evangelical",
+            "name": "Biserica fortificată din Saschiz",
+            "name:en": "The Fortified Church of Saschiz",
+            "religion": "christian",
+            "tourism": "attraction",
+            "wikidata": "Q16746430",
+            "wikipedia": "en:Saschiz fortified church"
+          }
+        }
+      }
+    },
+    {
+      "id": "l17",
+      "title": {
+        "en": "Km 25 700 railway stop",
+        "ro": "Halta km. 25 700"
+      },
+      "subtitle": {
+        "en": "Călărași"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 373480429
+        },
+        "location": {
+          "lat": 44.206839,
+          "lon": 27.321698
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Km 25 + 700",
+            "operator": "CFR",
+            "railway": "halt",
+            "uic_ref": "5382199"
+          }
+        }
+      }
+    },
+    {
+      "id": "l19",
+      "title": {
+        "en": "Danube - Black Sea Channel",
+        "ro": "Canalul Dunăre - Marea Neagră"
+      },
+      "subtitle": {
+        "en": "Cernavodă"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 794807394
+        },
+        "location": {
+          "lat": 44.32852,
+          "lon": 28.033738
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "CEMT": "VIa",
+            "name": "Canalul Dunăre-Marea Neagră",
+            "name:de": "Donau-Schwarzmeer-Kanal",
+            "name:en": "Danube – Black Sea Canal",
+            "name:it": "Canale Danubio-Mar Nero",
+            "waterway": "canal"
+          }
+        }
+      }
+    },
+    {
+      "id": "l20",
+      "title": {
+        "en": "Mosque",
+        "ro": "Geamia"
+      },
+      "subtitle": {
+        "en": "Cernavodă"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 277706359
+        },
+        "location": {
+          "lat": 44.338853,
+          "lon": 28.031999
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "yes",
+            "denomination": "sunni",
+            "heritage": "2",
+            "heritage:operator": "lmi",
+            "ref:RO:lmi": "CT-II-m-A-02874",
+            "religion": "muslim",
+            "start_date": "1756"
+          }
+        }
+      }
+    },
+    {
+      "id": "l22",
+      "title": {
+        "en": "Nuclear power plant",
+        "ro": "Centrala Nucleară"
+      },
+      "subtitle": {
+        "en": "Cernavodă"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 132511267
+        },
+        "wikidata": "Q1248956",
+        "location": {
+          "lat": 44.3212,
+          "lon": 28.054969
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "landuse": "industrial",
+            "name": "Centrala Nucleară de la Cernavodă",
+            "name:de": "Kernkraftwerk Cernavodă 1",
+            "name:en": "Cernavodă Nuclear Power Plant",
+            "name:es": "Central Nuclear de Cernavodă",
+            "name:fr": "Centrale nucléaire de Cernavodă",
+            "name:it": "Centrale nucleare di Cernavodă",
+            "name:no": "Cernavodă kjernekraftverk",
+            "name:pl": "Elektrownia Jądrowa Cernavodă",
+            "name:ro": "Centrala Nucleară de la Cernavodă",
+            "name:uk": "АЕС Чорнавода",
+            "plant:method": "fission",
+            "plant:output:electricity": "1274 MW",
+            "plant:source": "nuclear",
+            "power": "plant",
+            "ref:EU:ENTSOE_EIC": "30W-CERNAVODA--E",
+            "wikidata": "Q1248956",
+            "wikipedia": "en:Cernavodă Nuclear Power Plant"
+          }
+        }
+      }
+    },
+    {
+      "id": "l24",
+      "title": {
+        "en": "Port",
+        "ro": "Portul"
+      },
+      "subtitle": {
+        "en": "Cernavodă"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 2614134402
+        },
+        "location": {
+          "lat": 44.35343,
+          "lon": 28.028898
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Port Cernavodă",
+            "waterway": "dock"
+          }
+        }
+      }
+    },
+    {
+      "id": "l25",
+      "title": {
+        "en": "Railway station",
+        "ro": "Statie de tren"
+      },
+      "subtitle": {
+        "en": "Cernavodă"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 377000907
+        },
+        "location": {
+          "lat": 44.337371,
+          "lon": 28.025147
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Cernavodă Pod",
+            "operator": "CFR",
+            "public_transport": "station",
+            "railway": "station",
+            "uic_ref": "5380581"
+          }
+        }
+      }
+    },
+    {
+      "id": "l26",
+      "title": {
+        "en": "Anghel Saligny Bridge",
+        "ro": "Podul Anghel Saligny"
+      },
+      "subtitle": {
+        "en": "Cernavodă"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 171375123
+        },
+        "wikidata": "Q3657086",
+        "location": {
+          "lat": 44.340795,
+          "lon": 28.015475
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "bridge": "yes",
+            "end_date": "1895",
+            "heritage": "2",
+            "heritage:operator": "lmi",
+            "layer": "2",
+            "maxspeed": "30",
+            "name": "Podul Anghel Saligny",
+            "name:de": "Anghel-Saligny-Brücke",
+            "name:en": "Anghel Saligny Bridge",
+            "name:ro": "Podul Anghel Saligny",
+            "railway": "rail",
+            "ref:RO:lmi": "CT-II-m-A-02872",
+            "service": "siding",
+            "start_date": "1890",
+            "wikidata": "Q3657086"
+          }
+        }
+      }
+    },
+    {
+      "id": "l29",
+      "title": {
+        "en": "Agigea Lock",
+        "ro": "Ecluza Agigea"
+      },
+      "subtitle": {
+        "en": "Agigea, near Constanța"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 791539230
+        },
+        "location": {
+          "lat": 44.100099,
+          "lon": 28.622128
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "CEMT": "VI",
+            "lock": "yes",
+            "name": "Agigea Lock",
+            "name:ro": "Ecluza Agigea",
+            "waterway": "canal"
+          }
+        }
+      }
+    },
+    {
+      "id": "l30",
+      "title": {
+        "en": "Constanta South Container Terminal",
+        "ro": "Terminalul de containere Constanţa Sud"
+      },
+      "subtitle": {
+        "en": "Agigea, near Constanța"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 13779068
+        },
+        "wikidata": "Q12738378",
+        "location": {
+          "lat": 44.097144,
+          "lon": 28.664508
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "CLC:code": "123",
+            "CLC:explanation": "See http://wiki.openstreetmap.org/wiki/Romania_CLC_Import.",
+            "CLC:shapeId": "804",
+            "CLC:year": "2006",
+            "industrial": "port",
+            "landuse": "industrial",
+            "name": "Portul Constanța Sud - Agigea",
+            "seamark:type": "harbour",
+            "wikidata": "Q12738378",
+            "wikipedia": "ro:Portul Constanța Sud - Agigea"
+          }
+        }
+      }
+    },
+    {
+      "id": "l32",
+      "title": {
+        "en": "Church of the Presentation of Mary",
+        "ro": "Biserica Vovidenia"
+      },
+      "subtitle": {
+        "en": "Cluj-Napoca"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 360675999
+        },
+        "location": {
+          "lat": 46.784337,
+          "lon": 23.556527
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "yes",
+            "denomination": "orthodox",
+            "name": "Biserica Intrarea în Biserică a Maicii Domnului",
+            "religion": "christian"
+          }
+        }
+      }
+    },
+    {
+      "id": "l33",
+      "title": {
+        "en": "Church of the Birth of Mary",
+        "ro": "Biserica Nașterea Maicii Domnului"
+      },
+      "subtitle": {
+        "en": "Cluj-Napoca"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 394615858
+        },
+        "location": {
+          "lat": 46.785334,
+          "lon": 23.653146
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "denomination": "orthodox",
+            "name": "Biserica Nașterea Maicii Domnului",
+            "religion": "christian"
+          }
+        }
+      }
+    },
+    {
+      "id": "l35",
+      "title": {
+        "en": "Tileagd Dam",
+        "ro": "Baraj Tileagd"
+      },
+      "subtitle": {
+        "en": "Tileagd, near Cluj-Napoca"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 493042126
+        },
+        "location": {
+          "lat": 47.079184,
+          "lon": 22.2076
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "area": "yes",
+            "name": "Barajul Tileagd",
+            "name:hu": "Mezőtelegdi gát",
+            "waterway": "dam"
+          }
+        }
+      }
+    },
+    {
+      "id": "l36",
+      "title": {
+        "en": "Căpuș"
+      },
+      "subtitle": {
+        "en": "Cluj-Napoca"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 315118788
+        },
+        "wikidata": "Q588209",
+        "location": {
+          "lat": 46.787333,
+          "lon": 23.293498
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Căpușu Mare",
+            "name:hu": "Magyarkapus",
+            "name:ru": "Кэпушу Маре",
+            "name:uk": "Кепушу-Маре",
+            "old_postal_code": "3452",
+            "place": "village",
+            "population": "940",
+            "population:census:1992": "940",
+            "postal_code": "407145",
+            "postal_code:source": "INSSE - SIRUTA",
+            "siruta:code": "56577",
+            "siruta:code_sup": "56568",
+            "siruta:county": "Cluj",
+            "siruta:county_code": "CJ",
+            "siruta:county_id": "12",
+            "siruta:name_sup": "Căpușu Mare",
+            "siruta:type": "22",
+            "wikidata": "Q588209",
+            "wikipedia": "hu:Magyarkapus"
+          }
+        }
+      }
+    },
+    {
+      "id": "l37",
+      "title": {
+        "en": "Turda Gorge",
+        "ro": "Cheile Turzii"
+      },
+      "subtitle": {
+        "en": "Turda, near Cluj-Napoca"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 6092321594
+        },
+        "location": {
+          "lat": 46.563224,
+          "lon": 23.680255
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "alt_name:de": "Thorenburger Klamm",
+            "name": "Cheile Turzii",
+            "name:de": "Thorenburger Schlucht",
+            "name:hu": "Tordai-hasadék",
+            "name:ro": "Cheile Turzii",
+            "natural": "gorge",
+            "tourism": "attraction"
+          }
+        }
+      }
+    },
+    {
+      "id": "l40",
+      "title": {
+        "en": "Ford Factory and Offices"
+      },
+      "subtitle": {
+        "en": "Craiova"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 5162206
+        },
+        "location": {
+          "lat": 44.298109,
+          "lon": 23.849528
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "industrial": "factory",
+            "landuse": "industrial",
+            "name": "Ford România"
+          }
+        }
+      }
+    },
+    {
+      "id": "l41",
+      "title": {
+        "en": "Tram terminal Ford",
+        "ro": "Buclă Ford"
+      },
+      "subtitle": {
+        "en": "Craiova"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 8423020119
+        },
+        "location": {
+          "lat": 44.29262,
+          "lon": 23.846726
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Buclă Ford",
+            "network": "RAT Craiova",
+            "operator": "RAT Craiova",
+            "public_transport": "platform",
+            "railway": "platform",
+            "surface": "concrete",
+            "tram": "yes"
+          }
+        }
+      }
+    },
+    {
+      "id": "l42",
+      "title": {
+        "en": "Railway stop Banu Mărăcine",
+        "ro": "Halta Banu Mărăcine"
+      },
+      "subtitle": {
+        "en": "Craiova"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 775583852
+        },
+        "wikidata": "Q59604707",
+        "location": {
+          "lat": 44.297211,
+          "lon": 23.858716
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Banu Mărăcine",
+            "operator": "CFR",
+            "public_transport": "station",
+            "railway": "station",
+            "ref:EU:PLC": "RO10732",
+            "train": "yes",
+            "uic_ref": "5310732",
+            "wikidata": "Q59604707"
+          }
+        }
+      }
+    },
+    {
+      "id": "l43",
+      "title": {
+        "en": "Ișalnița Power Plant",
+        "ro": "Termocentrala Ișalnița"
+      },
+      "subtitle": {
+        "en": "Ișalnița, near Craiova"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 421929873
+        },
+        "location": {
+          "lat": 44.387728,
+          "lon": 23.7183
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "landuse": "industrial",
+            "name": "Termocentrala Ișalnița",
+            "plant:method": "combustion",
+            "plant:output:electricity": "315 MW",
+            "plant:source": "coal",
+            "power": "plant"
+          }
+        }
+      }
+    },
+    {
+      "id": "l44",
+      "title": {
+        "en": "Tram terminal \"Termo\"",
+        "ro": "Termo Buclă"
+      },
+      "subtitle": {
+        "en": "Ișalnița, near Craiova"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 6633160218
+        },
+        "location": {
+          "lat": 44.390287,
+          "lon": 23.721925
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Termo Buclă",
+            "network": "RAT Craiova",
+            "operator": "RAT Craiova",
+            "public_transport": "stop_position",
+            "railway": "tram_stop",
+            "tram": "yes"
+          }
+        }
+      }
+    },
+    {
+      "id": "l49",
+      "title": {
+        "en": "Church of St. Parascheva",
+        "ro": "Biserica Cuvioasa Paraschiva"
+      },
+      "subtitle": {
+        "en": "Galați"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 1202064062
+        },
+        "location": {
+          "lat": 45.412409,
+          "lon": 28.006559
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "air_conditioning": "no",
+            "amenity": "place_of_worship",
+            "building": "yes",
+            "denomination": "romanian_orthodox",
+            "internet_access": "no",
+            "name": "Biserica „Sfânta Cuvioasă Parascheva\"",
+            "religion": "christian"
+          }
+        }
+      }
+    },
+    {
+      "id": "l50",
+      "title": {
+        "en": "Lake Cătușa",
+        "ro": "Lacul Cătușa"
+      },
+      "subtitle": {
+        "en": "Galați"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 12192892
+        },
+        "location": {
+          "lat": 45.437454,
+          "lon": 28.00097
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "intermittent": "no",
+            "name": "Balta Cătușa",
+            "natural": "water",
+            "salt": "no",
+            "tidal": "no",
+            "water": "lake"
+          }
+        }
+      }
+    },
+    {
+      "id": "l52",
+      "title": {
+        "en": "Port",
+        "ro": "Portul"
+      },
+      "subtitle": {
+        "en": "Galați"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 888313989
+        },
+        "location": {
+          "lat": 45.440879,
+          "lon": 28.07602
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "industrial": "port",
+            "landuse": "industrial",
+            "name": "Portul Docuri",
+            "website": "https://www.romanian-ports.ro/html_nou/port_docuri.php#prettyPhoto"
+          }
+        }
+      }
+    },
+    {
+      "id": "l53",
+      "title": {
+        "en": "Ferry port"
+      },
+      "subtitle": {
+        "en": "Brăila, near Galați"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 1461349833
+        },
+        "location": {
+          "lat": 45.287916,
+          "lon": 27.991913
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "ferry_terminal",
+            "ferry": "yes",
+            "name": "Brăila",
+            "operator": "Danubtrans",
+            "public_transport": "station"
+          }
+        }
+      }
+    },
+    {
+      "id": "l54",
+      "title": {
+        "en": "Ferry port"
+      },
+      "subtitle": {
+        "en": "Smârdan, near Galați"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 276874266
+        },
+        "location": {
+          "lat": 45.285959,
+          "lon": 27.997034
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "ferry_terminal",
+            "name": "Smârdan",
+            "operator": "Romnav",
+            "wheelchair": "no"
+          }
+        }
+      }
+    },
+    {
+      "id": "l58",
+      "title": {
+        "en": "Nicolina railway station",
+        "ro": "Gara Nicolina"
+      },
+      "subtitle": {
+        "en": "Iași"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 253038028
+        },
+        "wikidata": "Q12728816",
+        "location": {
+          "lat": 47.148858,
+          "lon": 27.577632
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Nicolina",
+            "operator": "CFR",
+            "public_transport": "station",
+            "railway": "station",
+            "train": "yes",
+            "uic_ref": "5360878",
+            "wikidata": "Q12728816"
+          }
+        }
+      }
+    },
+    {
+      "id": "l59",
+      "title": {
+        "en": "Thermal power station",
+        "ro": "Termocentrala"
+      },
+      "subtitle": {
+        "en": "Iași"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 17912112
+        },
+        "location": {
+          "lat": 47.149589,
+          "lon": 27.607887
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "alt_name": "CET Iași 1",
+            "barrier": "fence",
+            "landuse": "industrial",
+            "name": "CET Tudor",
+            "plant:method": "combustion",
+            "plant:output:electricity": "25 MW",
+            "plant:source": "gas",
+            "power": "plant",
+            "website": "https://apix.ro/iasul-intra-in-era-hidrogenului-120-mil-lei-pentru-motoare-termice-h2-ready-la-cet-i-tudor/"
+          }
+        }
+      }
+    },
+    {
+      "id": "l60",
+      "title": {
+        "en": "Tram loop Tutora"
+      },
+      "subtitle": {
+        "en": "Iași"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 2906531325
+        },
+        "location": {
+          "lat": 47.143635,
+          "lon": 27.643245
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Țuțora",
+            "network": "CTP Iași",
+            "network:wikidata": "Q7275888",
+            "operator": "CTP Iași",
+            "public_transport": "stop_position",
+            "railway": "tram_stop",
+            "tram": "yes"
+          }
+        }
+      }
+    },
+    {
+      "id": "l61",
+      "title": {
+        "en": "Garrison church of St. Mary",
+        "ro": "Biserica militară de garnizoană Sfânta Maria"
+      },
+      "subtitle": {
+        "en": "Mangalia"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 1181989873
+        },
+        "location": {
+          "lat": 43.808133,
+          "lon": 28.569293
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "yes",
+            "denomination": "romanian_orthodox",
+            "name": "Biserica Sfânta Maria",
+            "religion": "christian",
+            "start_date": "2005"
+          }
+        }
+      }
+    },
+    {
+      "id": "l62",
+      "title": {
+        "en": "Navy Museum",
+        "ro": "Muzeul Marinei"
+      },
+      "subtitle": {
+        "en": "Mangalia"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 767844596
+        },
+        "location": {
+          "lat": 43.808184,
+          "lon": 28.568025
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Muzeul Marinei Mangalia",
+            "tourism": "museum"
+          }
+        }
+      }
+    },
+    {
+      "id": "l63",
+      "title": {
+        "en": "Shipyard"
+      },
+      "subtitle": {
+        "en": "Mangalia"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 588981059
+        },
+        "location": {
+          "lat": 43.797649,
+          "lon": 28.568299
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "industrial": "shipyard",
+            "landuse": "industrial",
+            "name": "Damen Shipyards Mangalia",
+            "website": "https://www.damen.com/en/companies/damen-shipyards-mangalia"
+          }
+        }
+      }
+    },
+    {
+      "id": "l66",
+      "title": {
+        "en": "Dacia factory",
+        "ro": "Uzinele Dacia"
+      },
+      "subtitle": {
+        "en": "Mioveni, near Pitești"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 88173117
+        },
+        "location": {
+          "lat": 44.94445,
+          "lon": 24.931314
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "CLC:code": "121",
+            "CLC:explanation": "See http://wiki.openstreetmap.org/wiki/Romania_CLC_Import.",
+            "CLC:shapeId": "21941",
+            "CLC:year": "2006",
+            "landuse": "industrial",
+            "name": "Uzinele Dacia"
+          }
+        }
+      }
+    },
+    {
+      "id": "l67",
+      "title": {
+        "en": "Slava Furniture",
+        "ro": "Mobila Slava"
+      },
+      "subtitle": {
+        "en": "Pitești"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 1503633700
+        },
+        "location": {
+          "lat": 44.870169,
+          "lon": 24.882639
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Slava Mobila",
+            "shop": "yes"
+          }
+        }
+      }
+    },
+    {
+      "id": "l68",
+      "title": {
+        "en": "Râul Doamnei (river)",
+        "ro": "Râul Doamnei"
+      },
+      "subtitle": {
+        "en": "Pitești"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 27615843
+        },
+        "location": {
+          "lat": 44.890636,
+          "lon": 24.894881
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Râul Doamnei",
+            "waterway": "river"
+          }
+        }
+      }
+    },
+    {
+      "id": "l69",
+      "title": {
+        "en": "Argeș"
+      },
+      "subtitle": {
+        "en": "Pitești"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 227837617
+        },
+        "location": {
+          "lat": 44.881597,
+          "lon": 24.855173
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "boat": "no",
+            "name": "Argeș",
+            "waterway": "river"
+          }
+        }
+      }
+    },
+    {
+      "id": "l70",
+      "title": {
+        "en": "Golești water reservoir",
+        "ro": "Lacul de acumulare Golești"
+      },
+      "subtitle": {
+        "en": "Pitești"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 1308626
+        },
+        "location": {
+          "lat": 44.818213,
+          "lon": 24.968109
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "CLC:code": "512",
+            "CLC:explanation": "See http://wiki.openstreetmap.org/wiki/Romania_CLC_Import.",
+            "CLC:year": "2006",
+            "boat": "no",
+            "name": "Lacul de Acumulare Golești",
+            "natural": "water"
+          }
+        }
+      }
+    },
+    {
+      "id": "l72",
+      "title": {
+        "en": "Piteşti customs office",
+        "ro": "Vamă Piteşti"
+      },
+      "subtitle": {
+        "en": "Pitești"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 256623164
+        },
+        "location": {
+          "lat": 44.825949,
+          "lon": 24.913484
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "police",
+            "building": "yes",
+            "name": "Vama Pitești"
+          }
+        }
+      }
+    },
+    {
+      "id": "l73",
+      "title": {
+        "en": "Arpechim"
+      },
+      "subtitle": {
+        "en": "Pitești"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 88172678
+        },
+        "wikidata": "Q4795740",
+        "location": {
+          "lat": 44.805567,
+          "lon": 24.92848
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "industrial": "refinery",
+            "landuse": "industrial",
+            "name": "Rafinăria Arpechim",
+            "wikidata": "Q4795740"
+          }
+        }
+      }
+    },
+    {
+      "id": "l75",
+      "title": {
+        "en": "Reșița Sud railway station",
+        "ro": "Gara Reșița Sud"
+      },
+      "subtitle": {
+        "en": "Reșița"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 2225431198
+        },
+        "wikidata": "Q60808680",
+        "location": {
+          "lat": 45.291538,
+          "lon": 21.886788
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Reșița Sud",
+            "name:de": "Reschitza Süd",
+            "name:en": "Reșița South",
+            "operator": "CFR",
+            "public_transport": "station",
+            "railway": "station",
+            "train": "yes",
+            "uic_ref": "5316281",
+            "wheelchair": "yes",
+            "wikidata": "Q60808680"
+          }
+        }
+      }
+    },
+    {
+      "id": "l76",
+      "title": {
+        "en": "Cathedral of the Assumption",
+        "ro": "Catedrala Adormirea Maicii Domnului"
+      },
+      "subtitle": {
+        "en": "Reșița"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 538185157
+        },
+        "location": {
+          "lat": 45.293669,
+          "lon": 21.90876
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "alt_name": "Biserica Albă",
+            "amenity": "place_of_worship",
+            "building": "cathedral",
+            "denomination": "orthodox",
+            "name": "Catedrala Adormirii Maicii Domnului",
+            "religion": "christian"
+          }
+        }
+      }
+    },
+    {
+      "id": "l77",
+      "title": {
+        "en": "Lutheran church",
+        "ro": "Biserica Evanghelică"
+      },
+      "subtitle": {
+        "en": "Reșița"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 539482253
+        },
+        "location": {
+          "lat": 45.294623,
+          "lon": 21.904949
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "denomination": "lutheran",
+            "name": "Biserica evanghelică C.A.",
+            "religion": "christian"
+          }
+        }
+      }
+    },
+    {
+      "id": "l78",
+      "title": {
+        "en": "Steelworks"
+      },
+      "subtitle": {
+        "en": "Reșița"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 471124411
+        },
+        "location": {
+          "lat": 45.291062,
+          "lon": 21.902495
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "landuse": "industrial",
+            "name": "Combinatul Siderurgic Reșița SA"
+          }
+        }
+      }
+    },
+    {
+      "id": "l79",
+      "title": {
+        "en": "Mary of the Snows church",
+        "ro": "Biserica Maria Zăpezii"
+      },
+      "subtitle": {
+        "en": "Reșița"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 539482255
+        },
+        "wikidata": "Q12721838",
+        "location": {
+          "lat": 45.295118,
+          "lon": 21.901105
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "denomination": "roman_catholic",
+            "name": "Biserica Maria Zăpezii din Reșița",
+            "name:en": "Saint Mary of the Snows Church Reșița",
+            "religion": "christian",
+            "wikidata": "Q12721838",
+            "wikipedia": "ro:Biserica Maria Zăpezii din Reșița"
+          }
+        }
+      }
+    },
+    {
+      "id": "l80",
+      "title": {
+        "en": "Bârzava"
+      },
+      "subtitle": {
+        "en": "Reșița"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 24041908
+        },
+        "location": {
+          "lat": 45.291994,
+          "lon": 21.93911
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "boat": "no",
+            "layer": "-1",
+            "name": "Bârzava",
+            "waterway": "river"
+          }
+        }
+      }
+    },
+    {
+      "id": "l82",
+      "title": {
+        "en": "Orșova railway station",
+        "ro": "Gara Orșova"
+      },
+      "subtitle": {
+        "en": "Orșova, near Reșița"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 14182501006
+        },
+        "wikidata": "Q60806647",
+        "location": {
+          "lat": 44.730827,
+          "lon": 22.41648
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Orșova",
+            "name:hu": "Orsova",
+            "public_transport": "station",
+            "railway": "station",
+            "uic_ref": "5311231",
+            "wikidata": "Q60806647",
+            "wikipedia": "ro:Gara Orșova"
+          }
+        }
+      }
+    },
+    {
+      "id": "l83",
+      "title": {
+        "en": "Iron Gates hydroelectric power plant",
+        "ro": "Hidrocentrala Porțile de Fier"
+      },
+      "subtitle": {
+        "en": "Orșova, near Reșița"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 10245510
+        },
+        "wikidata": "Q1289417",
+        "location": {
+          "lat": 44.670765,
+          "lon": 22.529157
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Хидроелектрана Ђердап I",
+            "name:cs": "Vodní elektrárna Železná vrata",
+            "name:de": "Kraftwerk Eisernes Tor 1",
+            "name:en": "Iron Gate I",
+            "name:ro": "Porțile de Fier I",
+            "name:sr": "Ђердап I",
+            "plant:method": "run-of-the-river",
+            "plant:output:electricity": "2371.8 MW",
+            "plant:source": "hydro",
+            "power": "plant",
+            "wikidata": "Q1289417",
+            "wikipedia": "en:Iron Gate I Hydroelectric Power Station"
+          }
+        }
+      }
+    },
+    {
+      "id": "l91",
+      "title": {
+        "en": "Sapientia Hungarian University of Transylvania",
+        "ro": "Sapientia Erdélyi Magyar Tudományegyetem"
+      },
+      "subtitle": {
+        "en": "Târgu Mureș"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 167636282
+        },
+        "location": {
+          "lat": 46.522798,
+          "lon": 24.598653
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "university",
+            "building": "yes",
+            "name": "Universitatea Sapientia",
+            "website": "https://ms.sapientia.ro/"
+          }
+        }
+      }
+    },
+    {
+      "id": "l92",
+      "title": {
+        "en": "Azomureș"
+      },
+      "subtitle": {
+        "en": "Târgu Mureș"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 88175519
+        },
+        "location": {
+          "lat": 46.513944,
+          "lon": 24.497723
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "CLC:code": "121",
+            "CLC:explanation": "See http://wiki.openstreetmap.org/wiki/Romania_CLC_Import.",
+            "CLC:shapeId": "23162",
+            "CLC:year": "2006",
+            "landuse": "industrial",
+            "name": "Azomureș"
+          }
+        }
+      }
+    },
+    {
+      "id": "l93",
+      "title": {
+        "en": "Turbine Canal",
+        "ro": "Canalul Turbinei"
+      },
+      "subtitle": {
+        "en": "Târgu Mureș"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 31530214
+        },
+        "location": {
+          "lat": 46.545493,
+          "lon": 24.547776
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "boat": "no",
+            "name": "Canalul Turbinei",
+            "name:hu": "Turbina árok",
+            "name:ro": "Canalul Turbinei",
+            "waterway": "canal"
+          }
+        }
+      }
+    },
+    {
+      "id": "l94",
+      "title": {
+        "en": "Hotel Arena, Restaurant Zeppelin"
+      },
+      "subtitle": {
+        "en": "Târgu Mureș"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 1362355621
+        },
+        "location": {
+          "lat": 46.547837,
+          "lon": 24.550701
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "email": "reservation@arenahotel.ro",
+            "internet_access": "wlan",
+            "internet_access:fee": "customers",
+            "name": "Hotel Arena",
+            "phone": "0365430988",
+            "tourism": "hotel",
+            "website": "https://www.arenahotel.ro/"
+          }
+        }
+      }
+    },
+    {
+      "id": "l95",
+      "title": {
+        "en": "Republic Square",
+        "ro": "Piața Republicii"
+      },
+      "subtitle": {
+        "en": "Târgu Mureș"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 188072060
+        },
+        "location": {
+          "lat": 46.55242,
+          "lon": 24.566481
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "leisure": "park",
+            "name": "Piața Republicii",
+            "name:hu": "Köztársaság tér",
+            "name:ro": "Piața Republicii"
+          }
+        }
+      }
+    },
+    {
+      "id": "l96",
+      "title": {
+        "en": "Petelea railway stop",
+        "ro": "Halta Petelea"
+      },
+      "subtitle": {
+        "en": "Petelea, near Târgu Mureș"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 3160933182
+        },
+        "location": {
+          "lat": 46.730243,
+          "lon": 24.702988
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Petelea",
+            "name:hu": "Petele",
+            "operator": "CFR",
+            "railway": "halt",
+            "uic_ref": "5342503"
+          }
+        }
+      }
+    },
+    {
+      "id": "l97",
+      "title": {
+        "en": "Central Park",
+        "ro": "Parcul central"
+      },
+      "subtitle": {
+        "en": "Reghin, near Târgu Mureș"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 222934036
+        },
+        "location": {
+          "lat": 46.78181,
+          "lon": 24.700832
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "leisure": "park",
+            "name": "Parcul Central"
+          }
+        }
+      }
+    },
+    {
+      "id": "l99",
+      "title": {
+        "en": "Timișoara Est railway station",
+        "ro": "Gara Timișoara Est"
+      },
+      "subtitle": {
+        "en": "Timișoara"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 14394738377
+        },
+        "wikidata": "Q59504298",
+        "location": {
+          "lat": 45.766741,
+          "lon": 21.244171
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Timișoara Est",
+            "name:hu": "Temesvár-Gyárváros",
+            "operator": "CFR",
+            "public_transport": "station",
+            "railway": "station",
+            "ref:EU:PLC": "RO11877",
+            "train": "yes",
+            "uic_ref": "5311877",
+            "wikidata": "Q59504298"
+          }
+        }
+      }
+    },
+    {
+      "id": "l100",
+      "title": {
+        "en": "Maria Radna monastery",
+        "ro": "Mănăstirea Maria Radna"
+      },
+      "subtitle": {
+        "en": "Radna, near Timișoara"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 231691229
+        },
+        "wikidata": "Q20743936",
+        "location": {
+          "lat": 46.099144,
+          "lon": 21.686213
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "List of landmarks in Romania",
+          "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "denomination": "roman_catholic",
+            "historic": "building",
+            "name": "Sanctuarul Marian \"Maica Harurilor\" Maria Radna",
+            "name:hu": "Kegyelmek Anyja kegytemplom",
+            "religion": "christian",
+            "website": "https://www.mariaradna.com/",
+            "wikidata": "Q20743936",
+            "wikipedia": "ro:Mănăstirea Maria Radna"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "ets2": {
+      "game": "Euro Truck Simulator 2",
+      "dlc": "Road to the Black Sea",
+      "country": "RO",
+      "unplaced": [
+        {
+          "title": {
+            "en": "Entrance sign",
+            "ro": "Semnul de intrare"
+          },
+          "city": "Bacău"
+        },
+        {
+          "title": {
+            "en": "Bistrita Residential Complex",
+            "ro": "Complex Rezidential Bistrita"
+          },
+          "city": "Bacău"
+        },
+        {
+          "title": {
+            "en": "Bistrița"
+          },
+          "city": "Bacău",
+          "locality": "Poiana Largului"
+        },
+        {
+          "title": {
+            "en": "Entrance sign",
+            "ro": "Semnul de intrare"
+          },
+          "city": "Brașov"
+        },
+        {
+          "title": {
+            "en": "Villa"
+          },
+          "city": "Brașov",
+          "locality": "Bran"
+        },
+        {
+          "title": {
+            "en": "Berceni underground station",
+            "ro": "Stație de metrou Berceni"
+          },
+          "city": "București"
+        },
+        {
+          "title": {
+            "en": "Călărași entrance signs",
+            "ro": "Indicatoarele de intrare Călărași"
+          },
+          "city": "Călărași"
+        },
+        {
+          "title": {
+            "en": "Water tower",
+            "ro": "Turnul de apă"
+          },
+          "city": "Călărași"
+        },
+        {
+          "title": {
+            "en": "Entrance sign",
+            "ro": "Semnul de intrare"
+          },
+          "city": "Cernavodă"
+        },
+        {
+          "title": {
+            "en": "Artesian well",
+            "ro": "Fântână Arteziana"
+          },
+          "city": "Cernavodă"
+        },
+        {
+          "title": {
+            "en": "Orthodox old believers' church of the saints Peter and Paul",
+            "ro": "Biserica Ortodoxă de stil vechi Sf. Apostoli Petru și Pavel"
+          },
+          "city": "Cernavodă"
+        },
+        {
+          "title": {
+            "en": "Exhibited ship / entry sign"
+          },
+          "city": "Constanța"
+        },
+        {
+          "title": {
+            "en": "Agigea \"Old\" Bridge",
+            "ro": "Podul Agigea (Vechi)"
+          },
+          "city": "Constanța",
+          "locality": "Agigea"
+        },
+        {
+          "title": {
+            "en": "Fish market",
+            "ro": "Piața de pește"
+          },
+          "city": "Constanța",
+          "locality": "Năvodari"
+        },
+        {
+          "title": {
+            "en": "Crișul Repede"
+          },
+          "city": "Cluj-Napoca",
+          "locality": "Tileagd"
+        },
+        {
+          "title": {
+            "en": "Craiova entrance sign",
+            "ro": "Semnul de intrare în Craiova"
+          },
+          "city": "Craiova"
+        },
+        {
+          "title": {
+            "en": "Craiova entrance sign",
+            "ro": "Semnul de intrare în Craiova"
+          },
+          "city": "Craiova"
+        },
+        {
+          "title": {
+            "en": "Jiu"
+          },
+          "city": "Craiova",
+          "locality": "Filiași"
+        },
+        {
+          "title": {
+            "en": "Balș entrance sign",
+            "ro": "Indicativ de intrare Balș"
+          },
+          "city": "Craiova",
+          "locality": "Balș"
+        },
+        {
+          "title": {
+            "en": "Rovinari entrance signs",
+            "ro": "Indicatoarele de intrare Rovinari"
+          },
+          "city": "Craiova",
+          "locality": "Rovinari"
+        },
+        {
+          "title": {
+            "en": "Galați entrance sign",
+            "ro": "Semnul de intrare Galați"
+          },
+          "city": "Galați"
+        },
+        {
+          "title": {
+            "en": "ArcelorMittal Steelworks"
+          },
+          "city": "Galați"
+        },
+        {
+          "title": {
+            "en": "Monument"
+          },
+          "city": "Galați",
+          "locality": "Smârdan"
+        },
+        {
+          "title": {
+            "en": "Iași entrance sign",
+            "ro": "Semnul de intrare Iași"
+          },
+          "city": "Iași"
+        },
+        {
+          "title": {
+            "en": "Stone Bridge",
+            "ro": "Podul de Piatră"
+          },
+          "city": "Iași"
+        },
+        {
+          "title": {
+            "en": "Border crossing station",
+            "ro": "Punctul de trecere a frontierei"
+          },
+          "city": "Mangalia",
+          "locality": "Vama Veche"
+        },
+        {
+          "title": {
+            "en": "Râul Târgului (river)",
+            "ro": "Râul Târgului"
+          },
+          "city": "Pitești"
+        },
+        {
+          "title": {
+            "en": "Jupiter City"
+          },
+          "city": "Pitești"
+        },
+        {
+          "title": {
+            "en": "Reșița entrance sign",
+            "ro": "Semnul de intrare Reșița"
+          },
+          "city": "Reșița"
+        },
+        {
+          "title": {
+            "en": "Orșova sign",
+            "ro": "Semnul Orșova"
+          },
+          "city": "Reșița",
+          "locality": "Orșova"
+        },
+        {
+          "title": {
+            "en": "Bahna Bay",
+            "ro": "Golful Bahna"
+          },
+          "city": "Reșița",
+          "locality": "Orșova"
+        },
+        {
+          "title": {
+            "en": "Monument of the Construction of the Iron Gates Railway"
+          },
+          "city": "Reșița",
+          "locality": "Orșova"
+        },
+        {
+          "title": {
+            "en": "\"Statue of Liberty\" (Statue of the refugees who tried to escape to Serbia)"
+          },
+          "city": "Reșița",
+          "locality": "Orșova"
+        },
+        {
+          "title": {
+            "en": "Wayside cross",
+            "ro": "Troiță"
+          },
+          "city": "Reșița",
+          "locality": "Drobeta-Turnu Severin"
+        },
+        {
+          "title": {
+            "en": "Mehedinți restaurant boat",
+            "ro": "Restaurant vaporul Mehedinți"
+          },
+          "city": "Reșița",
+          "locality": "Drobeta-Turnu Severin"
+        },
+        {
+          "title": {
+            "en": "Entrance sign",
+            "ro": "Semnul de intrare"
+          },
+          "city": "Târgu Mureș"
+        },
+        {
+          "title": {
+            "en": "Church of the Holy Archangels",
+            "ro": "Biserica Sfinții Arhangheli"
+          },
+          "city": "Târgu Mureș"
+        },
+        {
+          "title": {
+            "en": "Central Park",
+            "ro": "Parcul central"
+          },
+          "city": "Târgu Mureș",
+          "locality": "Borsec"
+        }
+      ],
+      "roads": "roads.geojson"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+n	city	locality	name_en	name_local	osm
+1	Bacău		Entrance sign	Semnul de intrare	
+2	Bacău		Cathedral of the Ascension of our Lord	Catedrala Înălțarea Domnului	way/164832003
+3	Bacău		Statue of Stephen the Great	Statuia lui Ștefan cel Mare	node/1825548739
+4	Bacău		Bacău Reservoir	Acumularea Bacău	relation/2326216
+5	Bacău		Bistrita Residential Complex	Complex Rezidential Bistrita	
+6	Bacău	Poiana Largului	Poiana Teiului viaduct	Viaduct Poiana Teiului	way/24994557
+7	Bacău	Poiana Largului	Piatra Teiului	Piatra Teiului	node/1684032946
+8	Bacău	Poiana Largului	Bistrița	Bistrița	
+9	Bacău		Braniște Skete	Schitul Braniște	relation/23123380
+10	Brașov		Entrance sign	Semnul de intrare	
+11	Brașov	Bran	Bran Castle	Castelul Bran	relation/3300200
+12	Brașov	Bran	Villa	Villa	
+13	Brașov	Saschiz	Fortified church	Biserica fortificata	node/394138735
+14	București		Berceni underground station	Stație de metrou Berceni	
+15	Călărași		Călărași entrance signs	Indicatoarele de intrare Călărași	
+16	Călărași		Water tower	Turnul de apă	
+17	Călărași		Km 25 700 railway stop	Halta km. 25 700	node/373480429
+18	Cernavodă		Entrance sign	Semnul de intrare	
+19	Cernavodă		Danube - Black Sea Channel	Canalul Dunăre - Marea Neagră	way/794807394
+20	Cernavodă		Mosque	Geamia	way/277706359
+21	Cernavodă		Artesian well	Fântână Arteziana	
+22	Cernavodă		Nuclear power plant	Centrala Nucleară	way/132511267
+23	Cernavodă		Orthodox old believers' church of the saints Peter and Paul	Biserica Ortodoxă de stil vechi Sf. Apostoli Petru și Pavel	
+24	Cernavodă		Port	Portul	node/2614134402
+25	Cernavodă		Railway station	Statie de tren	node/377000907
+26	Cernavodă		Anghel Saligny Bridge	Podul Anghel Saligny	way/171375123
+27	Constanța		Exhibited ship / entry sign		
+28	Constanța	Agigea	Agigea "Old" Bridge	Podul Agigea (Vechi)	
+29	Constanța	Agigea	Agigea Lock	Ecluza Agigea	way/791539230
+30	Constanța	Agigea	Constanta South Container Terminal	Terminalul de containere Constanţa Sud	relation/13779068
+31	Constanța	Năvodari	Fish market	Piața de pește	
+32	Cluj-Napoca		Church of the Presentation of Mary	Biserica Vovidenia	way/360675999
+33	Cluj-Napoca		Church of the Birth of Mary	Biserica Nașterea Maicii Domnului	way/394615858
+34	Cluj-Napoca	Tileagd	Crișul Repede	Crișul Repede	
+35	Cluj-Napoca	Tileagd	Tileagd Dam	Baraj Tileagd	way/493042126
+36	Cluj-Napoca		Căpuș	Căpuș	node/315118788
+37	Cluj-Napoca	Turda	Turda Gorge	Cheile Turzii	node/6092321594
+38	Craiova		Craiova entrance sign	Semnul de intrare în Craiova	
+39	Craiova		Craiova entrance sign	Semnul de intrare în Craiova	
+40	Craiova		Ford Factory and Offices		relation/5162206
+41	Craiova		Tram terminal Ford	Buclă Ford	node/8423020119
+42	Craiova		Railway stop Banu Mărăcine	Halta Banu Mărăcine	node/775583852
+43	Craiova	Ișalnița	Ișalnița Power Plant	Termocentrala Ișalnița	way/421929873
+44	Craiova	Ișalnița	Tram terminal "Termo"	Termo Buclă	node/6633160218
+45	Craiova	Filiași	Jiu	Jiu	
+46	Craiova	Balș	Balș entrance sign	Indicativ de intrare Balș	
+47	Craiova	Rovinari	Rovinari entrance signs	Indicatoarele de intrare Rovinari	
+48	Galați		Galați entrance sign	Semnul de intrare Galați	
+49	Galați		Church of St. Parascheva	Biserica Cuvioasa Paraschiva	way/1202064062
+50	Galați		Lake Cătușa	Lacul Cătușa	way/12192892
+51	Galați		ArcelorMittal Steelworks		
+52	Galați		Port	Portul	way/888313989
+53	Galați	Brăila	Ferry port		node/1461349833
+54	Galați	Smârdan	Ferry port		node/276874266
+55	Galați	Smârdan	Monument		
+56	Iași		Iași entrance sign	Semnul de intrare Iași	
+57	Iași		Stone Bridge	Podul de Piatră	
+58	Iași		Nicolina railway station	Gara Nicolina	node/253038028
+59	Iași		Thermal power station	Termocentrala	relation/17912112
+60	Iași		Tram loop Tutora		node/2906531325
+61	Mangalia		Garrison church of St. Mary	Biserica militară de garnizoană Sfânta Maria	way/1181989873
+62	Mangalia		Navy Museum	Muzeul Marinei	node/767844596
+63	Mangalia		Shipyard		way/588981059
+64	Mangalia	Vama Veche	Border crossing station	Punctul de trecere a frontierei	
+65	Pitești		Râul Târgului (river)	Râul Târgului	
+66	Pitești	Mioveni	Dacia factory	Uzinele Dacia	way/88173117
+67	Pitești		Slava Furniture	Mobila Slava	node/1503633700
+68	Pitești		Râul Doamnei (river)	Râul Doamnei	way/27615843
+69	Pitești		Argeș	Argeș	way/227837617
+70	Pitești		Golești water reservoir	Lacul de acumulare Golești	relation/1308626
+71	Pitești		Jupiter City	Jupiter City	
+72	Pitești		Piteşti customs office	Vamă Piteşti	way/256623164
+73	Pitești		Arpechim	Arpechim	way/88172678
+74	Reșița		Reșița entrance sign	Semnul de intrare Reșița	
+75	Reșița		Reșița Sud railway station	Gara Reșița Sud	node/2225431198
+76	Reșița		Cathedral of the Assumption	Catedrala Adormirea Maicii Domnului	way/538185157
+77	Reșița		Lutheran church	Biserica Evanghelică	way/539482253
+78	Reșița		Steelworks		way/471124411
+79	Reșița		Mary of the Snows church	Biserica Maria Zăpezii	way/539482255
+80	Reșița		Bârzava	Bârzava	way/24041908
+81	Reșița	Orșova	Orșova sign	Semnul Orșova	
+82	Reșița	Orșova	Orșova railway station	Gara Orșova	node/14182501006
+83	Reșița	Orșova	Iron Gates hydroelectric power plant	Hidrocentrala Porțile de Fier	relation/10245510
+84	Reșița	Orșova	Bahna Bay	Golful Bahna	
+85	Reșița	Orșova	Monument of the Construction of the Iron Gates Railway		
+86	Reșița	Orșova	"Statue of Liberty" (Statue of the refugees who tried to escape to Serbia)		
+87	Reșița	Drobeta-Turnu Severin	Wayside cross	Troiță	
+88	Reșița	Drobeta-Turnu Severin	Mehedinți restaurant boat	Restaurant vaporul Mehedinți	
+89	Târgu Mureș		Entrance sign	Semnul de intrare	
+90	Târgu Mureș		Church of the Holy Archangels	Biserica Sfinții Arhangheli	
+91	Târgu Mureș		Sapientia Hungarian University of Transylvania	Sapientia Erdélyi Magyar Tudományegyetem	way/167636282
+92	Târgu Mureș		Azomureș	Azomureș	way/88175519
+93	Târgu Mureș		Turbine Canal	Canalul Turbinei	way/31530214
+94	Târgu Mureș		Hotel Arena, Restaurant Zeppelin		way/1362355621
+95	Târgu Mureș		Republic Square	Piața Republicii	way/188072060
+96	Târgu Mureș	Petelea	Petelea railway stop	Halta Petelea	node/3160933182
+97	Târgu Mureș	Reghin	Central Park	Parcul central	way/222934036
+98	Târgu Mureș	Borsec	Central Park	Parcul central	
+99	Timișoara		Timișoara Est railway station	Gara Timișoara Est	node/14394738377
+100	Timișoara	Radna	Maria Radna monastery	Mănăstirea Maria Radna	way/231691229

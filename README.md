@@ -1,0 +1,41 @@
+# Euro Truck Simulator 2: the real places
+
+GuideJSON guides to the real-world landmarks that Euro Truck Simulator 2 recreates, one guide per country. Each guide places the landmarks on the map where they really stand, and shows the game's roads as a highlight under the real ones. They open in [Basilical Heritage](https://basilicalheritage.com).
+
+| Country | Guide | Open on the map |
+|---|---|---|
+| Romania (Road to the Black Sea) | [romania/romania.guide.json](romania/romania.guide.json) | [basilicalheritage.com/map?guide=…/romania.guide.json](https://basilicalheritage.com/map?guide=https://raw.githubusercontent.com/petervelosy/ets2-heritage-guides/main/romania/romania.guide.json) |
+| Iceland | [iceland/iceland.guide.json](iceland/iceland.guide.json) | [basilicalheritage.com/map?guide=…/iceland.guide.json](https://basilicalheritage.com/map?guide=https://raw.githubusercontent.com/petervelosy/ets2-heritage-guides/main/iceland/iceland.guide.json) |
+
+On a phone with Basilical Heritage installed, the link opens the app. Elsewhere it opens the web map.
+
+## Editing on GitHub
+
+Open a guide file, press the pencil, change it and commit. The link above shows the change within a few minutes, because GitHub caches raw files for about five minutes. To try a branch before merging it, replace `main` in the link with the branch's name.
+
+What you can change by hand:
+- a landmark's `title`, `subtitle` and `content` (text in paragraphs, by language);
+- `links` and pictures;
+- the guide's `title`, `description` and the like, in `guide.config.json`. A rebuild copies them into the guide.
+
+A rebuild keeps whatever was written into a station by hand, except the fields the build makes itself: `title`, `subtitle`, `anchor`, `sources`, `extensions`. Titles and places therefore belong in `landmarks.tsv`.
+
+## Building a guide
+
+Needs Node 18+ and [osmium-tool](https://osmcode.org/osmium-tool/), plus a [Geofabrik](https://download.geofabrik.de/europe.html) extract of the country:
+
+```
+node tools/build.mjs iceland iceland-latest.osm.pbf
+```
+
+- `landmarks.tsv`: one landmark per row, with the OpenStreetMap object it stands on (`way/108335182`). An empty `osm` column means the landmark is listed but not placed (an entrance sign, a mural nobody has mapped yet). To place one, add its object here and rebuild.
+- `roads.tsv`: the game's roads, as road numbers from one place to another (a place's name, or `lat,lon`). The build takes the OpenStreetMap ways carrying that number between the two places and writes them to `roads.geojson`.
+
+Every landmark carries its OpenStreetMap tags, so the app can say what each one is. A rebuild on a fresh extract therefore picks up any tagging done since the last one.
+
+## Sources and licences
+
+- Guides: CC BY-SA 4.0.
+- Landmark lists: [Truck Simulator Wiki](https://truck-simulator.fandom.com), CC BY-SA 3.0.
+- Places, tags and road geometry: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
+- The format: GuideJSON 1.0.

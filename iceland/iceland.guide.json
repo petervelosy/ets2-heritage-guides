@@ -1,0 +1,3044 @@
+{
+  "guidejson": "1.0",
+  "id": "gj:basilical:guides/ets2/iceland",
+  "kind": "collection",
+  "version": "1.0.0",
+  "title": {
+    "en": "Iceland in Euro Truck Simulator 2",
+    "is": "Ísland í Euro Truck Simulator 2"
+  },
+  "subtitle": {
+    "en": "The real places behind the Iceland map"
+  },
+  "description": {
+    "en": "The real-world landmarks the game's Iceland recreates, from Hallgrímskirkja to Jökulsárlón, on the map where they really stand. Landmarks from the Truck Simulator Wiki's pages on the Iceland DLC and its cities."
+  },
+  "languages": [
+    "en",
+    "is"
+  ],
+  "defaultLanguage": "en",
+  "publisher": {
+    "name": "Basilical Heritage",
+    "url": "https://basilicalheritage.com"
+  },
+  "license": "CC-BY-SA-4.0",
+  "attribution": [
+    {
+      "text": "Map data © OpenStreetMap contributors, ODbL",
+      "url": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "text": "Landmark list: Truck Simulator Wiki, CC BY-SA 3.0",
+      "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland"
+    }
+  ],
+  "created": "2026-12-17",
+  "updated": "2026-12-17",
+  "region": {
+    "name": {
+      "en": "Iceland"
+    },
+    "wikidata": "Q189",
+    "center": {
+      "lat": 64.9,
+      "lon": -18.6
+    },
+    "zoom": 6,
+    "bbox": [
+      -23.71,
+      63.41,
+      -14.4,
+      66.2
+    ]
+  },
+  "tags": [
+    "games"
+  ],
+  "stations": [
+    {
+      "id": "l2",
+      "title": {
+        "en": "Central Bank of Iceland",
+        "is": "Seðlabanki Íslands"
+      },
+      "subtitle": {
+        "en": "Reykjavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 4740863
+        },
+        "wikidata": "Q1195916",
+        "location": {
+          "lat": 64.14892,
+          "lon": -21.932078
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "public",
+            "building:levels": "5",
+            "building:part": "no",
+            "name": "Seðlabanki Íslands",
+            "wikidata": "Q1195916",
+            "wikipedia": "is:Seðlabanki Íslands"
+          }
+        }
+      }
+    },
+    {
+      "id": "l3",
+      "title": {
+        "en": "Dugguvogur 52"
+      },
+      "subtitle": {
+        "en": "Reykjavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 158260090
+        },
+        "location": {
+          "lat": 64.128717,
+          "lon": -21.848503
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "ref:HNITNUM": "10009285",
+            "roof:colour": "white",
+            "start_date": "1988"
+          }
+        }
+      }
+    },
+    {
+      "id": "l4",
+      "title": {
+        "en": "Hallgrímskirkja"
+      },
+      "subtitle": {
+        "en": "Reykjavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 6184378
+        },
+        "wikidata": "Q271466",
+        "location": {
+          "lat": 64.141767,
+          "lon": -21.926673
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "architect": "Guðjón Samúelsson",
+            "architect:wikipedia": "en:Guðjón Samúelsson",
+            "building": "church",
+            "church": "Church of Iceland",
+            "denomination": "lutheran",
+            "name": "Hallgrímskirkja",
+            "name:ru": "Хадльгримскиркья",
+            "name:zh-Hans": "哈德格里米尔教堂",
+            "name:zh-Hant": "哈德格里米爾教堂",
+            "opening_hours": "Mo-Su 09:00-20:00",
+            "opening_hours:note": "maybe current opening hours are CoViD dependent. Previous: Oct-Apr 09:00-17:00; May-Sep 09:00-21:00",
+            "payment:mastercard": "yes",
+            "payment:visa": "yes",
+            "ref:HNITNUM": "10005633",
+            "religion": "christian",
+            "start_date": "1986-10-26",
+            "tourism": "attraction",
+            "website": "https://www.hallgrimskirkja.is",
+            "wheelchair": "yes",
+            "wikidata": "Q271466",
+            "wikipedia": "en:Hallgrímskirkja",
+            "wikipedia:is": "Hallgrímskirkja (Reykjavík)"
+          }
+        }
+      }
+    },
+    {
+      "id": "l5",
+      "title": {
+        "en": "Harpa Concert Hall and Conference Centre",
+        "is": "Harpa"
+      },
+      "subtitle": {
+        "en": "Reykjavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 108335182
+        },
+        "wikidata": "Q1783706",
+        "location": {
+          "lat": 64.150371,
+          "lon": -21.932806
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "theatre",
+            "atm": "no",
+            "building": "yes",
+            "building:material": "glass",
+            "height": "43",
+            "name": "Harpa",
+            "name:zh": "哈帕音乐厅",
+            "ref:HNITNUM": "10092208",
+            "theatre:type": "concert_hall",
+            "website": "https://www.harpa.is/",
+            "wheelchair": "yes",
+            "wikidata": "Q1783706",
+            "wikimedia_commons": "Category:Harpa (concert hall)",
+            "wikipedia": "is:Harpa (tónlistar- og ráðstefnuhús)"
+          }
+        }
+      }
+    },
+    {
+      "id": "l6",
+      "title": {
+        "en": "Ingólfur Arnarson Statue",
+        "is": "Ingólfur Arnarson"
+      },
+      "subtitle": {
+        "en": "Reykjavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 1470797144
+        },
+        "location": {
+          "lat": 64.1478,
+          "lon": -21.933052
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "artist_name": "Einar Jónsson",
+            "historic": "memorial",
+            "memorial": "statue",
+            "name": "Ingólfur Arnarson"
+          }
+        }
+      }
+    },
+    {
+      "id": "l7",
+      "title": {
+        "en": "Reykjavík Maritime Museum",
+        "is": "Sjóminjasafnið í Reykjavík"
+      },
+      "subtitle": {
+        "en": "Reykjavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 4888480254
+        },
+        "wikidata": "Q7929434",
+        "location": {
+          "lat": 64.153311,
+          "lon": -21.948576
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "museum": "history",
+            "name": "Sjóminjasafnið í Reykjavík",
+            "name:en": "Reykjavík Maritime Museum",
+            "operator": "Borg­ar­sögu­safn",
+            "tourism": "museum",
+            "website": "https://borgarsogusafn.is/",
+            "wikidata": "Q7929434",
+            "wikipedia": "is:Sjóminjasafnið í Reykjavík"
+          }
+        }
+      }
+    },
+    {
+      "id": "l8",
+      "title": {
+        "en": "Saga Museum"
+      },
+      "subtitle": {
+        "en": "Reykjavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 106469186
+        },
+        "wikidata": "Q16335762",
+        "location": {
+          "lat": 64.152579,
+          "lon": -21.951339
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "retail",
+            "fee": "yes",
+            "museum": "history",
+            "name": "Saga Museum",
+            "opening_date": "2014-07-01",
+            "opening_hours": "Mo-Su 10:00-18:00",
+            "ref:HNITNUM": "10011419",
+            "start_date": "1925",
+            "tourism": "museum",
+            "website": "https://sagamuseum.is/",
+            "wikidata": "Q16335762"
+          }
+        }
+      }
+    },
+    {
+      "id": "l9",
+      "title": {
+        "en": "The Sun Voyager",
+        "is": "Sólfar"
+      },
+      "subtitle": {
+        "en": "Reykjavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 295480918
+        },
+        "wikidata": "Q1141052",
+        "location": {
+          "lat": 64.147607,
+          "lon": -21.922261
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "artist_name": "Jón Gunnar Árnason",
+            "artwork_type": "sculpture",
+            "material": "aluminium",
+            "name": "Sólfar",
+            "name:de": "Sonnenschiff",
+            "name:en": "Sun Voyager",
+            "name:fr": "Voyageur du Soleil",
+            "name:zh": "太陽航海者",
+            "start_date": "1990",
+            "tourism": "artwork",
+            "wheelchair": "limited",
+            "wikidata": "Q1141052",
+            "wikipedia": "is:Sólfar",
+            "wikipedia:en": "The Sun Voyager",
+            "wikipedia:fr": "Le Voyageur du Soleil"
+          }
+        }
+      }
+    },
+    {
+      "id": "l11",
+      "title": {
+        "en": "Vatnsstígur 16-22",
+        "is": "Vatnsstígur 16–22"
+      },
+      "subtitle": {
+        "en": "Reykjavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 363662749
+        },
+        "location": {
+          "lat": 64.147057,
+          "lon": -21.924568
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "apartments",
+            "building:colour": "#333333",
+            "building:levels": "4",
+            "roof:colour": "#A8A8A8",
+            "start_date": "2008"
+          }
+        }
+      }
+    },
+    {
+      "id": "l12",
+      "title": {
+        "en": "Akureyri Art Museum",
+        "is": "Listasafnið á Akureyri"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 707030896
+        },
+        "wikidata": "Q1629739",
+        "location": {
+          "lat": 65.680402,
+          "lon": -18.091969
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "charge": "2400 ISK",
+            "email": "listak@listak.is",
+            "fee": "yes",
+            "name": "Listasafnið á Akureyri",
+            "name:en": "Akureyri Art Museum",
+            "opening_hours": "Jun-Aug 10:00-17:00; Sep-May 12:00-17:00; Dec 24-Dec 25 off; Dec 31-Jan 01 off",
+            "phone": "+354 461 2610",
+            "tourism": "gallery",
+            "website": "https://www.listak.is/",
+            "wheelchair": "yes",
+            "wikidata": "Q1629739",
+            "wikipedia": "is:Listasafnið á Akureyri",
+            "wikipedia:en": "en:Akureyri Art Museum"
+          }
+        }
+      }
+    },
+    {
+      "id": "l13",
+      "title": {
+        "en": "Akureyri Church",
+        "is": "Akureyrarkirkja"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 423894179
+        },
+        "wikidata": "Q2301279",
+        "location": {
+          "lat": 65.679753,
+          "lon": -18.091094
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "architect": "Guðjón Samúelsson",
+            "building": "church",
+            "church": "Þjóðkirkjan",
+            "denomination": "lutheran",
+            "name": "Akureyrarkirkja",
+            "opening_hours": "Mo-Fr 09:00-16:00",
+            "religion": "christian",
+            "start_date": "1939",
+            "wheelchair": "yes",
+            "wikidata": "Q2301279",
+            "wikipedia": "is:Akureyrarkirkja"
+          }
+        }
+      }
+    },
+    {
+      "id": "l14",
+      "title": {
+        "en": "Akureyri International Airport",
+        "is": "Akureyrarflugvöllur"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 564066900
+        },
+        "wikidata": "Q1430749",
+        "location": {
+          "lat": 65.655817,
+          "lon": -18.070802
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "aerodrome:type": "international",
+            "aeroway": "aerodrome",
+            "city_served": "Akureyri",
+            "ele": "2.74",
+            "iata": "AEY",
+            "icao": "BIAR",
+            "ifr": "yes",
+            "name": "Akureyrarflugvöllur",
+            "name:en": "Akureyri Airport",
+            "name:is": "Akureyrarflugvöllur",
+            "owner": "Isavia",
+            "vfr": "yes",
+            "website": "https://www.isavia.is/en/akureyri-airport",
+            "wikidata": "Q1430749",
+            "wikipedia": "is:Akureyrarflugvöllur",
+            "wikipedia:en": "Akureyri Airport"
+          }
+        }
+      }
+    },
+    {
+      "id": "l15",
+      "title": {
+        "en": "Akureyri Theatre",
+        "is": "Leikfélag Akureyrar"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 321007263
+        },
+        "location": {
+          "lat": 65.677116,
+          "lon": -18.089752
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "theatre",
+            "name": "Leikfélag Akureyrar"
+          }
+        }
+      }
+    },
+    {
+      "id": "l16",
+      "title": {
+        "en": "Akureyri Whale Watching Center"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 4346235576
+        },
+        "location": {
+          "lat": 65.683279,
+          "lon": -18.085628
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Elding — Whale watching Akureyi",
+            "office": "travel_agent",
+            "opening_hours": "Mo-Su 10:00-14:00",
+            "shop": "travel_agency"
+          }
+        }
+      }
+    },
+    {
+      "id": "l17",
+      "title": {
+        "en": "Austurbrú 16-18",
+        "is": "Austurbrú 16–18"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 1253610533
+        },
+        "location": {
+          "lat": 65.678711,
+          "lon": -18.088522
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "apartments",
+            "start_date": "2024"
+          }
+        }
+      }
+    },
+    {
+      "id": "l18",
+      "title": {
+        "en": "Farið (sculpture)",
+        "is": "Farið"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 4344609323
+        },
+        "location": {
+          "lat": 65.684511,
+          "lon": -18.084644
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "artist_name": "Pétur Bjarnason",
+            "artwork_type": "sculpture",
+            "inscription:is": "Gjöf Flugleiða h.f. til Akureyrarbæjar í tilefni af fimmtíu ára samfelldu atvinnuflugi á Íslandi, er hófst með stofnun Flugfélags Akureyrar h.f. 3. júní 1937",
+            "name": "Farið",
+            "tourism": "artwork"
+          }
+        }
+      }
+    },
+    {
+      "id": "l19",
+      "title": {
+        "en": "Hafnarstræti 91"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 423880185
+        },
+        "location": {
+          "lat": 65.680938,
+          "lon": -18.090033
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "apartments",
+            "start_date": "1930"
+          }
+        }
+      }
+    },
+    {
+      "id": "l20",
+      "title": {
+        "en": "Hafnarstræti 92"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 423894164
+        },
+        "location": {
+          "lat": 65.680815,
+          "lon": -18.089002
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "start_date": "1900"
+          }
+        }
+      }
+    },
+    {
+      "id": "l21",
+      "title": {
+        "en": "Hafnarstræti 94"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 423675314
+        },
+        "location": {
+          "lat": 65.681146,
+          "lon": -18.089293
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "start_date": "1909"
+          }
+        }
+      }
+    },
+    {
+      "id": "l22",
+      "title": {
+        "en": "Hof Cultural and Conference Centre",
+        "is": "Menningarhúsið Hof"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 423897306
+        },
+        "location": {
+          "lat": 65.683358,
+          "lon": -18.087441
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "arts_centre",
+            "building": "yes",
+            "building:levels": "4",
+            "name": "Menningarhúsið Hof",
+            "start_date": "2009",
+            "toilets:wheelchair": "yes",
+            "wheelchair": "yes"
+          }
+        }
+      }
+    },
+    {
+      "id": "l23",
+      "title": {
+        "en": "Hótel Kea"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 851174099
+        },
+        "location": {
+          "lat": 65.680558,
+          "lon": -18.08979
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Hótel Kea",
+            "name:en": "Hotel Kea",
+            "name:is": "Hótel Kea",
+            "operator": "Keahotels",
+            "phone": "+354 460 2000",
+            "smoking": "outside",
+            "tourism": "hotel",
+            "website": "https://www.keahotels.is/Hotel-Kea",
+            "wheelchair": "yes"
+          }
+        }
+      }
+    },
+    {
+      "id": "l24",
+      "title": {
+        "en": "K16 Apartments",
+        "is": "Kaupvangsstræti 16"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 990532556
+        },
+        "location": {
+          "lat": 65.680067,
+          "lon": -18.092972
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "start_date": "1922"
+          }
+        }
+      }
+    },
+    {
+      "id": "l25",
+      "title": {
+        "en": "Kaupvangsstræti 1"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 423894155
+        },
+        "location": {
+          "lat": 65.680843,
+          "lon": -18.088119
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "start_date": "1996"
+          }
+        }
+      }
+    },
+    {
+      "id": "l26",
+      "title": {
+        "en": "Kaupvangsstræti 6"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 423880192
+        },
+        "location": {
+          "lat": 65.680679,
+          "lon": -18.090995
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "start_date": "1907"
+          }
+        }
+      }
+    },
+    {
+      "id": "l27",
+      "title": {
+        "en": "Kaupvangsstræti 19-23",
+        "is": "Kaupvangsstræti 19–23"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 439368225
+        },
+        "location": {
+          "lat": 65.680288,
+          "lon": -18.091323
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "start_date": "1937"
+          }
+        }
+      }
+    },
+    {
+      "id": "l28",
+      "title": {
+        "en": "Nökkvi Sailing Club",
+        "is": "Siglingaklúbburinn Nökkvi"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 8977590963
+        },
+        "location": {
+          "lat": 65.67237,
+          "lon": -18.083357
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "club": "sport",
+            "leisure": "sailing_club",
+            "name": "Siglingaklúbburinn Nökkvi",
+            "sport": "sailing"
+          }
+        }
+      }
+    },
+    {
+      "id": "l29",
+      "title": {
+        "en": "Sigling (sculpture)",
+        "is": "Sigling"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 3272584574
+        },
+        "location": {
+          "lat": 65.677644,
+          "lon": -18.087758
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "artist_name": "Jón Gunnar Árnason",
+            "artwork_type": "sculpture",
+            "name": "Sigling",
+            "tourism": "artwork"
+          }
+        }
+      }
+    },
+    {
+      "id": "l30",
+      "title": {
+        "en": "World Class Strandgata",
+        "is": "World Class"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 13416805535
+        },
+        "location": {
+          "lat": 65.683915,
+          "lon": -18.085386
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "branch": "Strandgata",
+            "brand": "World Class",
+            "brand:wikidata": "Q102350789",
+            "email": "afgreidslastrandgata@worldclass.is",
+            "leisure": "fitness_centre",
+            "name": "World Class",
+            "opening_hours": "Mo-Th 05:50-21:30; Fr 05:50-19:30; Sa 09:00-15:30; Su 14:00-17:30",
+            "phone": "+354 461 4444",
+            "website": "https://www.worldclass.is"
+          }
+        }
+      }
+    },
+    {
+      "id": "l32",
+      "title": {
+        "en": "Blönduós Church",
+        "is": "Blönduóskirkja"
+      },
+      "subtitle": {
+        "en": "Blönduós"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 197268699
+        },
+        "location": {
+          "lat": 65.659748,
+          "lon": -20.280324
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "denomination": "protestant",
+            "email": "blonduoskirkja@gmail.com",
+            "name": "Blönduóskirkja",
+            "ref:HNITNUM": "10006109",
+            "religion": "christian",
+            "start_date": "1993-05-01",
+            "wheelchair": "yes"
+          }
+        }
+      }
+    },
+    {
+      "id": "l33",
+      "title": {
+        "en": "HSN Blönduós (health centre)",
+        "is": "HSN Blönduós"
+      },
+      "subtitle": {
+        "en": "Blönduós"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 785717155
+        },
+        "location": {
+          "lat": 65.656621,
+          "lon": -20.280347
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "hospital",
+            "healthcare": "hospital",
+            "name": "HSN Blönduós"
+          }
+        }
+      }
+    },
+    {
+      "id": "l34",
+      "title": {
+        "en": "Borgarnes sculpture",
+        "is": "Brákin"
+      },
+      "subtitle": {
+        "en": "Borgarnes"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 4652162827
+        },
+        "location": {
+          "lat": 64.535593,
+          "lon": -21.922628
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "artist_name": "Bjarni Þór Bjarnason",
+            "artwork_type": "sculpture",
+            "image": "https://en.wikipedia.org/wiki/File:Minnismerki_um_%C3%9Eorger%C3%B0i_br%C3%A1k_-_4.jpg",
+            "material": "concrete;metal",
+            "name": "Brákin",
+            "start_date": "1997",
+            "subject:wikidata": "Q97260129",
+            "tourism": "artwork"
+          }
+        }
+      }
+    },
+    {
+      "id": "l35",
+      "title": {
+        "en": "Egilsstaðir Airport",
+        "is": "Egilsstaðaflugvöllur"
+      },
+      "subtitle": {
+        "en": "Egilsstaðir"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 564062245
+        },
+        "wikidata": "Q974363",
+        "location": {
+          "lat": 65.281375,
+          "lon": -14.401762
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "aerodrome:type": "international",
+            "aeroway": "aerodrome",
+            "closest_town": "Egilsstaðir",
+            "ele": "23",
+            "iata": "EGS",
+            "icao": "BIEG",
+            "name": "Egilsstaðaflugvöllur",
+            "name:en": "Egilsstaðir Airport",
+            "name:is": "Egilsstaðaflugvöllur",
+            "operator": "Civil Government",
+            "ref": "EGS",
+            "website": "https://www.innanlandsflugvellir.is/egilsstadaflugvollur",
+            "wikidata": "Q974363",
+            "wikipedia": "is:Egilsstaðaflugvöllur"
+          }
+        }
+      }
+    },
+    {
+      "id": "l37",
+      "title": {
+        "en": "Hólmavík Airport",
+        "is": "Hólmavíkurflugvöllur"
+      },
+      "subtitle": {
+        "en": "Hólmavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 564070202
+        },
+        "wikidata": "Q12693056",
+        "location": {
+          "lat": 65.702727,
+          "lon": -21.697818
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "aeroway": "aerodrome",
+            "ele": "26",
+            "iata": "HVK",
+            "icao": "BIHK",
+            "name": "Hólmavíkurflugvöllur",
+            "name:en": "Hólmavík Airport",
+            "wikidata": "Q12693056",
+            "wikipedia": "en:Hólmavík Airport"
+          }
+        }
+      }
+    },
+    {
+      "id": "l38",
+      "title": {
+        "en": "Húsavík Church",
+        "is": "Húsavíkurkirkja"
+      },
+      "subtitle": {
+        "en": "Húsavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 42998183
+        },
+        "wikidata": "Q16429000",
+        "location": {
+          "lat": 66.045824,
+          "lon": -17.342227
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "building:levels": "2",
+            "denomination": "lutheran",
+            "name": "Húsavíkurkirkja",
+            "ref:HNITNUM": "10006191",
+            "religion": "christian",
+            "wheelchair": "no",
+            "wikidata": "Q16429000",
+            "wikipedia": "is:Húsavíkurkirkja"
+          }
+        }
+      }
+    },
+    {
+      "id": "l39",
+      "title": {
+        "en": "Húsavík Swimming Pool",
+        "is": "Sundlaug Húsavíkur"
+      },
+      "subtitle": {
+        "en": "Húsavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 724295269
+        },
+        "location": {
+          "lat": 66.049265,
+          "lon": -17.346444
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "indoor": "no",
+            "leisure": "sports_centre",
+            "name": "Sundlaug Húsavíkur",
+            "opening_hours": "Mo-Fr 06:45-21:00; Sa-Su 10:00-18:00",
+            "outdoor": "yes",
+            "sport": "swimming"
+          }
+        }
+      }
+    },
+    {
+      "id": "l41",
+      "title": {
+        "en": "Ísafjörður Airport",
+        "is": "Ísafjarðarflugvöllur"
+      },
+      "subtitle": {
+        "en": "Ísafjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 563740076
+        },
+        "wikidata": "Q1433313",
+        "location": {
+          "lat": 66.055454,
+          "lon": -23.141058
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "aerodrome:type": "regional",
+            "aeroway": "aerodrome",
+            "ele": "2.4",
+            "iata": "IFJ",
+            "icao": "BIIS",
+            "internet_access": "wlan",
+            "internet_access:fee": "no",
+            "name": "Ísafjarðarflugvöllur",
+            "name:en": "Ísafjörður Airport",
+            "operator": "ISAVIA",
+            "operator:type": "public",
+            "wikidata": "Q1433313"
+          }
+        }
+      }
+    },
+    {
+      "id": "l42",
+      "title": {
+        "en": "Ísafjörður Church",
+        "is": "Ísafjarðarkirkja"
+      },
+      "subtitle": {
+        "en": "Ísafjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 549714299
+        },
+        "wikidata": "Q4203742",
+        "location": {
+          "lat": 66.075477,
+          "lon": -23.124354
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "church": "Church of Iceland",
+            "denomination": "lutheran",
+            "name": "Ísafjarðarkirkja",
+            "old_name": "Eyrarkirkja",
+            "ref:HNITNUM": "10006162",
+            "religion": "christian",
+            "start_date": "1993",
+            "wikidata": "Q4203742",
+            "wikipedia": "is:Ísafjarðarkirkja"
+          }
+        }
+      }
+    },
+    {
+      "id": "l43",
+      "title": {
+        "en": "Westfjords Healthcare Institute",
+        "is": "Sjúkrahúsið og heilsugæslan á Ísafirði"
+      },
+      "subtitle": {
+        "en": "Ísafjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 430860187
+        },
+        "location": {
+          "lat": 66.075137,
+          "lon": -23.127915
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "hospital",
+            "emergency": "yes",
+            "healthcare": "hospital",
+            "name": "Sjúkrahúsið og heilsugæslan á Ísafirði",
+            "operator": "Heilbrigðisstofnun Vestfjarða",
+            "operator:type": "public"
+          }
+        }
+      }
+    },
+    {
+      "id": "l44",
+      "title": {
+        "en": "Aurora Hotel",
+        "is": "Airport Hotel Aurora"
+      },
+      "subtitle": {
+        "en": "Keflavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 11110428905
+        },
+        "wikidata": "Q111409576",
+        "location": {
+          "lat": 63.998059,
+          "lon": -22.628518
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "email": "airport@hotelairport.is",
+            "internet_access": "wlan",
+            "internet_access:fee": "customers",
+            "name": "Airport Hotel Aurora Star",
+            "name:en": "Airport Hotel Aurora",
+            "payment:cash": "yes",
+            "payment:credit_cards": "yes",
+            "payment:debit_cards": "yes",
+            "phone": "+354 595 1900",
+            "rooms": "72",
+            "smoking": "no",
+            "tourism": "hotel",
+            "website": "https://hotelairport.is/",
+            "wheelchair": "yes",
+            "wikidata": "Q111409576"
+          }
+        }
+      }
+    },
+    {
+      "id": "l45",
+      "title": {
+        "en": "Keflavík International Airport",
+        "is": "Keflavíkurflugvöllur"
+      },
+      "subtitle": {
+        "en": "Keflavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 6584878
+        },
+        "wikidata": "Q139921",
+        "location": {
+          "lat": 63.982067,
+          "lon": -22.609009
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "aerodrome": "international",
+            "aerodrome:type": "international",
+            "aeroway": "aerodrome",
+            "city_served": "Reykjavík",
+            "ele": "52",
+            "iata": "KEF",
+            "icao": "BIKF",
+            "name": "Keflavíkurflugvöllur",
+            "name:de": "Flughafen Keflavík",
+            "name:en": "Keflavík International Airport",
+            "name:fr": "Aéroport international de Keflavík",
+            "name:it": "Aeroporto Internazionale Keflavík",
+            "name:ru": "Аэропорт Кеблавик",
+            "name:sv": "Keflavíks internationella flygplats",
+            "name:zh": "凯夫拉维克国际机场",
+            "operator": "Leifur Eiriksson Air Terminal Ltd.",
+            "owner": "Keflavik Airport Administration",
+            "website": "https://www.kefairport.is/",
+            "wikidata": "Q139921",
+            "wikipedia": "is:Keflavíkurflugvöllur"
+          }
+        }
+      }
+    },
+    {
+      "id": "l46",
+      "title": {
+        "en": "Rainbow (sculpture)",
+        "is": "Regnbogi"
+      },
+      "subtitle": {
+        "en": "Keflavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 4170047580
+        },
+        "location": {
+          "lat": 63.998968,
+          "lon": -22.62578
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "artist_name": "Rúrí",
+            "artwork_type": "sculpture",
+            "height": "24",
+            "material": "glass",
+            "name": "Regnbogi",
+            "name:en": "Rainbow",
+            "name:is": "Regnbogi",
+            "tourism": "artwork"
+          }
+        }
+      }
+    },
+    {
+      "id": "l47",
+      "title": {
+        "en": "The Jet Nest",
+        "is": "Þotuhreiðrið"
+      },
+      "subtitle": {
+        "en": "Keflavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 297125342
+        },
+        "location": {
+          "lat": 63.997479,
+          "lon": -22.623488
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "area": "yes",
+            "artist_name": "Magnús Tómasson",
+            "artwork_type": "sculpture",
+            "material": "steel",
+            "name": "Þotuhreiðrið",
+            "name:en": "The Jet Nest",
+            "ref:HNITNUM": "10116437",
+            "start_date": "1990",
+            "tourism": "artwork"
+          }
+        }
+      }
+    },
+    {
+      "id": "l49",
+      "title": {
+        "en": "Klif Community Center",
+        "is": "Félagsheimili Klif"
+      },
+      "subtitle": {
+        "en": "Ólafsvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 385909742
+        },
+        "location": {
+          "lat": 64.892464,
+          "lon": -23.694281
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "name": "Félagsheimili Klif"
+          }
+        }
+      }
+    },
+    {
+      "id": "l50",
+      "title": {
+        "en": "Norðurtangi 1"
+      },
+      "subtitle": {
+        "en": "Ólafsvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 223927221
+        },
+        "location": {
+          "lat": 64.897483,
+          "lon": -23.709071
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes"
+          }
+        }
+      }
+    },
+    {
+      "id": "l51",
+      "title": {
+        "en": "Ólafsvík Church",
+        "is": "Ólafsvíkurkirkja"
+      },
+      "subtitle": {
+        "en": "Ólafsvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 223927501
+        },
+        "wikidata": "Q25591298",
+        "location": {
+          "lat": 64.895409,
+          "lon": -23.713299
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "name": "Ólafsvíkurkirkja",
+            "ref:HNITNUM": "10006150",
+            "religion": "christian",
+            "website": "https://www.kirkjanokkar.is/",
+            "wikidata": "Q25591298"
+          }
+        }
+      }
+    },
+    {
+      "id": "l55",
+      "title": {
+        "en": "Hótel Selfoss"
+      },
+      "subtitle": {
+        "en": "Selfoss"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 821571827
+        },
+        "location": {
+          "lat": 63.937405,
+          "lon": -21.005899
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "contact:email": "info@hotelselfoss.is",
+            "contact:fax": "+354 482 2524",
+            "contact:phone": "+354 480 2500",
+            "contact:website": "https://www.hotelselfoss.is/",
+            "internet_access": "wlan",
+            "name": "Hotel Selfoss",
+            "tourism": "hotel"
+          }
+        }
+      }
+    },
+    {
+      "id": "l56",
+      "title": {
+        "en": "Ölfusá Bridge",
+        "is": "Ölfusárbrú"
+      },
+      "subtitle": {
+        "en": "Selfoss"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 746242141
+        },
+        "wikidata": "Q16420552",
+        "location": {
+          "lat": 63.938641,
+          "lon": -21.004663
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "bridge": "yes",
+            "bridge:structure": "suspension",
+            "layer": "1",
+            "man_made": "bridge",
+            "name": "Ölfusárbrú",
+            "wikidata": "Q16420552",
+            "wikipedia": "is:Ölfusárbrú"
+          }
+        }
+      }
+    },
+    {
+      "id": "l57",
+      "title": {
+        "en": "Selfoss Church",
+        "is": "Selfosskirkja"
+      },
+      "subtitle": {
+        "en": "Selfoss"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 242329624
+        },
+        "wikidata": "Q16425161",
+        "location": {
+          "lat": 63.938318,
+          "lon": -21.009394
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "name": "Selfosskirkja",
+            "ref:HNITNUM": "10091876",
+            "religion": "christian",
+            "start_date": "1957",
+            "wikidata": "Q16425161"
+          }
+        }
+      }
+    },
+    {
+      "id": "l58",
+      "title": {
+        "en": "The Old Dairy Selfoss",
+        "is": "Mjólkurbúið"
+      },
+      "subtitle": {
+        "en": "Selfoss"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 9214498536
+        },
+        "location": {
+          "lat": 63.937062,
+          "lon": -21.004236
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "food_court",
+            "indoor_seating": "yes",
+            "name": "Mjólkurbúið",
+            "name:en": "The Old Dairy",
+            "outdoor_seating": "yes"
+          }
+        }
+      }
+    },
+    {
+      "id": "l60",
+      "title": {
+        "en": "Langanesvegur 1"
+      },
+      "subtitle": {
+        "en": "Þórshöfn"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 171678888
+        },
+        "location": {
+          "lat": 66.198431,
+          "lon": -15.337512
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes"
+          }
+        }
+      }
+    },
+    {
+      "id": "l61",
+      "title": {
+        "en": "Þórshöfn Church",
+        "is": "Þórshafnarkirkja"
+      },
+      "subtitle": {
+        "en": "Þórshöfn"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 171678818
+        },
+        "location": {
+          "lat": 66.196849,
+          "lon": -15.328559
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "name": "Þórshafnarkirkja",
+            "ref:HNITNUM": "10006229",
+            "religion": "christian"
+          }
+        }
+      }
+    },
+    {
+      "id": "l62",
+      "title": {
+        "en": "Reykjahlíð Church",
+        "is": "Reykjahlíðarkirkja"
+      },
+      "subtitle": {
+        "en": "Reykjahlíð"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 276137602
+        },
+        "location": {
+          "lat": 65.64585,
+          "lon": -16.91667
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "denomination": "protestant",
+            "name": "Reykjahlíðarkirkja",
+            "ref:HNITNUM": "10052741",
+            "religion": "christian"
+          }
+        }
+      }
+    },
+    {
+      "id": "l63",
+      "title": {
+        "en": "Vík Church",
+        "is": "Víkurkirkja"
+      },
+      "subtitle": {
+        "en": "Vík í Mýrdal"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 303839892
+        },
+        "wikidata": "Q60673785",
+        "location": {
+          "lat": 63.420524,
+          "lon": -19.002905
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "denomination": "lutheran",
+            "name": "Víkurkirkja",
+            "religion": "christian",
+            "wikidata": "Q60673785"
+          }
+        }
+      }
+    },
+    {
+      "id": "l64",
+      "title": {
+        "en": "Víkurfjara black sand beach",
+        "is": "Víkurfjara"
+      },
+      "subtitle": {
+        "en": "Vík í Mýrdal"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 17808179
+        },
+        "location": {
+          "lat": 63.413001,
+          "lon": -19.015258
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Víkurfjara",
+            "natural": "beach"
+          }
+        }
+      }
+    },
+    {
+      "id": "l65",
+      "title": {
+        "en": "Þingvellir National Park",
+        "is": "Þjóðgarðurinn á Þingvöllum"
+      },
+      "subtitle": {
+        "en": "Þingvellir"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 14737456
+        },
+        "wikidata": "Q107370",
+        "location": {
+          "lat": 64.266072,
+          "lon": -21.11383
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "alt_name:sv": "Tingvalla nationalpark",
+            "boundary": "national_park",
+            "heritage": "1",
+            "heritage:operator": "whc",
+            "leisure": "nature_reserve",
+            "name": "Þjóðgarðurinn á Þingvöllum",
+            "name:en": "Þingvellir National Park",
+            "name:fr": "Parc national de Þingvellir",
+            "name:it": "Parco nazionale Þingvellir",
+            "name:ko": "싱벨리에 국립공원",
+            "name:sv": "Þingvellir nationalpark",
+            "name:zh": "辛格利威尔国家公园",
+            "operator": "Þingvallanefnd",
+            "protect_class": "2",
+            "ref:whc": "1152",
+            "short_name": "Þingvellir",
+            "whc:criteria": "(iii),(vi)",
+            "whc:inscription_date": "2004",
+            "wikidata": "Q107370",
+            "wikipedia": "is:Þingvellir"
+          }
+        }
+      }
+    },
+    {
+      "id": "l66",
+      "title": {
+        "en": "Strokkur Geyser",
+        "is": "Strokkur"
+      },
+      "subtitle": {
+        "en": "Haukadalur"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 270943513
+        },
+        "wikidata": "Q1128186",
+        "location": {
+          "lat": 64.312696,
+          "lon": -20.300773
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "geyser:height": "15-40 m",
+            "geyser:interval": "4-8 min",
+            "geyser:type": "volcanic",
+            "name": "Strokkur",
+            "name:ko": "게이시르",
+            "name:ru": "Строккюр",
+            "name:zh": "大间歇泉",
+            "natural": "geyser",
+            "tourism": "attraction",
+            "wheelchair": "yes",
+            "wikidata": "Q1128186",
+            "wikipedia": "is:Strokkur (hver)"
+          }
+        }
+      }
+    },
+    {
+      "id": "l67",
+      "title": {
+        "en": "Gullfoss Waterfall",
+        "is": "Gullfoss"
+      },
+      "subtitle": {
+        "en": "Haukadalur"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 2051929076
+        },
+        "wikidata": "Q38519",
+        "location": {
+          "lat": 64.327316,
+          "lon": -20.119103
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "description": "Iceland's most famous waterfall",
+            "name": "Gullfoss",
+            "name:en": "Gullfoss",
+            "name:ko": "굴포스",
+            "name:ru": "Гюдльфосс",
+            "name:uk": "Ґульфосс",
+            "name:zh": "黃金瀑布",
+            "tourism": "attraction",
+            "waterway": "waterfall",
+            "wikidata": "Q38519",
+            "wikipedia": "is:Gullfoss"
+          }
+        }
+      }
+    },
+    {
+      "id": "l68",
+      "title": {
+        "en": "Seljalandsfoss Waterfall",
+        "is": "Seljalandsfoss"
+      },
+      "subtitle": {
+        "en": "Seljaland"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 2427040668
+        },
+        "wikidata": "Q777882",
+        "location": {
+          "lat": 63.615457,
+          "lon": -19.988169
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "height": "61",
+            "name": "Seljalandsfoss",
+            "name:en": "Seljalandsfoss",
+            "name:es": "Cascada Seljalandsfoss",
+            "name:ru": "Селйяландсфосс",
+            "name:uk": "Сельяландсфосс",
+            "name:zh": "塞里雅兰瀑布",
+            "waterway": "waterfall",
+            "wikidata": "Q777882",
+            "wikipedia": "is:Seljalandsfoss"
+          }
+        }
+      }
+    },
+    {
+      "id": "l69",
+      "title": {
+        "en": "Jökulsárlón Glacier Lagoon",
+        "is": "Jökulsárlón"
+      },
+      "subtitle": {
+        "en": "Breiðamerkursandur"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 9044202
+        },
+        "wikidata": "Q511933",
+        "location": {
+          "lat": 64.069617,
+          "lon": -16.210971
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "alt_name:de": "Gletscherfluss-Lagune",
+            "alt_name:en": "Ice Lagoon",
+            "depth": "248",
+            "name": "Jökulsárlón",
+            "name:de": "Gletscher-Lagune",
+            "name:en": "Glacier Lagoon",
+            "name:fr": "Lac glaciaire",
+            "name:ru": "Ёкюльсаурлоун",
+            "name:uk": "Лагуна з айзбергом",
+            "name:zh": "杰古沙龙冰河湖",
+            "natural": "water",
+            "water": "lagoon",
+            "wikidata": "Q511933",
+            "wikipedia": "is:Jökulsárlón"
+          }
+        }
+      }
+    },
+    {
+      "id": "l70",
+      "title": {
+        "en": "Goðafoss"
+      },
+      "subtitle": {
+        "en": "Bárðardalur"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 5227736663
+        },
+        "wikidata": "Q1137629",
+        "location": {
+          "lat": 65.682816,
+          "lon": -17.550624
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "height": "12",
+            "name": "Goðafoss",
+            "tourism": "attraction",
+            "waterway": "waterfall",
+            "wikidata": "Q1137629",
+            "wikipedia": "is:Goðafoss"
+          }
+        }
+      }
+    },
+    {
+      "id": "l71",
+      "title": {
+        "en": "Stuðlagil Canyon",
+        "is": "Stuðlagil"
+      },
+      "subtitle": {
+        "en": "Jökuldalur"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 4356487496
+        },
+        "wikidata": "Q97260351",
+        "location": {
+          "lat": 65.162327,
+          "lon": -15.308125
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "geological": "columnar_jointing",
+            "name": "Stuðlagil",
+            "name:en": "Stuðlagil canyon",
+            "name:nl": "Stuðlagil canyon",
+            "tourism": "attraction",
+            "website": "https://hiticeland.com/places_and_photos_from_iceland/stu%C3%B0lagil-canyon-in-j%C3%B6kla",
+            "wikidata": "Q97260351"
+          }
+        }
+      }
+    },
+    {
+      "id": "l72",
+      "title": {
+        "en": "Lagoon Spa (Sky Lagoon)",
+        "is": "Sky Lagoon"
+      },
+      "subtitle": {
+        "en": "Kópavogur"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 8685848380
+        },
+        "wikidata": "Q108179001",
+        "location": {
+          "lat": 64.116465,
+          "lon": -21.946435
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "access": "customers",
+            "amenity": "public_bath",
+            "bath:open_air": "yes",
+            "bath:type": "thermal",
+            "fee": "yes",
+            "name": "Sky Lagoon",
+            "name:en": "Sky Lagoon",
+            "name:ja": "スカイラグーン",
+            "name:zh-Hans": "天空之湖",
+            "name:zh-Hant": "天空之湖",
+            "opening_hours": "Mo-Th 13:00-20:00; Fr 13:00-21:00; Sa 10:00-21:00",
+            "tourism": "attraction",
+            "website": "https://www.skylagoon.com/",
+            "wikidata": "Q108179001",
+            "wikipedia": "en:Sky Lagoon"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "ets2": {
+      "game": "Euro Truck Simulator 2",
+      "dlc": "Iceland",
+      "country": "IS",
+      "unplaced": [
+        {
+          "title": {
+            "en": "Reykjavík Opera"
+          },
+          "city": "Reykjavík"
+        },
+        {
+          "title": {
+            "en": "Turbine"
+          },
+          "city": "Reykjavík"
+        },
+        {
+          "title": {
+            "en": "#loveakureyri sign"
+          },
+          "city": "Akureyri"
+        },
+        {
+          "title": {
+            "en": "Columnar basalt"
+          },
+          "city": "Höfn"
+        },
+        {
+          "title": {
+            "en": "PCC BakkiSilicon factory"
+          },
+          "city": "Húsavík",
+          "locality": "Bakki"
+        },
+        {
+          "title": {
+            "en": "Erró mural"
+          },
+          "city": "Ólafsvík"
+        },
+        {
+          "title": {
+            "en": "Monument to French Sailors"
+          },
+          "city": "Patreksfjörður"
+        },
+        {
+          "title": {
+            "en": "Patreksfjörður Puffin"
+          },
+          "city": "Patreksfjörður"
+        },
+        {
+          "title": {
+            "en": "Requiem for British Fishermen"
+          },
+          "city": "Patreksfjörður"
+        },
+        {
+          "title": {
+            "en": "Langanesbyggð symbol"
+          },
+          "city": "Þórshöfn"
+        }
+      ],
+      "roads": "roads.geojson"
+    }
+  }
+}

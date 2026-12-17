@@ -1,0 +1,73 @@
+n	city	locality	name_en	name_local	osm
+1	Reykjavík		Reykjavík Opera		
+2	Reykjavík		Central Bank of Iceland	Seðlabanki Íslands	relation/4740863
+3	Reykjavík		Dugguvogur 52	Dugguvogur 52	way/158260090
+4	Reykjavík		Hallgrímskirkja	Hallgrímskirkja	relation/6184378
+5	Reykjavík		Harpa Concert Hall and Conference Centre	Harpa	way/108335182
+6	Reykjavík		Ingólfur Arnarson Statue	Ingólfur Arnarson	node/1470797144
+7	Reykjavík		Reykjavík Maritime Museum	Sjóminjasafnið í Reykjavík	node/4888480254
+8	Reykjavík		Saga Museum		way/106469186
+9	Reykjavík		The Sun Voyager	Sólfar	node/295480918
+10	Reykjavík		Turbine		
+11	Reykjavík		Vatnsstígur 16-22	Vatnsstígur 16–22	way/363662749
+12	Akureyri		Akureyri Art Museum	Listasafnið á Akureyri	way/707030896
+13	Akureyri		Akureyri Church	Akureyrarkirkja	way/423894179
+14	Akureyri		Akureyri International Airport	Akureyrarflugvöllur	way/564066900
+15	Akureyri		Akureyri Theatre	Leikfélag Akureyrar	node/321007263
+16	Akureyri		Akureyri Whale Watching Center		node/4346235576
+17	Akureyri		Austurbrú 16-18	Austurbrú 16–18	way/1253610533
+18	Akureyri		Farið (sculpture)	Farið	node/4344609323
+19	Akureyri		Hafnarstræti 91	Hafnarstræti 91	way/423880185
+20	Akureyri		Hafnarstræti 92	Hafnarstræti 92	way/423894164
+21	Akureyri		Hafnarstræti 94	Hafnarstræti 94	way/423675314
+22	Akureyri		Hof Cultural and Conference Centre	Menningarhúsið Hof	way/423897306
+23	Akureyri		Hótel Kea	Hótel Kea	node/851174099
+24	Akureyri		K16 Apartments	Kaupvangsstræti 16	way/990532556
+25	Akureyri		Kaupvangsstræti 1	Kaupvangsstræti 1	way/423894155
+26	Akureyri		Kaupvangsstræti 6	Kaupvangsstræti 6	way/423880192
+27	Akureyri		Kaupvangsstræti 19-23	Kaupvangsstræti 19–23	way/439368225
+28	Akureyri		Nökkvi Sailing Club	Siglingaklúbburinn Nökkvi	node/8977590963
+29	Akureyri		Sigling (sculpture)	Sigling	node/3272584574
+30	Akureyri		World Class Strandgata	World Class	node/13416805535
+31	Akureyri		#loveakureyri sign		
+32	Blönduós		Blönduós Church	Blönduóskirkja	way/197268699
+33	Blönduós		HSN Blönduós (health centre)	HSN Blönduós	way/785717155
+34	Borgarnes		Borgarnes sculpture	Brákin	node/4652162827
+35	Egilsstaðir		Egilsstaðir Airport	Egilsstaðaflugvöllur	way/564062245
+36	Höfn		Columnar basalt		
+37	Hólmavík		Hólmavík Airport	Hólmavíkurflugvöllur	way/564070202
+38	Húsavík		Húsavík Church	Húsavíkurkirkja	way/42998183
+39	Húsavík		Húsavík Swimming Pool	Sundlaug Húsavíkur	way/724295269
+40	Húsavík	Bakki	PCC BakkiSilicon factory		
+41	Ísafjörður		Ísafjörður Airport	Ísafjarðarflugvöllur	way/563740076
+42	Ísafjörður		Ísafjörður Church	Ísafjarðarkirkja	way/549714299
+43	Ísafjörður		Westfjords Healthcare Institute	Sjúkrahúsið og heilsugæslan á Ísafirði	node/430860187
+44	Keflavík		Aurora Hotel	Airport Hotel Aurora	node/11110428905
+45	Keflavík		Keflavík International Airport	Keflavíkurflugvöllur	relation/6584878
+46	Keflavík		Rainbow (sculpture)	Regnbogi	node/4170047580
+47	Keflavík		The Jet Nest	Þotuhreiðrið	way/297125342
+48	Ólafsvík		Erró mural		
+49	Ólafsvík		Klif Community Center	Félagsheimili Klif	way/385909742
+50	Ólafsvík		Norðurtangi 1	Norðurtangi 1	way/223927221
+51	Ólafsvík		Ólafsvík Church	Ólafsvíkurkirkja	way/223927501
+52	Patreksfjörður		Monument to French Sailors		
+53	Patreksfjörður		Patreksfjörður Puffin		
+54	Patreksfjörður		Requiem for British Fishermen		
+55	Selfoss		Hótel Selfoss	Hótel Selfoss	node/821571827
+56	Selfoss		Ölfusá Bridge	Ölfusárbrú	way/746242141
+57	Selfoss		Selfoss Church	Selfosskirkja	way/242329624
+58	Selfoss		The Old Dairy Selfoss	Mjólkurbúið	node/9214498536
+59	Þórshöfn		Langanesbyggð symbol		
+60	Þórshöfn		Langanesvegur 1	Langanesvegur 1	way/171678888
+61	Þórshöfn		Þórshöfn Church	Þórshafnarkirkja	way/171678818
+62	Reykjahlíð		Reykjahlíð Church	Reykjahlíðarkirkja	way/276137602
+63	Vík í Mýrdal		Vík Church	Víkurkirkja	way/303839892
+64	Vík í Mýrdal		Víkurfjara black sand beach	Víkurfjara	relation/17808179
+65	Þingvellir		Þingvellir National Park	Þjóðgarðurinn á Þingvöllum	relation/14737456
+66	Haukadalur		Strokkur Geyser	Strokkur	node/270943513
+67	Haukadalur		Gullfoss Waterfall	Gullfoss	node/2051929076
+68	Seljaland		Seljalandsfoss Waterfall	Seljalandsfoss	node/2427040668
+69	Breiðamerkursandur		Jökulsárlón Glacier Lagoon	Jökulsárlón	relation/9044202
+70	Bárðardalur		Goðafoss	Goðafoss	node/5227736663
+71	Jökuldalur		Stuðlagil Canyon	Stuðlagil	node/4356487496
+72	Kópavogur		Lagoon Spa (Sky Lagoon)	Sky Lagoon	node/8685848380

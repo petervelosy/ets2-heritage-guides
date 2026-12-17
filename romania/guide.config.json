@@ -1,0 +1,11 @@
+{
+  "id": "gj:basilical:guides/ets2/romania",
+  "file": "romania.guide.json",
+  "local": "ro",
+  "title": { "en": "Romania in Euro Truck Simulator 2", "ro": "România în Euro Truck Simulator 2" },
+  "subtitle": { "en": "The real places behind the Road to the Black Sea map" },
+  "description": { "en": "The real-world landmarks the game's Romania recreates, from Bran Castle to the Anghel Saligny Bridge, on the map where they really stand. Landmark list from the Truck Simulator Wiki." },
+  "region": { "name": { "en": "Romania" }, "wikidata": "Q218", "center": { "lat": 45.9, "lon": 25.0 }, "zoom": 6 },
+  "ets2": { "game": "Euro Truck Simulator 2", "dlc": "Road to the Black Sea", "country": "RO" },
+  "source": { "title": "List of landmarks in Romania", "url": "https://truck-simulator.fandom.com/wiki/List_of_landmarks_in_Romania" }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "gj:basilical:guides/ets2/iceland",
+  "file": "iceland.guide.json",
+  "local": "is",
+  "title": { "en": "Iceland in Euro Truck Simulator 2", "is": "Ísland í Euro Truck Simulator 2" },
+  "subtitle": { "en": "The real places behind the Iceland map" },
+  "description": { "en": "The real-world landmarks the game's Iceland recreates, from Hallgrímskirkja to Jökulsárlón, on the map where they really stand. Landmarks from the Truck Simulator Wiki's pages on the Iceland DLC and its cities." },
+  "region": { "name": { "en": "Iceland" }, "wikidata": "Q189", "center": { "lat": 64.9, "lon": -18.6 }, "zoom": 6 },
+  "ets2": { "game": "Euro Truck Simulator 2", "dlc": "Iceland", "country": "IS" },
+  "source": { "title": "Euro Truck Simulator 2 - Iceland", "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland" }
+}

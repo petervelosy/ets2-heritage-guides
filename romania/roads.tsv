@@ -1,0 +1,35 @@
+ref	from	to	note
+A1	Nădlac	Lugoj	the motorway from the Hungarian border past Arad and Timișoara
+DN68A	Lugoj	Ilia	the game's 68A towards Deva
+A1	Deva	Sebeș
+DN7	Arad	Deva	along the Mureș, past Lipova and Radna
+DN1	Sebeș	Turda
+DN1	Borș	Cluj-Napoca	from the Hungarian border past Oradea and Tileagd
+A3	Gilău	Târgu Mureș
+DN15	Târgu Mureș	Piatra-Neamț	past Reghin, Borsec and Poiana Largului
+DN15D	Piatra-Neamț	Roman
+DN2	Roman	Bacău
+DN28	Roman	Iași
+DN28	Iași	Albița
+DN24A	Albița	Murgeni
+DN26	Murgeni	Galați
+DN11	Bacău	Brașov
+DN13	Brașov	Târgu Mureș	past Saschiz
+DN73	Brașov	Pitești	past Bran
+A1	Pitești	București
+DN65	Pitești	Craiova	past Balș
+DN56	Craiova	Calafat
+DN6	Craiova	Caransebeș	past Filiași, Drobeta-Turnu Severin and Orșova
+DN58	Caransebeș	Reșița
+DN58B	Reșița	Timișoara
+DN66	Simeria	Filiași	past Hațeg, Petroșani and Rovinari
+DN5	București	Giurgiu
+DN2	București	Buzău
+DN2B	Buzău	Galați	past Brăila
+DN22	Smârdan	Constanța
+DN22C	Cernavodă	Constanța
+A2	București	Constanța	past Cernavodă
+DN3	București	Călărași
+DN3B	Călărași	Cernavodă
+A4	Ovidiu	Agigea	round Constanța
+DN39	Constanța	Vama Veche	past Mangalia
