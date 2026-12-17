@@ -48,7 +48,7 @@
     "bbox": [
       -23.71,
       63.41,
-      -14.4,
+      -13.88,
       66.2
     ]
   },
@@ -3134,6 +3134,319 @@
           "tags": {
             "name": "Seltjörn",
             "natural": "water"
+          }
+        }
+      }
+    },
+    {
+      "id": "l77",
+      "title": {
+        "en": "Reynisfjall"
+      },
+      "subtitle": {
+        "en": "Vík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 1728888112
+        },
+        "wikidata": "Q16424328",
+        "location": {
+          "lat": 63.435868,
+          "lon": -19.032672
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "ele": "340",
+            "name": "Reynisfjall",
+            "natural": "peak",
+            "wikidata": "Q16424328",
+            "wikipedia": "is:Reynisfjall"
+          }
+        }
+      }
+    },
+    {
+      "id": "l78",
+      "title": {
+        "en": "Kirkjufell"
+      },
+      "subtitle": {
+        "en": "Grundarfjörður, near Ólafsvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 311763129
+        },
+        "wikidata": "Q1547402",
+        "location": {
+          "lat": 64.939947,
+          "lon": -23.307478
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "ele": "463",
+            "name": "Kirkjufell",
+            "name:zh": "教堂山",
+            "natural": "peak",
+            "wikidata": "Q1547402",
+            "wikimedia_commons": "File:Kirkjufell Mountain, Grundarfjörður, Iceland (53758051713).jpg",
+            "wikipedia": "is:Kirkjufell"
+          }
+        }
+      }
+    },
+    {
+      "id": "l79",
+      "title": {
+        "en": "Stephan G. Stephansson Memorial",
+        "is": "Stephan G. Stephansson"
+      },
+      "subtitle": {
+        "en": "Varmahlíð, near Blönduós"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 8200341317
+        },
+        "location": {
+          "lat": 65.529679,
+          "lon": -19.516818
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "historic": "monument",
+            "name": "Stephan G. Stephansson"
+          }
+        }
+      }
+    },
+    {
+      "id": "l80",
+      "title": {
+        "en": "Hverir"
+      },
+      "subtitle": {
+        "en": "Reykjahlíð"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 3281788218
+        },
+        "location": {
+          "lat": 65.641143,
+          "lon": -16.809182
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "alt_name": "Hverarönd",
+            "name": "Hverir",
+            "name:en": "Hverir - Boiling Mud",
+            "place": "locality",
+            "tourism": "attraction",
+            "wheelchair": "yes"
+          }
+        }
+      }
+    },
+    {
+      "id": "l81",
+      "title": {
+        "en": "Stöðvarfjörður Fjord",
+        "is": "Stöðvarfjörður"
+      },
+      "subtitle": {
+        "en": "Stöðvarfjörður, near Egilsstaðir"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 8357167
+        },
+        "location": {
+          "lat": 64.824585,
+          "lon": -13.881594
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "bay": "fjord",
+            "name": "Stöðvarfjörður",
+            "natural": "bay"
+          }
+        }
+      }
+    },
+    {
+      "id": "l82",
+      "title": {
+        "en": "Blue Church (Seyðisfjarðarkirkja)",
+        "is": "Seyðisfjarðarkirkja"
+      },
+      "subtitle": {
+        "en": "Seyðisfjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 197586739
+        },
+        "wikidata": "Q135273876",
+        "location": {
+          "lat": 65.261315,
+          "lon": -14.010603
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "denomination": "lutheran",
+            "name": "Seyðisfjarðarkirkja",
+            "opening_hours": "Jun-Aug: Mo-Fr 10:00-12:00,13:00-16:00",
+            "religion": "christian",
+            "wheelchair": "yes",
+            "wikidata": "Q135273876",
+            "wikimedia_commons": "Category:Seyðisfjarðarkirkja"
+          },
+          "top": 10
+        }
+      }
+    },
+    {
+      "id": "l83",
+      "title": {
+        "en": "Borgarfjörður Bridge",
+        "is": "Borgarfjarðarbrú"
+      },
+      "subtitle": {
+        "en": "Borgarnes"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 1117593731
+        },
+        "wikidata": "Q4945015",
+        "location": {
+          "lat": 64.533646,
+          "lon": -21.892469
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "bridge:structure": "beam",
+            "layer": "1",
+            "man_made": "bridge",
+            "name": "Borgarfjarðarbrú",
+            "wikidata": "Q4945015",
+            "wikipedia": "is:Borgarfjarðarbrúin"
           }
         }
       }
