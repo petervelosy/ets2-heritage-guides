@@ -8,7 +8,8 @@
 // <country>/landmarks.tsv      the landmarks, each with the OpenStreetMap object it was matched to by hand (empty: no
 //                              object to stand on, e.g. a town's entrance sign; listed, not placed).
 // <country>/roads.tsv          the game's road network as its map shows it: each road number from one place to another
-//                              (a place's name, or `lat,lon` where OpenStreetMap has no place of that name).
+//                              (a place's name, or `lat,lon` where OpenStreetMap has no place of that name), or a
+//                              street with no number by its way: `way/29472765`, the other columns empty.
 //                              The geometry is OpenStreetMap's: the ways carrying that number in an ellipse round the two
 //                              places, which keeps the stretch between them and drops the rest of the road. Optional.
 //
@@ -55,7 +56,10 @@ let roads = null;
 const roadsTsv = path.join(dir, "roads.tsv");
 if (fs.existsSync(roadsTsv)) {
   const strip = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-  const sections = fs.readFileSync(roadsTsv, "utf8").trim().split("\n").slice(1).map(l => { const [ref, from, to] = l.split("\t"); return { ref, from, to }; });
+  const rowsOf = fs.readFileSync(roadsTsv, "utf8").trim().split("\n").slice(1).map(l => { const [ref, from, to] = l.split("\t"); return { ref, from, to }; });
+  // `way/<id>` rows: a street with no number, taken whole (the road to the fuel depot at Keflavík airport).
+  const namedWays = rowsOf.filter(s => /^way\/\d+$/.test(s.ref)).map(s => s.ref);
+  const sections = rowsOf.filter(s => !/^way\/\d+$/.test(s.ref));
   const wanted = new Set(sections.flatMap(s => [strip(s.from), strip(s.to)]));
   // A town before a village of the same name; a farm or a locality only where nothing bigger is called so (Geysir).
   const rank = { city: 0, town: 1, village: 2, hamlet: 3, isolated_dwelling: 4, farm: 4, locality: 5 }, towns = new Map();
@@ -103,6 +107,21 @@ if (fs.existsSync(roadsTsv)) {
         geometry: { type: "LineString", coordinates: simplify(c).map(p => p.map(round)) } });
     }
     report.push(`${s.ref} ${s.from}–${s.to}: ${Math.round(length)} km${length < km(A, B) * 0.8 ? "  <-- shorter than the straight line: check the number" : ""}`);
+  }
+  if (namedWays.length) {
+    execFileSync("osmium", ["getid", "-r", "-O", pbf, ...namedWays.map(w => w.replace("way/", "w")), "-o", path.join(tmp, "ways.osm.pbf")]);
+    execFileSync("osmium", ["export", "-O", path.join(tmp, "ways.osm.pbf"), "-f", "geojsonseq", "-a", "id", "--geometry-types=linestring", "-x", "print_record_separator=false", "-o", path.join(tmp, "ways.geojsonseq")]);
+    const got = new Set();
+    for (const line of fs.readFileSync(path.join(tmp, "ways.geojsonseq"), "utf8").split("\n").filter(Boolean)) {
+      const f = JSON.parse(line), id = f.properties["@id"];
+      if (!namedWays.includes(`way/${id}`)) continue;
+      got.add(`way/${id}`);
+      roadWays.set(id, { type: "Feature", properties: { ref: f.properties.ref ?? f.properties.name ?? "", way: String(id) },
+        geometry: { type: "LineString", coordinates: simplify(f.geometry.coordinates).map(p => p.map(round)) } });
+    }
+    const missing = namedWays.filter(w => !got.has(w));
+    if (missing.length) throw new Error(`roads.tsv: ${missing.join(", ")} not in the extract`);
+    report.push(`${namedWays.length} streets by their way`);
   }
   roads = { type: "FeatureCollection", features: [...roadWays.values()] };
   console.log(report.join("\n"));

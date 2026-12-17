@@ -2968,6 +2968,49 @@
           }
         }
       }
+    },
+    {
+      "id": "l73",
+      "title": {
+        "en": "Keflavík Airport fuel storage facility"
+      },
+      "subtitle": {
+        "en": "Keflavík Airport, near Keflavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 416172781
+        },
+        "location": {
+          "lat": 63.996191,
+          "lon": -22.638718
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "service",
+            "building:levels": "1",
+            "man_made": "fuel_pump",
+            "ref:HNITNUM": "10000201",
+            "start_date": "1986"
+          }
+        }
+      }
     }
   ],
   "extensions": {

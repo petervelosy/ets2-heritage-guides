@@ -2281,5 +2281,10 @@
 {"type":"Feature","properties":{"ref":"93","way":"1233835619"},"geometry":{"type":"LineString","coordinates":[[-14.38941,65.259794],[-14.389364,65.259837]]}},
 {"type":"Feature","properties":{"ref":"93","way":"1233835620"},"geometry":{"type":"LineString","coordinates":[[-14.389757,65.259354],[-14.38941,65.259794]]}},
 {"type":"Feature","properties":{"ref":"93","way":"1549381654"},"geometry":{"type":"LineString","coordinates":[[-14.380075,65.265645],[-14.380001,65.265986]]}},
-{"type":"Feature","properties":{"ref":"93","way":"1549381655"},"geometry":{"type":"LineString","coordinates":[[-14.380512,65.264106],[-14.38033,65.264528]]}}
+{"type":"Feature","properties":{"ref":"93","way":"1549381655"},"geometry":{"type":"LineString","coordinates":[[-14.380512,65.264106],[-14.38033,65.264528]]}},
+{"type":"Feature","properties":{"ref":"Kríuvöllur","way":"29472760"},"geometry":{"type":"LineString","coordinates":[[-22.62966,63.999305],[-22.633264,63.999258]]}},
+{"type":"Feature","properties":{"ref":"Arnarvöllur","way":"29472763"},"geometry":{"type":"LineString","coordinates":[[-22.633264,63.999258],[-22.633356,63.996805]]}},
+{"type":"Feature","properties":{"ref":"Fálkavöllur","way":"29472765"},"geometry":{"type":"LineString","coordinates":[[-22.627349,63.99566],[-22.644498,63.995808]]}},
+{"type":"Feature","properties":{"ref":"Arnarvöllur","way":"442355284"},"geometry":{"type":"LineString","coordinates":[[-22.633356,63.996805],[-22.633349,63.995648]]}},
+{"type":"Feature","properties":{"ref":"Kríuvöllur","way":"681990714"},"geometry":{"type":"LineString","coordinates":[[-22.628065,63.999305],[-22.62966,63.999305]]}}
 ]}
