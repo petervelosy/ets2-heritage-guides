@@ -46,7 +46,7 @@
     },
     "zoom": 6,
     "bbox": [
-      -23.74,
+      -23.99,
       63.41,
       -13.88,
       66.2
@@ -5110,6 +5110,51 @@
             "name": "Kleifabúi",
             "name:en": "Cliff Man"
           }
+        }
+      }
+    },
+    {
+      "id": "l106",
+      "title": {
+        "en": "Patreksfjörður Church",
+        "is": "Patreksfjarðarkirkja"
+      },
+      "subtitle": {
+        "en": "Patreksfjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 229473428
+        },
+        "location": {
+          "lat": 65.596444,
+          "lon": -23.988645
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "name": "Patreksfjarðarkirkja",
+            "ref:HNITNUM": "10006159",
+            "religion": "christian"
+          },
+          "top": 10
         }
       }
     }
