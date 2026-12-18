@@ -4846,6 +4846,54 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l101",
+      "title": {
+        "en": "Library of Water",
+        "is": "Vatnasafn"
+      },
+      "subtitle": {
+        "en": "Stykkishólmur, near Ólafsvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 236105558
+        },
+        "location": {
+          "lat": 65.077285,
+          "lon": -22.728596
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "museum",
+            "fee": "yes",
+            "name": "Vatnasafn",
+            "name:en": "Library of Water",
+            "name:is": "Vatnasafn",
+            "opening_hours": "Jun-Aug: Mo-Su 13:00-18:00; Sep-May: \"on appointment\"",
+            "tourism": "museum",
+            "wheelchair": "no"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
