@@ -4707,6 +4707,53 @@
           "file": "File:Kirkjufellsfoss Waterfall (29432886018).jpg"
         }
       }
+    },
+    {
+      "id": "l98",
+      "title": {
+        "en": "Stykkishólmur Church",
+        "is": "Stykkishólmskirkja"
+      },
+      "subtitle": {
+        "en": "Stykkishólmur, near Ólafsvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 236105516
+        },
+        "location": {
+          "lat": 65.073924,
+          "lon": -22.721822
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "denomination": "church_of_iceland",
+            "name": "Stykkishólmskirkja",
+            "ref:HNITNUM": "10006147",
+            "religion": "christian",
+            "wheelchair": "yes"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
