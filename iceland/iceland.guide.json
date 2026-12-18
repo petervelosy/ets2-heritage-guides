@@ -4158,6 +4158,67 @@
           }
         }
       }
+    },
+    {
+      "id": "l88",
+      "title": {
+        "en": "Lake Þingvallavatn",
+        "is": "Þingvallavatn"
+      },
+      "subtitle": {
+        "en": "Þingvellir"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 37637
+        },
+        "wikidata": "Q335432",
+        "location": {
+          "lat": 64.213607,
+          "lon": -21.102213
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2008-05-25_13_34_17_Iceland-%C3%9Eingvellir.jpg/960px-2008-05-25_13_34_17_Iceland-%C3%9Eingvellir.jpg",
+          "credit": "Hansueli Krapf / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2008-05-25_13_34_17_Iceland-%C3%9Eingvellir.jpg",
+          "width": 960,
+          "height": 720
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Þingvallavatn",
+            "name:ru": "Тингвадлаватн",
+            "natural": "water",
+            "water": "lake",
+            "wikidata": "Q335432",
+            "wikipedia": "is:Þingvallavatn"
+          }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2008-05-25_13_34_17_Iceland-%C3%9Eingvellir.jpg/960px-2008-05-25_13_34_17_Iceland-%C3%9Eingvellir.jpg",
+          "from": "wikidata",
+          "file": "File:2008-05-25 13 34 17 Iceland-Þingvellir.jpg"
+        }
+      }
     }
   ],
   "extensions": {
