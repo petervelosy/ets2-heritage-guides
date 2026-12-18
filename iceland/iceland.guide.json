@@ -4894,6 +4894,100 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l102",
+      "title": {
+        "en": "Súgandisey Lighthouse",
+        "is": "Súgandiseyjarviti"
+      },
+      "subtitle": {
+        "en": "Stykkishólmur, near Ólafsvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 693566791
+        },
+        "wikidata": "Q17484037",
+        "location": {
+          "lat": 65.080303,
+          "lon": -22.723322
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Lighthouse_on_Sugandisey_%28Brei%C3%B0afj%C3%B6r%C3%B0ur%29_Iceland.JPG/960px-Lighthouse_on_Sugandisey_%28Brei%C3%B0afj%C3%B6r%C3%B0ur%29_Iceland.JPG",
+          "credit": "Dreizung / Wikimedia Commons",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lighthouse_on_Sugandisey_(Brei%C3%B0afj%C3%B6r%C3%B0ur)_Iceland.JPG",
+          "width": 960,
+          "height": 720
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "height": "30",
+            "man_made": "lighthouse",
+            "name": "Súgandisey",
+            "seamark:light:1:character": "Fl",
+            "seamark:light:1:colour": "green",
+            "seamark:light:1:height": "31",
+            "seamark:light:1:period": "3",
+            "seamark:light:1:range": "4",
+            "seamark:light:1:sector_end": "107",
+            "seamark:light:1:sector_start": "160",
+            "seamark:light:1:sequence": "0.5+(2.5)",
+            "seamark:light:2:character": "Fl",
+            "seamark:light:2:colour": "white",
+            "seamark:light:2:height": "31",
+            "seamark:light:2:period": "3",
+            "seamark:light:2:range": "6",
+            "seamark:light:2:sector_end": "110",
+            "seamark:light:2:sector_start": "107",
+            "seamark:light:2:sequence": "0.5+(2.5)",
+            "seamark:light:3:character": "Fl",
+            "seamark:light:3:colour": "red",
+            "seamark:light:3:height": "31",
+            "seamark:light:3:period": "3",
+            "seamark:light:3:range": "4",
+            "seamark:light:3:sector_end": "157",
+            "seamark:light:3:sector_start": "110",
+            "seamark:light:3:sequence": "0.5+(2.5)",
+            "seamark:light:4:character": "Fl",
+            "seamark:light:4:colour": "white",
+            "seamark:light:4:height": "31",
+            "seamark:light:4:period": "3",
+            "seamark:light:4:range": "6",
+            "seamark:light:4:sector_end": "160",
+            "seamark:light:4:sector_start": "157",
+            "seamark:light:4:sequence": "0.5+(2.5)",
+            "seamark:light:reference": "L 4554",
+            "seamark:name": "Sugandisey",
+            "seamark:type": "light_minor",
+            "wikidata": "Q17484037"
+          }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Lighthouse_on_Sugandisey_%28Brei%C3%B0afj%C3%B6r%C3%B0ur%29_Iceland.JPG/960px-Lighthouse_on_Sugandisey_%28Brei%C3%B0afj%C3%B6r%C3%B0ur%29_Iceland.JPG",
+          "from": "wikidata",
+          "file": "File:Lighthouse on Sugandisey (Breiðafjörður) Iceland.JPG"
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
