@@ -4754,6 +4754,52 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l99",
+      "title": {
+        "en": "Old Stykkishólmur Church",
+        "is": "Gamla Stykkishólmskirkja"
+      },
+      "subtitle": {
+        "en": "Stykkishólmur, near Ólafsvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 236105830
+        },
+        "location": {
+          "lat": 65.07678,
+          "lon": -22.725173
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "name": "Stykkishólmskirkja eldri",
+            "name:en": "Old Stykkishólm Church",
+            "name:is": "Gamla Stykkishólmskirkja",
+            "religion": "christian"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
