@@ -4480,6 +4480,48 @@
           }
         }
       }
+    },
+    {
+      "id": "l94",
+      "title": {
+        "en": "Hvítá Bridge",
+        "is": "Hvítárbrú"
+      },
+      "subtitle": {
+        "en": "Ferjukot, near Borgarnes"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 1117594475
+        },
+        "location": {
+          "lat": 64.603632,
+          "lon": -21.710126
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "bridge:structure": "humpback",
+            "layer": "1",
+            "man_made": "bridge"
+          }
+        }
+      }
     }
   ],
   "extensions": {
