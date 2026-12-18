@@ -85,3 +85,6 @@ n	city	locality	name_en	name_local	osm
 86	Reykjavík		Reykjavík Art Museum	Listasafn Reykjavíkur	node/688998258
 87	Reykjavík	Örfirisey	Örfirisey Oil Terminal	Örfirisey	way/1192537403
 88	Þingvellir		Lake Þingvallavatn	Þingvallavatn	relation/37637
+89	Þingvellir		Þingvellir	Þingvellir	node/316032856
+90	Þingvellir		Þingvellir Church	Þingvallakirkja	way/169907367
+91	Þingvellir		Þingvallabær	Þingvallabær	way/169907361

@@ -4219,6 +4219,185 @@
           "file": "File:2008-05-25 13 34 17 Iceland-Þingvellir.jpg"
         }
       }
+    },
+    {
+      "id": "l89",
+      "title": {
+        "en": "Þingvellir"
+      },
+      "subtitle": {
+        "en": "Þingvellir"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 316032856
+        },
+        "wikidata": "Q107370",
+        "location": {
+          "lat": 64.2591,
+          "lon": -21.121254
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Thingvellir.jpg/960px-Thingvellir.jpg",
+          "credit": "Andreas Tille / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Thingvellir.jpg",
+          "width": 960,
+          "height": 570
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "alt_name:sv": "Tingvalla",
+            "attraction": "natural;history",
+            "name": "Þingvellir",
+            "name:ca": "Þingvellir",
+            "name:en": "Þingvellir",
+            "name:es": "Þingvellir",
+            "name:fr": "Þingvellir",
+            "name:is": "Þingvellir",
+            "name:ko": "싱벨리어",
+            "name:ru": "Тингведлир",
+            "name:zh": "辛格韦德利国家公园",
+            "place": "locality",
+            "tourism": "attraction",
+            "wheelchair": "limited",
+            "wikidata": "Q107370",
+            "wikipedia": "is:Þingvellir",
+            "wikipedia:en": "Þingvellir"
+          }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Thingvellir.jpg/960px-Thingvellir.jpg",
+          "from": "wikidata",
+          "file": "File:Thingvellir.jpg"
+        }
+      }
+    },
+    {
+      "id": "l90",
+      "title": {
+        "en": "Þingvellir Church",
+        "is": "Þingvallakirkja"
+      },
+      "subtitle": {
+        "en": "Þingvellir"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 169907367
+        },
+        "wikidata": "Q15958427",
+        "location": {
+          "lat": 64.257412,
+          "lon": -21.121123
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/El_Antiguo_Parlamento_Parque_Nacional_de_%22_Thingvellir_%22_Islandia_%288622883354%29.jpg/960px-El_Antiguo_Parlamento_Parque_Nacional_de_%22_Thingvellir_%22_Islandia_%288622883354%29.jpg",
+          "credit": "El Coleccionista de Instantes / Wikimedia Commons",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:El_Antiguo_Parlamento_Parque_Nacional_de_%22_Thingvellir_%22_Islandia_(8622883354).jpg",
+          "width": 960,
+          "height": 640
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "denomination": "lutheran",
+            "name": "Þingvallakirkja",
+            "ref:HNITNUM": "10053177",
+            "religion": "christian",
+            "wheelchair": "limited",
+            "wikidata": "Q15958427"
+          },
+          "top": 10
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/El_Antiguo_Parlamento_Parque_Nacional_de_%22_Thingvellir_%22_Islandia_%288622883354%29.jpg/960px-El_Antiguo_Parlamento_Parque_Nacional_de_%22_Thingvellir_%22_Islandia_%288622883354%29.jpg",
+          "from": "wikidata",
+          "file": "File:El Antiguo Parlamento Parque Nacional de \" Thingvellir \" Islandia (8622883354).jpg"
+        }
+      }
+    },
+    {
+      "id": "l91",
+      "title": {
+        "en": "Þingvallabær"
+      },
+      "subtitle": {
+        "en": "Þingvellir"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 169907361
+        },
+        "location": {
+          "lat": 64.257055,
+          "lon": -21.121161
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "historic": "building",
+            "name": "Þingvallabær",
+            "ref:HNITNUM": "10000386",
+            "start_date": "1930"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "extensions": {
