@@ -5028,6 +5028,46 @@
           }
         }
       }
+    },
+    {
+      "id": "l104",
+      "title": {
+        "en": "Sailboat (sculpture)"
+      },
+      "subtitle": {
+        "en": "Stykkishólmur, near Ólafsvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 1871464181
+        },
+        "location": {
+          "lat": 65.078514,
+          "lon": -22.722551
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "artwork_type": "sculpture",
+            "tourism": "artwork"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
