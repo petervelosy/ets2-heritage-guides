@@ -319,7 +319,9 @@ const doc = {
   languages: ["en", L],
   defaultLanguage: "en",
   publisher: { name: "Basilical Heritage", url: "https://basilicalheritage.com" },
-  license: "CC-BY-SA-4.0",
+  // Built from OpenStreetMap's places, tags and road geometry, a guide is a database derived from OpenStreetMap: it is
+  // shared under the ODbL, as OpenStreetMap is (https://www.openstreetmap.org/copyright).
+  license: "ODbL-1.0",
   attribution: [
     { text: "Map data © OpenStreetMap contributors, ODbL", url: "https://www.openstreetmap.org/copyright" },
     { text: "Landmark list: Truck Simulator Wiki, CC BY-SA 3.0", url: config.source.url },
@@ -331,8 +333,6 @@ const doc = {
   extensions: {
     ets2: {
       ...config.ets2,
-      // Landmarks with no OSM object to stand on (entrance signs, a mural): listed, not placed.
-      unplaced,
       // The game's roads, in a file of their own next to this one: they are most of the data, and this file stays
       // small enough to edit on GitHub.
       ...(roads ? { roads: "roads.geojson" } : {}),

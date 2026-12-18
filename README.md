@@ -43,7 +43,7 @@ Every landmark carries its OpenStreetMap tags, so the app can say what each one 
 
 ## Sources and licences
 
-- Guides: CC BY-SA 4.0.
+- Guides: [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). They are built from OpenStreetMap's places, tags and road geometry, which makes each guide a database derived from OpenStreetMap; anything made from a guide is shared under the ODbL too, with OpenStreetMap credited.
 - Landmark lists: [Truck Simulator Wiki](https://truck-simulator.fandom.com), CC BY-SA 3.0.
 - Places, tags and road geometry: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
 - The format: GuideJSON 1.0.

@@ -22,7 +22,7 @@
     "name": "Basilical Heritage",
     "url": "https://basilicalheritage.com"
   },
-  "license": "CC-BY-SA-4.0",
+  "license": "ODbL-1.0",
   "attribution": [
     {
       "text": "Map data © OpenStreetMap contributors, ODbL",
@@ -4507,63 +4507,6 @@
       "game": "Euro Truck Simulator 2",
       "dlc": "Iceland",
       "country": "IS",
-      "unplaced": [
-        {
-          "title": {
-            "en": "Turbine"
-          },
-          "city": "Reykjavík"
-        },
-        {
-          "title": {
-            "en": "#loveakureyri sign"
-          },
-          "city": "Akureyri"
-        },
-        {
-          "title": {
-            "en": "Columnar basalt"
-          },
-          "city": "Höfn"
-        },
-        {
-          "title": {
-            "en": "PCC BakkiSilicon factory"
-          },
-          "city": "Húsavík",
-          "locality": "Bakki"
-        },
-        {
-          "title": {
-            "en": "Erró mural"
-          },
-          "city": "Ólafsvík"
-        },
-        {
-          "title": {
-            "en": "Monument to French Sailors"
-          },
-          "city": "Patreksfjörður"
-        },
-        {
-          "title": {
-            "en": "Patreksfjörður Puffin"
-          },
-          "city": "Patreksfjörður"
-        },
-        {
-          "title": {
-            "en": "Requiem for British Fishermen"
-          },
-          "city": "Patreksfjörður"
-        },
-        {
-          "title": {
-            "en": "Langanesbyggð symbol"
-          },
-          "city": "Þórshöfn"
-        }
-      ],
       "roads": "roads.geojson"
     }
   }
