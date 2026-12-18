@@ -4500,6 +4500,66 @@
           }
         }
       }
+    },
+    {
+      "id": "l95",
+      "title": {
+        "en": "Bjarnarfoss"
+      },
+      "subtitle": {
+        "en": "Búðir, near Ólafsvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 2749712753
+        },
+        "wikidata": "Q2949285",
+        "location": {
+          "lat": 64.847686,
+          "lon": -23.403792
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bjarnafoss.JPG/960px-Bjarnafoss.JPG",
+          "credit": "Bromr / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Bjarnafoss.JPG",
+          "width": 960,
+          "height": 720
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "height": "79",
+            "name": "Bjarnarfoss",
+            "tourism": "yes",
+            "waterway": "waterfall",
+            "wikidata": "Q2949285",
+            "wikipedia": "is:Bjarnarfoss"
+          }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bjarnafoss.JPG/960px-Bjarnafoss.JPG",
+          "from": "wikidata",
+          "file": "File:Bjarnafoss.JPG"
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
