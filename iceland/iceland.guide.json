@@ -46,7 +46,7 @@
     },
     "zoom": 6,
     "bbox": [
-      -23.71,
+      -23.74,
       63.41,
       -13.88,
       66.2
@@ -5065,6 +5065,50 @@
           "tags": {
             "artwork_type": "sculpture",
             "tourism": "artwork"
+          }
+        }
+      }
+    },
+    {
+      "id": "l105",
+      "title": {
+        "en": "Kleifabúi (Cliff Man)",
+        "is": "Kleifabúi"
+      },
+      "subtitle": {
+        "en": "Kleifaheiði, near Patreksfjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 2935922194
+        },
+        "location": {
+          "lat": 65.525753,
+          "lon": -23.737306
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "alt_name": "Kleifaman",
+            "historic": "memorial",
+            "memorial": "statue",
+            "name": "Kleifabúi",
+            "name:en": "Cliff Man"
           }
         }
       }
