@@ -4711,8 +4711,8 @@
     {
       "id": "l98",
       "title": {
-        "en": "Stykkishólmur Church",
-        "is": "Stykkishólmskirkja"
+        "en": "Stykkishólmur Catholic Church",
+        "is": "Kaþólska kirkjan Stykkishólmi"
       },
       "subtitle": {
         "en": "Stykkishólmur, near Ólafsvík"
@@ -4720,12 +4720,12 @@
       "anchor": {
         "type": "osm",
         "osm": {
-          "type": "way",
-          "id": 236105516
+          "type": "node",
+          "id": 848226125
         },
         "location": {
-          "lat": 65.073924,
-          "lon": -22.721822
+          "lat": 65.0776,
+          "lon": -22.722251
         }
       },
       "content": {
@@ -4744,12 +4744,12 @@
         "osm": {
           "tags": {
             "amenity": "place_of_worship",
-            "building": "church",
-            "denomination": "church_of_iceland",
-            "name": "Stykkishólmskirkja",
-            "ref:HNITNUM": "10006147",
+            "denomination": "roman_catholic",
+            "name": "Kaþólska kirkjan Stykkishólmi",
+            "name:en": "Chapel of Mary",
+            "phone": "+354 438 1127",
             "religion": "christian",
-            "wheelchair": "yes"
+            "service_times": "Mo-Fr 09:00; Sa 18:30; Su 10:00"
           },
           "top": 10
         }
