@@ -4800,6 +4800,52 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l100",
+      "title": {
+        "en": "Norwegian House",
+        "is": "Norska húsið"
+      },
+      "subtitle": {
+        "en": "Stykkishólmur, near Ólafsvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 236105662
+        },
+        "location": {
+          "lat": 65.077185,
+          "lon": -22.72697
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "name": "Norska húsið - Byggðasafn Snæfellinga og Hnappdæla",
+            "name:en": "Norwegian House",
+            "phone": "+354 433 8114",
+            "tourism": "museum",
+            "website": "https://norskahusid.is/"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
