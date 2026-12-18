@@ -127,7 +127,10 @@ if (fs.existsSync(roadsTsv)) {
   const rowsOf = fs.readFileSync(roadsTsv, "utf8").trim().split("\n").slice(1).map(l => { const [ref, from, to] = l.split("\t"); return { ref, from, to }; });
   // `way/<id>` rows: a street with no number, taken whole (the road to the fuel depot at Keflavík airport).
   const namedWays = rowsOf.filter(s => /^way\/\d+$/.test(s.ref)).map(s => s.ref);
-  const sections = rowsOf.filter(s => !/^way\/\d+$/.test(s.ref));
+  // `!way/<id>`: a way the game does not have, left out though its road number brings it in (Route 49 stops at its
+  // shamrock interchange with 41; Miklabraut runs on into Reykjavík under the same number).
+  const leftOut = new Set(rowsOf.filter(s => /^!way\/\d+$/.test(s.ref)).map(s => s.ref.slice("!way/".length)));
+  const sections = rowsOf.filter(s => !/^!?way\/\d+$/.test(s.ref));
   const wanted = new Set(sections.flatMap(s => [strip(s.from), strip(s.to)]));
   // A town before a village of the same name; a farm or a locality only where nothing bigger is called so (Geysir).
   const rank = { city: 0, town: 1, village: 2, hamlet: 3, isolated_dwelling: 4, farm: 4, locality: 5 }, towns = new Map();
@@ -208,6 +211,11 @@ if (fs.existsSync(roadsTsv)) {
     if (missing.length) throw new Error(`roads.tsv: ${missing.join(", ")} not in the extract`);
     report.push(`${namedWays.length} streets by their way`);
   }
+  for (const id of leftOut) {
+    if (!roadWays.has(id) && !roadWays.has(Number(id))) throw new Error(`roads.tsv: !way/${id} is not among the roads built`);
+    roadWays.delete(id); roadWays.delete(Number(id));
+  }
+  if (leftOut.size) report.push(`${leftOut.size} ways left out`);
   roads = { type: "FeatureCollection", features: [...roadWays.values()] };
   console.log(report.join("\n"));
 }

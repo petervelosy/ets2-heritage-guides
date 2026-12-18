@@ -37,7 +37,7 @@ node tools/build.mjs iceland iceland-latest.osm.pbf
 ```
 
 - `landmarks.tsv`: one landmark per row, with the OpenStreetMap object it stands on (`way/108335182`). An empty `osm` column means the landmark is listed but not placed (an entrance sign, a mural nobody has mapped yet). To place one, add its object here and rebuild.
-- `roads.tsv`: the game's roads, as road numbers from one place to another (a place's name, or `lat,lon`). The build takes the OpenStreetMap ways carrying that number between the two places and writes them to `roads.geojson`.
+- `roads.tsv`: the game's roads, as road numbers from one place to another (a place's name, or `lat,lon`). The build takes the OpenStreetMap ways carrying that number between the two places and writes them to `roads.geojson`. A `way/<id>` row adds one way whole; a `!way/<id>` row leaves out a way that a road number brought in but the game does not have.
 
 Every landmark carries its OpenStreetMap tags, so the app can say what each one is. A rebuild on a fresh extract therefore picks up any tagging done since the last one.
 
