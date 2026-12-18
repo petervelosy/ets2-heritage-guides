@@ -4647,6 +4647,66 @@
           "top": 9
         }
       }
+    },
+    {
+      "id": "l97",
+      "title": {
+        "en": "Kirkjufellsfoss"
+      },
+      "subtitle": {
+        "en": "Grundarfjörður, near Ólafsvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 4328166327
+        },
+        "wikidata": "Q2447177",
+        "location": {
+          "lat": 64.92616,
+          "lon": -23.312363
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Kirkjufellsfoss_Waterfall_%2829432886018%29.jpg/960px-Kirkjufellsfoss_Waterfall_%2829432886018%29.jpg",
+          "credit": "Joe deSousa / Wikimedia Commons",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss_Waterfall_(29432886018).jpg",
+          "width": 960,
+          "height": 641
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "height": "16",
+            "name": "Kirkjufellsfoss",
+            "name:zh": "教堂山瀑布",
+            "tourism": "attraction",
+            "waterway": "waterfall",
+            "wikidata": "Q2447177"
+          }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Kirkjufellsfoss_Waterfall_%2829432886018%29.jpg/960px-Kirkjufellsfoss_Waterfall_%2829432886018%29.jpg",
+          "from": "wikidata",
+          "file": "File:Kirkjufellsfoss Waterfall (29432886018).jpg"
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
