@@ -3930,6 +3930,56 @@
           "file": "File:Borgarfjarðarbrú 2024 (cropped).jpg"
         }
       }
+    },
+    {
+      "id": "l84",
+      "title": {
+        "en": "Government House",
+        "is": "Stjórnarráðið"
+      },
+      "subtitle": {
+        "en": "Reykjavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 61941999
+        },
+        "wikidata": "Q16424176",
+        "location": {
+          "lat": 64.147302,
+          "lon": -21.935244
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "public",
+            "building:levels": "2",
+            "loc_name": "Stjórnarráðið",
+            "name": "Stjórnarráð Íslands",
+            "name:en": "Cabinet of Iceland and the Prime Minister's Office",
+            "ref:HNITNUM": "10020779",
+            "start_date": "1770",
+            "wikidata": "Q16424176",
+            "wikipedia": "is:Forsætisráðuneyti Íslands"
+          },
+          "top": 6
+        }
+      }
     }
   ],
   "extensions": {
