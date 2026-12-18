@@ -3980,6 +3980,75 @@
           "top": 6
         }
       }
+    },
+    {
+      "id": "l85",
+      "title": {
+        "en": "Icelandic Phallological Museum",
+        "is": "Hið Íslenzka Reðasafn"
+      },
+      "subtitle": {
+        "en": "Reykjavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 1511563888
+        },
+        "wikidata": "Q177174",
+        "location": {
+          "lat": 64.148468,
+          "lon": -21.93576
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Icelandic_Phallological_Museum_visitors.jpg/960px-Icelandic_Phallological_Museum_visitors.jpg",
+          "credit": "APK / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Icelandic_Phallological_Museum_visitors.jpg",
+          "width": 960,
+          "height": 600
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "fee": "yes",
+            "name": "Hið Íslenzka Reðasafn",
+            "name:da": "Det Islandske Fallologiske Museum",
+            "name:en": "The Icelandic Phallological Museum",
+            "name:ru": "Исландский фаллологический музей",
+            "name:zh": "生殖器博物館",
+            "opening_hours": "10:00-19:00",
+            "tourism": "museum",
+            "website": "https://www.phallus.is/",
+            "wheelchair": "no",
+            "wikidata": "Q177174",
+            "wikimedia_commons": "Category:Icelandic Phallological Museum",
+            "wikipedia": "en:Icelandic Phallological Museum"
+          },
+          "top": 18
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Icelandic_Phallological_Museum_visitors.jpg/960px-Icelandic_Phallological_Museum_visitors.jpg",
+          "from": "wikidata",
+          "file": "File:Icelandic Phallological Museum visitors.jpg"
+        }
+      }
     }
   ],
   "extensions": {
