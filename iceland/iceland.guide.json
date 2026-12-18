@@ -46,7 +46,7 @@
     },
     "zoom": 6,
     "bbox": [
-      -23.99,
+      -24.01,
       63.41,
       -13.88,
       66.2
@@ -5155,6 +5155,47 @@
             "religion": "christian"
           },
           "top": 10
+        }
+      }
+    },
+    {
+      "id": "l107",
+      "title": {
+        "en": "Seamen's Memorial"
+      },
+      "subtitle": {
+        "en": "Patreksfjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 14087405201
+        },
+        "location": {
+          "lat": 65.599697,
+          "lon": -24.005898
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "historic": "memorial",
+            "inscription": "Þetta minnismerki\ner reist\ntil heiðurs öllum þeim\nsem eiga og hafa átt leið\num fjörðinn okkar\nog dregið björg í bú\n- Sjómannadagsráð Patreksfjarðar\n\nÞeir, sem hurfu\ní djúpin,\nhvíla ekki þar,\nbrjóstum\nástvina sinna.\n- Jón úr Vör",
+            "name": "Sjòmannadagruinn 1995"
+          }
         }
       }
     }
