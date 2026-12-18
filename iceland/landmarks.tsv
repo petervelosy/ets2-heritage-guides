@@ -49,9 +49,8 @@ n	city	locality	name_en	name_local	osm
 49	Ólafsvík		Klif Community Center	Félagsheimili Klif	way/385909742
 50	Ólafsvík		Norðurtangi 1	Norðurtangi 1	way/223927221
 51	Ólafsvík		Ólafsvík Church	Ólafsvíkurkirkja	way/223927501
-52	Patreksfjörður		Monument to French Sailors		
-53	Patreksfjörður		Patreksfjörður Puffin		
-54	Patreksfjörður		Requiem for British Fishermen		
+52	Patreksfjörður		Monument to French Sailors	Minnisvarði um franska sjómenn	node/14501608751
+54	Patreksfjörður		Requiem for British Fishermen	Sálumessa breskra fiskimanna	node/14501608750
 55	Selfoss		Hótel Selfoss	Hótel Selfoss	node/821571827
 56	Selfoss		Ölfusá Bridge	Ölfusárbrú	way/746242141
 57	Selfoss		Selfoss Church	Selfosskirkja	way/242329624

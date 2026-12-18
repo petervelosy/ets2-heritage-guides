@@ -2479,6 +2479,94 @@
       }
     },
     {
+      "id": "l52",
+      "title": {
+        "en": "Monument to French Sailors",
+        "is": "Minnisvarði um franska sjómenn"
+      },
+      "subtitle": {
+        "en": "Patreksfjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 14501608751
+        },
+        "location": {
+          "lat": 65.596419,
+          "lon": -23.99907
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "artwork_type": "sculpture",
+            "historic": "memorial",
+            "name": "Minnisvarði um franska sjómenn",
+            "name:en": "Monument to the French Sailors",
+            "tourism": "artwork"
+          }
+        }
+      }
+    },
+    {
+      "id": "l54",
+      "title": {
+        "en": "Requiem for British Fishermen",
+        "is": "Sálumessa breskra fiskimanna"
+      },
+      "subtitle": {
+        "en": "Patreksfjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 14501608750
+        },
+        "location": {
+          "lat": 65.596867,
+          "lon": -23.997866
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "artwork_type": "sculpture",
+            "historic": "memorial",
+            "name": "Sálumessa breskra fiskimanna",
+            "name:en": "Monument to the British Fishermen",
+            "tourism": "artwork"
+          }
+        }
+      }
+    },
+    {
       "id": "l55",
       "title": {
         "en": "Hótel Selfoss"
