@@ -125,8 +125,12 @@ const roadsTsv = path.join(dir, "roads.tsv");
 if (fs.existsSync(roadsTsv)) {
   const strip = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const rowsOf = fs.readFileSync(roadsTsv, "utf8").trim().split("\n").slice(1).map(l => { const [ref, from, to] = l.split("\t"); return { ref, from, to }; });
-  // `way/<id>` rows: a street with no number, taken whole (the road to the fuel depot at Keflavík airport).
+  // `way/<id>` rows: a street with no number, taken whole (the road to the fuel depot at Keflavík airport); with
+  // `lat,lon` in `from` and `to`, only the part between the way's points nearest to them (Route 50, one 9 km way in
+  // OpenStreetMap, of which the game has the 1.5 km between 510 and 52).
   const namedWays = rowsOf.filter(s => /^way\/\d+$/.test(s.ref)).map(s => s.ref);
+  const cutWays = new Map(rowsOf.filter(s => /^way\/\d+$/.test(s.ref) && s.from && s.to)
+    .map(s => [s.ref, [s.from, s.to].map(v => v.split(",").map(Number).reverse())]));
   // `!way/<id>`: a way the game does not have, left out though its road number brings it in (Route 49 stops at its
   // shamrock interchange with 41; Miklabraut runs on into Reykjavík under the same number).
   const leftOut = new Set(rowsOf.filter(s => /^!way\/\d+$/.test(s.ref)).map(s => s.ref.slice("!way/".length)));
@@ -204,8 +208,16 @@ if (fs.existsSync(roadsTsv)) {
       const f = JSON.parse(line), id = f.properties["@id"];
       if (!namedWays.includes(`way/${id}`)) continue;
       got.add(`way/${id}`);
+      let coords = f.geometry.coordinates;
+      const cut = cutWays.get(`way/${id}`);
+      if (cut) {
+        const nearest = p => coords.reduce((best, q, i) => km(q, p) < km(coords[best], p) ? i : best, 0);
+        const [i, j] = cut.map(nearest).sort((a, b) => a - b);
+        coords = coords.slice(i, j + 1);
+        if (coords.length < 2) throw new Error(`roads.tsv: way/${id} cut between ${cut.map(c => c.slice().reverse().join(",")).join(" and ")} leaves nothing`);
+      }
       roadWays.set(id, { type: "Feature", properties: { ref: f.properties.ref ?? f.properties.name ?? "", way: String(id), ...kind(f.properties) },
-        geometry: { type: "LineString", coordinates: simplify(f.geometry.coordinates).map(p => p.map(round)) } });
+        geometry: { type: "LineString", coordinates: simplify(coords).map(p => p.map(round)) } });
     }
     const missing = namedWays.filter(w => !got.has(w));
     if (missing.length) throw new Error(`roads.tsv: ${missing.join(", ")} not in the extract`);
