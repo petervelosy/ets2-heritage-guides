@@ -2293,6 +2293,47 @@
       }
     },
     {
+      "id": "l48",
+      "title": {
+        "en": "Erró mural"
+      },
+      "subtitle": {
+        "en": "Ólafsvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 14501348813
+        },
+        "location": {
+          "lat": 64.896048,
+          "lon": -23.707085
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "artist:wikidata": "Q445946",
+            "artwork_type": "mural",
+            "tourism": "artwork"
+          }
+        }
+      }
+    },
+    {
       "id": "l49",
       "title": {
         "en": "Klif Community Center",
