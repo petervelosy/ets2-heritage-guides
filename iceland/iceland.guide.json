@@ -4116,6 +4116,48 @@
           "file": "File:ListasafnReykjavikur.JPG"
         }
       }
+    },
+    {
+      "id": "l87",
+      "title": {
+        "en": "Örfirisey Oil Terminal",
+        "is": "Örfirisey"
+      },
+      "subtitle": {
+        "en": "Örfirisey, near Reykjavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 1192537403
+        },
+        "location": {
+          "lat": 64.159964,
+          "lon": -21.941532
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "industrial": "petroleum_terminal",
+            "landuse": "industrial",
+            "utility": "oil"
+          }
+        }
+      }
     }
   ],
   "extensions": {
