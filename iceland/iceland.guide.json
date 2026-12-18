@@ -4988,6 +4988,46 @@
           "file": "File:Lighthouse on Sugandisey (Breiðafjörður) Iceland.JPG"
         }
       }
+    },
+    {
+      "id": "l103",
+      "title": {
+        "en": "Stykkishólmur sculpture"
+      },
+      "subtitle": {
+        "en": "Stykkishólmur, near Ólafsvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 9147035930
+        },
+        "location": {
+          "lat": 65.077697,
+          "lon": -22.726768
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "artwork_type": "sculpture",
+            "tourism": "artwork"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
