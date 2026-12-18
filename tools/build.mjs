@@ -330,11 +330,14 @@ const doc = {
   region: { ...config.region, bbox },
   tags: ["games"],
   stations,
+  // The game's roads, in a file of their own next to this one: they are most of the data, and this file stays small
+  // enough to edit on GitHub. GuideJSON's own `roads` field (spec/guidejson/SPEC.md, "Roads").
+  ...(roads ? { roads: "roads.geojson" } : {}),
   extensions: {
     ets2: {
       ...config.ets2,
-      // The game's roads, in a file of their own next to this one: they are most of the data, and this file stays
-      // small enough to edit on GitHub.
+      // The same, where the apps read it before `roads` was a field of its own. The apps on testers' phones read only
+      // this one: it goes once every app in use reads `roads`.
       ...(roads ? { roads: "roads.geojson" } : {}),
     },
   },

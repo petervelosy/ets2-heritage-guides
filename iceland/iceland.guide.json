@@ -4502,6 +4502,7 @@
       }
     }
   ],
+  "roads": "roads.geojson",
   "extensions": {
     "ets2": {
       "game": "Euro Truck Simulator 2",
