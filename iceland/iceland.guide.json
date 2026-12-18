@@ -1591,8 +1591,7 @@
     {
       "id": "l34",
       "title": {
-        "en": "Borgarnes sculpture",
-        "is": "Brákin"
+        "en": "Borgarnes sculpture"
       },
       "subtitle": {
         "en": "Borgarnes"
@@ -1601,23 +1600,13 @@
         "type": "osm",
         "osm": {
           "type": "node",
-          "id": 4652162827
+          "id": 14500565191
         },
         "location": {
-          "lat": 64.535593,
-          "lon": -21.922628
+          "lat": 64.558377,
+          "lon": -21.897144
         }
       },
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Minnismerki_um_%C3%9Eorger%C3%B0i_br%C3%A1k_-_4.jpg/960px-Minnismerki_um_%C3%9Eorger%C3%B0i_br%C3%A1k_-_4.jpg",
-          "credit": "ArniGael / Wikimedia Commons",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Minnismerki_um_%C3%9Eorger%C3%B0i_br%C3%A1k_-_4.jpg",
-          "width": 960,
-          "height": 721
-        }
-      ],
       "content": {
         "en": []
       },
@@ -1633,20 +1622,9 @@
       "extensions": {
         "osm": {
           "tags": {
-            "artist_name": "Bjarni Þór Bjarnason",
             "artwork_type": "sculpture",
-            "image": "https://en.wikipedia.org/wiki/File:Minnismerki_um_%C3%9Eorger%C3%B0i_br%C3%A1k_-_4.jpg",
-            "material": "concrete;metal",
-            "name": "Brákin",
-            "start_date": "1997",
-            "subject:wikidata": "Q97260129",
             "tourism": "artwork"
           }
-        },
-        "photo": {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Minnismerki_um_%C3%9Eorger%C3%B0i_br%C3%A1k_-_4.jpg/960px-Minnismerki_um_%C3%9Eorger%C3%B0i_br%C3%A1k_-_4.jpg",
-          "from": "osm:image",
-          "file": "File:Minnismerki um Þorgerði brák - 4.jpg"
         }
       }
     },
