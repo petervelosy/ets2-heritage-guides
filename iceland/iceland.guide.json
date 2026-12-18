@@ -4398,6 +4398,88 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l92",
+      "title": {
+        "en": "Sandkluftavatn"
+      },
+      "subtitle": {
+        "en": "Uxahryggir, near Þingvellir"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 30132199
+        },
+        "wikidata": "Q49309887",
+        "location": {
+          "lat": 64.333106,
+          "lon": -20.998561
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Sandkluftavatn",
+            "natural": "water",
+            "wikidata": "Q49309887"
+          }
+        }
+      }
+    },
+    {
+      "id": "l93",
+      "title": {
+        "en": "Litla-Brunnavatn"
+      },
+      "subtitle": {
+        "en": "Uxahryggir, near Þingvellir"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 13528695
+        },
+        "location": {
+          "lat": 64.435334,
+          "lon": -20.968096
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Litla-Brunnavatn",
+            "natural": "water"
+          }
+        }
+      }
     }
   ],
   "extensions": {
