@@ -4049,6 +4049,73 @@
           "file": "File:Icelandic Phallological Museum visitors.jpg"
         }
       }
+    },
+    {
+      "id": "l86",
+      "title": {
+        "en": "Reykjavík Art Museum",
+        "is": "Listasafn Reykjavíkur"
+      },
+      "subtitle": {
+        "en": "Reykjavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 688998258
+        },
+        "wikidata": "Q3358410",
+        "location": {
+          "lat": 64.149065,
+          "lon": -21.940444
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/ListasafnReykjavikur.JPG/960px-ListasafnReykjavikur.JPG",
+          "credit": "TommyBee / Wikimedia Commons",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:ListasafnReykjavikur.JPG",
+          "width": 960,
+          "height": 720
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "contact:phone": "+354 411 6400",
+            "fee": "yes",
+            "name": "Listasafn Reykjavíkur",
+            "name:en": "Reykjavik Art Museum",
+            "name:ru": "Музей искусств Рейкьявика",
+            "opening_hours": "Mo-We 10:00-17:00; Th 10:00-22:00; Fr-Su 10:00-17:00",
+            "tourism": "museum",
+            "website": "https://listasafnreykjavikur.is/",
+            "wheelchair": "yes",
+            "wikidata": "Q3358410",
+            "wikipedia": "en:Reykjavik Art Museum"
+          },
+          "top": 12
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/ListasafnReykjavikur.JPG/960px-ListasafnReykjavikur.JPG",
+          "from": "wikidata",
+          "file": "File:ListasafnReykjavikur.JPG"
+        }
+      }
     }
   ],
   "extensions": {
