@@ -4560,6 +4560,52 @@
           "file": "File:Bjarnafoss.JPG"
         }
       }
+    },
+    {
+      "id": "l96",
+      "title": {
+        "en": "Pakkhús Museum",
+        "is": "Pakkhús"
+      },
+      "subtitle": {
+        "en": "Ólafsvík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 236145110
+        },
+        "location": {
+          "lat": 64.896127,
+          "lon": -23.708648
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "building:levels": "3",
+            "name": "Pakkhús",
+            "roof:colour": "green",
+            "roof:shape": "gabled",
+            "tourism": "museum"
+          },
+          "top": 9
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
