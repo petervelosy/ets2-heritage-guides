@@ -47,7 +47,7 @@
     "zoom": 6,
     "bbox": [
       -24.01,
-      63.41,
+      63.4,
       -13.86,
       66.2
     ]
@@ -7119,6 +7119,67 @@
             "name": "Hjörleifshöfði",
             "natural": "rock"
           }
+        }
+      }
+    },
+    {
+      "id": "l144",
+      "title": {
+        "en": "Reynisdrangar"
+      },
+      "subtitle": {
+        "en": "Vík í Mýrdal"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 3288865
+        },
+        "wikidata": "Q7319590",
+        "location": {
+          "lat": 63.399347,
+          "lon": -19.031754
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Reynisdrangar_basalt_rocks.jpg/960px-Reynisdrangar_basalt_rocks.jpg",
+          "credit": "Jakub Fryš / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Reynisdrangar_basalt_rocks.jpg",
+          "width": 960,
+          "height": 636
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Reynisdrangar",
+            "name:en": "Reynisdrangar",
+            "name:zh": "黑色玄武岩沙灘;玄武岩小精靈",
+            "place": "islet",
+            "tourism": "attraction",
+            "wikidata": "Q7319590",
+            "wikipedia": "en:Reynisdrangar"
+          }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Reynisdrangar_basalt_rocks.jpg/960px-Reynisdrangar_basalt_rocks.jpg",
+          "from": "wikidata",
+          "file": "File:Reynisdrangar basalt rocks.jpg"
         }
       }
     }
