@@ -6458,6 +6458,76 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l131",
+      "title": {
+        "en": "Húsavík Whale Museum",
+        "is": "Hvalasafnið á Húsavík"
+      },
+      "subtitle": {
+        "en": "Húsavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 7777557011
+        },
+        "wikidata": "Q2543158",
+        "location": {
+          "lat": 66.046791,
+          "lon": -17.344713
+        }
+      },
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Husavikwhalemuseum.jpg",
+          "credit": "WhaleMuseum / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Husavikwhalemuseum.jpg",
+          "width": 960,
+          "height": 720
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "charge": "2650 ISK",
+            "email": "info@whalemuseum.is",
+            "fee": "yes",
+            "fee:conditional": "no @ age < 17",
+            "name": "Hvalasafnið á Húsavík",
+            "name:en": "The Húsavík Whale Museum",
+            "name:is": "Hvalasafnið á Húsavík",
+            "opening_hours": "May-Sep 09:00-18:00; Oct-Apr 10:00-16:00",
+            "phone": "+354 414 2800",
+            "tourism": "museum",
+            "website": "https://www.hvalasafn.is/",
+            "wheelchair": "limited",
+            "wikidata": "Q2543158",
+            "wikipedia": "is:Hvalasafnið á Húsavík"
+          },
+          "top": 6
+        },
+        "photo": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Husavikwhalemuseum.jpg",
+          "from": "wikidata",
+          "file": "File:Husavikwhalemuseum.jpg"
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
