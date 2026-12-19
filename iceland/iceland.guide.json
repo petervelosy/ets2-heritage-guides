@@ -7420,6 +7420,53 @@
           "file": "File:Vestmannaeyjar018.JPG"
         }
       }
+    },
+    {
+      "id": "l149",
+      "title": {
+        "en": "Laufey Welcome Center"
+      },
+      "subtitle": {
+        "en": "Seljaland"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 1305763231
+        },
+        "location": {
+          "lat": 63.621124,
+          "lon": -20.031945
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "facebook": "https://www.facebook.com/LaufeyWelcomeCenter",
+            "information": "office",
+            "name": "Laufey Welcome Center",
+            "opening_hours": "24/7",
+            "ref:HNITNUM": "10128322",
+            "tourism": "information",
+            "website": "https://www.laufey.org"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
