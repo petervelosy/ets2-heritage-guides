@@ -5473,6 +5473,70 @@
           }
         }
       }
+    },
+    {
+      "id": "l112",
+      "title": {
+        "en": "Súðavík Church",
+        "is": "Súðavíkurkirkja"
+      },
+      "subtitle": {
+        "en": "Súðavík, near Ísafjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 168897108
+        },
+        "wikidata": "Q16428630",
+        "location": {
+          "lat": 66.025192,
+          "lon": -22.990756
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/S%C3%BA%C3%B0av%C3%ADkurkirkja_2025_0968.jpg/960px-S%C3%BA%C3%B0av%C3%ADkurkirkja_2025_0968.jpg",
+          "credit": "Steinninn / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:S%C3%BA%C3%B0av%C3%ADkurkirkja_2025_0968.jpg",
+          "width": 960,
+          "height": 640
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "denomination": "lutheran",
+            "name": "Súðavíkurkirkja",
+            "ref:HNITNUM": "10045638",
+            "religion": "christian",
+            "wikidata": "Q16428630",
+            "wikipedia": "is:Súðavíkurkirkja"
+          },
+          "top": 10
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/S%C3%BA%C3%B0av%C3%ADkurkirkja_2025_0968.jpg/960px-S%C3%BA%C3%B0av%C3%ADkurkirkja_2025_0968.jpg",
+          "from": "wikidata",
+          "file": "File:Súðavíkurkirkja 2025 0968.jpg"
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
