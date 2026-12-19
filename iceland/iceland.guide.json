@@ -6276,6 +6276,69 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l128",
+      "title": {
+        "en": "Lake Mývatn",
+        "is": "Mývatn"
+      },
+      "subtitle": {
+        "en": "Reykjahlíð"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 191040
+        },
+        "wikidata": "Q212051",
+        "location": {
+          "lat": 65.600036,
+          "lon": -16.994648
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Myvatn-Skutustathagigar-26-2018-gje.jpg/960px-Myvatn-Skutustathagigar-26-2018-gje.jpg",
+          "credit": "Gerd Eichmann / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Myvatn-Skutustathagigar-26-2018-gje.jpg",
+          "width": 960,
+          "height": 470
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "ele": "277",
+            "name": "Mývatn",
+            "name:ru": "Миватн",
+            "name:zh": "米湖",
+            "natural": "water",
+            "water": "lake",
+            "wikidata": "Q212051",
+            "wikipedia": "is:Mývatn"
+          }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Myvatn-Skutustathagigar-26-2018-gje.jpg/960px-Myvatn-Skutustathagigar-26-2018-gje.jpg",
+          "from": "wikidata",
+          "file": "File:Myvatn-Skutustathagigar-26-2018-gje.jpg"
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
