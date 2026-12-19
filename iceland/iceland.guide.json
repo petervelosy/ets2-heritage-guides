@@ -6775,6 +6775,50 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l138",
+      "title": {
+        "en": "Blábjörg",
+        "is": "Blábjörg á Berufjarðarströnd"
+      },
+      "subtitle": {
+        "en": "Berufjörður, near Egilsstaðir"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 411196882
+        },
+        "location": {
+          "lat": 64.706688,
+          "lon": -14.31387
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "boundary": "protected_area",
+            "leisure": "nature_reserve",
+            "name": "Blábjörg á Berufjarðarströnd",
+            "protect_class": "3",
+            "tourism": "attraction"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
