@@ -1872,6 +1872,45 @@
       }
     },
     {
+      "id": "l40",
+      "title": {
+        "en": "PCC BakkiSilicon factory"
+      },
+      "subtitle": {
+        "en": "Bakki, near Húsavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 16268788
+        },
+        "location": {
+          "lat": 66.066759,
+          "lon": -17.345507
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "landuse": "industrial"
+          }
+        }
+      }
+    },
+    {
       "id": "l41",
       "title": {
         "en": "Ísafjörður Airport",

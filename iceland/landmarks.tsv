@@ -37,7 +37,7 @@ n	city	locality	name_en	name_local	osm
 37	Hólmavík		Hólmavík Airport	Hólmavíkurflugvöllur	way/564070202
 38	Húsavík		Húsavík Church	Húsavíkurkirkja	way/42998183
 39	Húsavík		Húsavík Swimming Pool	Sundlaug Húsavíkur	way/724295269
-40	Húsavík	Bakki	PCC BakkiSilicon factory		
+40	Húsavík	Bakki	PCC BakkiSilicon factory		relation/16268788
 41	Ísafjörður		Ísafjörður Airport	Ísafjarðarflugvöllur	way/563740076
 42	Ísafjörður		Ísafjörður Church	Ísafjarðarkirkja	way/549714299
 43	Ísafjörður		Westfjords Healthcare Institute	Sjúkrahúsið og heilsugæslan á Ísafirði	node/430860187
