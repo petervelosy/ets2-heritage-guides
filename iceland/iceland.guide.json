@@ -6339,6 +6339,47 @@
           "file": "File:Myvatn-Skutustathagigar-26-2018-gje.jpg"
         }
       }
+    },
+    {
+      "id": "l129",
+      "title": {
+        "en": "Blue pond at Bjarnarflag"
+      },
+      "subtitle": {
+        "en": "Bjarnarflag, near Reykjahlíð"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 74169850
+        },
+        "location": {
+          "lat": 65.640291,
+          "lon": -16.847946
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "covered": "no",
+            "natural": "water",
+            "water": "basin"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
