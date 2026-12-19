@@ -7040,6 +7040,47 @@
           "file": "File:Skaftafellsjökull 2010.jpg"
         }
       }
+    },
+    {
+      "id": "l142",
+      "title": {
+        "en": "Vestri-Fellsfjara"
+      },
+      "subtitle": {
+        "en": "Jökulsárlón, near Höfn"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 13563181
+        },
+        "location": {
+          "lat": 64.021468,
+          "lon": -16.247993
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Vestri-Fellsfjara",
+            "natural": "beach",
+            "surface": "sand"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
