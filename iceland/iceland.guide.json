@@ -1698,6 +1698,46 @@
       }
     },
     {
+      "id": "l36",
+      "title": {
+        "en": "Narwhal tusk sculpture"
+      },
+      "subtitle": {
+        "en": "Höfn"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 3687676330
+        },
+        "location": {
+          "lat": 64.252992,
+          "lon": -15.21432
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "artwork_type": "sculpture",
+            "tourism": "artwork"
+          }
+        }
+      }
+    },
+    {
       "id": "l37",
       "title": {
         "en": "Hólmavík Airport",
