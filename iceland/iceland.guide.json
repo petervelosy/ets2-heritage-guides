@@ -6610,6 +6610,86 @@
           }
         }
       }
+    },
+    {
+      "id": "l134",
+      "title": {
+        "en": "Múlafoss"
+      },
+      "subtitle": {
+        "en": "Fjarðarheiði, near Seyðisfjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 2961030227
+        },
+        "location": {
+          "lat": 65.230888,
+          "lon": -14.077588
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Múlafoss",
+            "waterway": "waterfall"
+          }
+        }
+      }
+    },
+    {
+      "id": "l135",
+      "title": {
+        "en": "Búðareyrarfoss"
+      },
+      "subtitle": {
+        "en": "Seyðisfjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 11878823098
+        },
+        "location": {
+          "lat": 65.262988,
+          "lon": -13.989984
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Búðareyrarfoss",
+            "waterway": "waterfall"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
