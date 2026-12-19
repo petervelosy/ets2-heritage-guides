@@ -6177,6 +6177,50 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l126",
+      "title": {
+        "en": "Akureyri Swimming Pool",
+        "is": "Sundlaug Akureyrar"
+      },
+      "subtitle": {
+        "en": "Akureyri"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 707096987
+        },
+        "location": {
+          "lat": 65.679075,
+          "lon": -18.098115
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "leisure": "sports_centre",
+            "name": "Sundlaug Akureyrar",
+            "opening_hours": "Mo-Fr 06:45-21:00; Sa-Su 09:00-19:00",
+            "outdoor": "yes",
+            "sport": "swimming"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
