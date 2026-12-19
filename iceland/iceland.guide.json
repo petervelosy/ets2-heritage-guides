@@ -5343,13 +5343,24 @@
         "type": "osm",
         "osm": {
           "type": "node",
-          "id": 796779210
+          "id": 4129293201
         },
+        "wikidata": "Q281535",
         "location": {
-          "lat": 65.732781,
-          "lon": -23.199248
+          "lat": 65.732511,
+          "lon": -23.198557
         }
       },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Cascada_Dynjandi%2C_Vestfir%C3%B0ir%2C_Islandia%2C_2014-08-14%2C_DD_148-150_HDR.JPG/960px-Cascada_Dynjandi%2C_Vestfir%C3%B0ir%2C_Islandia%2C_2014-08-14%2C_DD_148-150_HDR.JPG",
+          "credit": "Diego Delso / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cascada_Dynjandi,_Vestfir%C3%B0ir,_Islandia,_2014-08-14,_DD_148-150_HDR.JPG",
+          "width": 960,
+          "height": 1453
+        }
+      ],
       "content": {
         "en": []
       },
@@ -5365,10 +5376,18 @@
       "extensions": {
         "osm": {
           "tags": {
+            "alt_name": "Fjallfoss",
             "name": "Dynjandi",
+            "name:uk": "Діньянді",
             "waterway": "waterfall",
-            "wheelchair": "yes"
+            "wikidata": "Q281535",
+            "wikipedia": "is:Dynjandi"
           }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Cascada_Dynjandi%2C_Vestfir%C3%B0ir%2C_Islandia%2C_2014-08-14%2C_DD_148-150_HDR.JPG/960px-Cascada_Dynjandi%2C_Vestfir%C3%B0ir%2C_Islandia%2C_2014-08-14%2C_DD_148-150_HDR.JPG",
+          "from": "wikidata",
+          "file": "File:Cascada Dynjandi, Vestfirðir, Islandia, 2014-08-14, DD 148-150 HDR.JPG"
         }
       }
     }
