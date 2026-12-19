@@ -5390,6 +5390,46 @@
           "file": "File:Cascada Dynjandi, Vestfirðir, Islandia, 2014-08-14, DD 148-150 HDR.JPG"
         }
       }
+    },
+    {
+      "id": "l110",
+      "title": {
+        "en": "Engidalur"
+      },
+      "subtitle": {
+        "en": "Skutulsfjörður, near Ísafjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 1307993257
+        },
+        "location": {
+          "lat": 66.02313,
+          "lon": -23.175929
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Engidalur",
+            "natural": "valley"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
