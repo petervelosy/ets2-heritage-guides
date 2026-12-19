@@ -7081,6 +7081,46 @@
           }
         }
       }
+    },
+    {
+      "id": "l143",
+      "title": {
+        "en": "Hjörleifshöfði"
+      },
+      "subtitle": {
+        "en": "Mýrdalssandur, near Vík í Mýrdal"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 7356441
+        },
+        "location": {
+          "lat": 63.425098,
+          "lon": -18.755476
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Hjörleifshöfði",
+            "natural": "rock"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
