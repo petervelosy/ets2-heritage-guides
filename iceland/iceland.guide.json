@@ -7467,6 +7467,119 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l150",
+      "title": {
+        "en": "Þjóðveldisbærinn"
+      },
+      "subtitle": {
+        "en": "Þjórsárdalur, near Selfoss"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 2509441045
+        },
+        "location": {
+          "lat": 64.119987,
+          "lon": -19.820643
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "contact:email": "info@thjodveldisbaer.is",
+            "contact:phone": "+354 695 2330",
+            "fee": "yes",
+            "name": "Þjóðveldisbærinn",
+            "name:de": "Grassodenhäuser",
+            "opening_hours": "May 1-Oct 15: Mo-Su 10:00-17:30",
+            "tourism": "museum",
+            "website": "https://www.thjodveldisbaer.is/"
+          }
+        }
+      }
+    },
+    {
+      "id": "l151",
+      "title": {
+        "en": "Búrfell Power Station",
+        "is": "Búrfellsstöð"
+      },
+      "subtitle": {
+        "en": "Þjórsárdalur, near Selfoss"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 170669045
+        },
+        "wikidata": "Q1020268",
+        "location": {
+          "lat": 64.105313,
+          "lon": -19.833476
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Burfellsvirkjun_naermynd.jpg/960px-Burfellsvirkjun_naermynd.jpg",
+          "credit": "Hrafn Malmquist (me) / Wikimedia Commons",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Burfellsvirkjun_naermynd.jpg",
+          "width": 960,
+          "height": 720
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "industrial",
+            "name": "Búrfellsstöð",
+            "operator": "Landsvirkjun",
+            "plant:method": "run-of-the-river",
+            "plant:output:electricity": "270 MW",
+            "plant:source": "hydro",
+            "power": "plant",
+            "ref": "Búrfellsvirkjun",
+            "start_date": "1969",
+            "wikidata": "Q1020268",
+            "wikipedia": "de:Búrfell-Kraftwerk"
+          },
+          "top": 10
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Burfellsvirkjun_naermynd.jpg/960px-Burfellsvirkjun_naermynd.jpg",
+          "from": "wikidata",
+          "file": "File:Burfellsvirkjun naermynd.jpg"
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
