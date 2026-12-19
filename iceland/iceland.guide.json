@@ -48,7 +48,7 @@
     "bbox": [
       -24.01,
       63.41,
-      -13.88,
+      -13.86,
       66.2
     ]
   },
@@ -6728,6 +6728,51 @@
             "landuse": "industrial",
             "name": "Alcoa Fjarðaál"
           }
+        }
+      }
+    },
+    {
+      "id": "l137",
+      "title": {
+        "en": "Stöðvarfjörður Church",
+        "is": "Stöðvarfjarðarkirkja"
+      },
+      "subtitle": {
+        "en": "Stöðvarfjörður, near Egilsstaðir"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 213141925
+        },
+        "location": {
+          "lat": 64.83321,
+          "lon": -13.863812
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "name": "Stöðvarfjarðarkirkja",
+            "ref:HNITNUM": "10066812",
+            "religion": "christian"
+          },
+          "top": 10
         }
       }
     }
