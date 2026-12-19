@@ -5993,6 +5993,73 @@
           }
         }
       }
+    },
+    {
+      "id": "l123",
+      "title": {
+        "en": "Víðimýri Church",
+        "is": "Víðimýrarkirkja"
+      },
+      "subtitle": {
+        "en": "Varmahlíð, near Blönduós"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 298932401
+        },
+        "location": {
+          "lat": 65.538802,
+          "lon": -19.470411
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/V%C3%AD%C3%B0im%C3%BDrarkirkja_5.jpg/960px-V%C3%AD%C3%B0im%C3%BDrarkirkja_5.jpg",
+          "credit": "Villy Fink Isaksen / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:V%C3%AD%C3%B0im%C3%BDrarkirkja_5.jpg",
+          "width": 960,
+          "height": 640
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "denomination": "evangelical",
+            "description": "כנסיית דשא",
+            "fee": "yes",
+            "name": "Víðimýrarkirkja",
+            "opening_hours": "Jun-Aug Tu-Sa 12:00-18:00",
+            "ref:HNITNUM": "10006118",
+            "religion": "christian",
+            "short_name": "Víðimýri",
+            "wheelchair": "no",
+            "wikipedia": "da:Víðimýrarkirkja"
+          },
+          "top": 10
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/V%C3%AD%C3%B0im%C3%BDrarkirkja_5.jpg/960px-V%C3%AD%C3%B0im%C3%BDrarkirkja_5.jpg",
+          "from": "wikipedia:da",
+          "file": "File:Víðimýrarkirkja 5.jpg"
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
