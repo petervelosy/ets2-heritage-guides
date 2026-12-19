@@ -5430,6 +5430,49 @@
           }
         }
       }
+    },
+    {
+      "id": "l111",
+      "title": {
+        "en": "Eyri Cemetery",
+        "is": "Eyrarkirkjugarður"
+      },
+      "subtitle": {
+        "en": "Ísafjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 509902529
+        },
+        "location": {
+          "lat": 66.075597,
+          "lon": -23.1244
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "denomination": "lutheran",
+            "landuse": "cemetery",
+            "name": "Eyrarkirkjugarður",
+            "religion": "christian"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
