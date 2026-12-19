@@ -6907,6 +6907,139 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l140",
+      "title": {
+        "en": "Vatnajökull"
+      },
+      "subtitle": {
+        "en": "Höfn"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 406429
+        },
+        "wikidata": "Q179734",
+        "location": {
+          "lat": 64.309708,
+          "lon": -16.407753
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Island_Vatnaj%C3%B6kull_02.JPG/960px-Island_Vatnaj%C3%B6kull_02.JPG",
+          "credit": "Zairon / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Island_Vatnaj%C3%B6kull_02.JPG",
+          "width": 960,
+          "height": 721
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "complete": "no",
+            "glacier:type": "icecap",
+            "name": "Vatnajökull",
+            "name:fo": "Vatnajøkul",
+            "name:ru": "Ватнайёкюдль",
+            "natural": "glacier",
+            "old_name": "Klofajökull",
+            "wikidata": "Q179734",
+            "wikipedia": "is:Vatnajökull"
+          }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Island_Vatnaj%C3%B6kull_02.JPG/960px-Island_Vatnaj%C3%B6kull_02.JPG",
+          "from": "wikidata",
+          "file": "File:Island Vatnajökull 02.JPG"
+        }
+      }
+    },
+    {
+      "id": "l141",
+      "title": {
+        "en": "Vatnajökull National Park",
+        "is": "Vatnajökulsþjóðgarður"
+      },
+      "subtitle": {
+        "en": "Höfn"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 6149205
+        },
+        "wikidata": "Q1353292",
+        "location": {
+          "lat": 64.55636,
+          "lon": -16.708011
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Skaftafellsj%C3%B6kull_2010.jpg/960px-Skaftafellsj%C3%B6kull_2010.jpg",
+          "credit": "Justraveling.com / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Skaftafellsj%C3%B6kull_2010.jpg",
+          "width": 960,
+          "height": 640
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "boundary": "national_park",
+            "heritage": "1",
+            "heritage:operator": "whc",
+            "leisure": "nature_reserve",
+            "name": "Vatnajökulsþjóðgarður",
+            "name:de": "Vatnajökull-Nationalpark",
+            "name:en": "Vatnajökull National Park",
+            "name:it": "Parco nazionale del Vatnajökull",
+            "protect_class": "2",
+            "ref:whc": "1604",
+            "website": "https://www.vatnajokulsthjodgardur.is/",
+            "whc:criteria": "(viii)",
+            "whc:inscription_date": "2019",
+            "wikidata": "Q1353292",
+            "wikipedia": "en:Vatnajökull National Park"
+          }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Skaftafellsj%C3%B6kull_2010.jpg/960px-Skaftafellsj%C3%B6kull_2010.jpg",
+          "from": "wikidata",
+          "file": "File:Skaftafellsjökull 2010.jpg"
+        }
+      }
     }
   ],
   "roads": "roads.geojson",

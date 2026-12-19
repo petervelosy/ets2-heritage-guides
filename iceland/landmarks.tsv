@@ -135,3 +135,5 @@ n	city	locality	name_en	name_local	osm
 137	Egilsstaðir	Stöðvarfjörður	Stöðvarfjörður Church	Stöðvarfjarðarkirkja	way/213141925
 138	Egilsstaðir	Berufjörður	Blábjörg	Blábjörg á Berufjarðarströnd	way/411196882
 139	Höfn		Höfn Town Hall	Ráðhúsið	way/193117961
+140	Höfn		Vatnajökull	Vatnajökull	relation/406429
+141	Höfn		Vatnajökull National Park	Vatnajökulsþjóðgarður	relation/6149205
