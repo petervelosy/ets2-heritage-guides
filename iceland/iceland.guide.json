@@ -5672,6 +5672,47 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l116",
+      "title": {
+        "en": "Hólmavík Cemetery",
+        "is": "Hólmavíkurkirkjugarður"
+      },
+      "subtitle": {
+        "en": "Hólmavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 386061782
+        },
+        "location": {
+          "lat": 65.699247,
+          "lon": -21.694741
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "landuse": "cemetery",
+            "name": "Hólmavíkurkirkjugarður"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
