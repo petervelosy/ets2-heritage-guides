@@ -7291,6 +7291,69 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l147",
+      "title": {
+        "en": "Skógafoss"
+      },
+      "subtitle": {
+        "en": "Skógar, near Vík í Mýrdal"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 270937065
+        },
+        "wikidata": "Q1130718",
+        "location": {
+          "lat": 63.532104,
+          "lon": -19.511292
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Skogafoss-02-2018-gje.jpg/960px-Skogafoss-02-2018-gje.jpg",
+          "credit": "Gerd Eichmann / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Skogafoss-02-2018-gje.jpg",
+          "width": 960,
+          "height": 544
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "height": "60",
+            "name": "Skógafoss",
+            "name:en": "Skogafoss",
+            "name:ru": "Скоугафосс",
+            "name:uk": "Скоуґафосс",
+            "name:zh": "斯科加瀑布",
+            "waterway": "waterfall",
+            "wikidata": "Q1130718",
+            "wikipedia": "is:Skógafoss"
+          }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Skogafoss-02-2018-gje.jpg/960px-Skogafoss-02-2018-gje.jpg",
+          "from": "wikidata",
+          "file": "File:Skogafoss-02-2018-gje.jpg"
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
