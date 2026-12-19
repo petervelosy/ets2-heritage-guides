@@ -7704,6 +7704,68 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l155",
+      "title": {
+        "en": "Hekla"
+      },
+      "subtitle": {
+        "en": "Þjórsárdalur, near Selfoss"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 1799416472
+        },
+        "wikidata": "Q184975",
+        "location": {
+          "lat": 63.992701,
+          "lon": -19.665817
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2006-05-21-153901_Iceland_St%C3%B3rin%C3%BApur.jpg/960px-2006-05-21-153901_Iceland_St%C3%B3rin%C3%BApur.jpg",
+          "credit": "Hansueli Krapf / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2006-05-21-153901_Iceland_St%C3%B3rin%C3%BApur.jpg",
+          "width": 960,
+          "height": 720
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "ele": "1491",
+            "name": "Hekla",
+            "name:ru": "Гекла",
+            "natural": "volcano",
+            "volcano:status": "active",
+            "volcano:type": "stratovolcano",
+            "wikidata": "Q184975",
+            "wikipedia": "is:Hekla"
+          }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2006-05-21-153901_Iceland_St%C3%B3rin%C3%BApur.jpg/960px-2006-05-21-153901_Iceland_St%C3%B3rin%C3%BApur.jpg",
+          "from": "wikidata",
+          "file": "File:2006-05-21-153901 Iceland Stórinúpur.jpg"
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
