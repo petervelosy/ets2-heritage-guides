@@ -5757,6 +5757,204 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l118",
+      "title": {
+        "en": "Hrútey Nature Reserve",
+        "is": "Hrútey í Blöndu"
+      },
+      "subtitle": {
+        "en": "Blönduós"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 17896936
+        },
+        "wikidata": "Q97260271",
+        "location": {
+          "lat": 65.657372,
+          "lon": -20.269441
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Hr%C3%BAtey_%280878%29.jpg/960px-Hr%C3%BAtey_%280878%29.jpg",
+          "credit": "Steinninn / Wikimedia Commons",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Hr%C3%BAtey_(0878).jpg",
+          "width": 960,
+          "height": 640
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "boundary": "protected_area",
+            "leisure": "nature_reserve",
+            "name": "Hrútey í Blöndu",
+            "protect_class": "5",
+            "wikidata": "Q97260271",
+            "wikipedia": "is:Hrútey"
+          }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Hr%C3%BAtey_%280878%29.jpg/960px-Hr%C3%BAtey_%280878%29.jpg",
+          "from": "wikidata",
+          "file": "File:Hrútey (0878).jpg"
+        }
+      }
+    },
+    {
+      "id": "l119",
+      "title": {
+        "en": "Blönduós Campsite",
+        "is": "Tjaldsvæðið á Blönduósi"
+      },
+      "subtitle": {
+        "en": "Blönduós"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 485347177
+        },
+        "location": {
+          "lat": 65.659069,
+          "lon": -20.275366
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "caravans": "yes",
+            "drinking_water": "yes",
+            "email": "gladheimar@simnet.is",
+            "fee": "yes",
+            "internet_access": "wlan",
+            "internet_access:fee": "no",
+            "name": "Blönduós",
+            "phone": "+354 690 3130;+354 820 1300",
+            "power_supply": "yes",
+            "reservation:website": "https://parka.is/blonduos/?#reservation#reservation",
+            "shower": "yes",
+            "tents": "yes",
+            "tourism": "camp_site",
+            "website": "https://www.gladheimar.is/"
+          }
+        }
+      }
+    },
+    {
+      "id": "l120",
+      "title": {
+        "en": "Blönduskóli (school)",
+        "is": "Blönduskóli"
+      },
+      "subtitle": {
+        "en": "Blönduós"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 785717164
+        },
+        "location": {
+          "lat": 65.659074,
+          "lon": -20.282052
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "school",
+            "name": "Blönduskóli"
+          }
+        }
+      }
+    },
+    {
+      "id": "l121",
+      "title": {
+        "en": "Húnabyggð Town Hall"
+      },
+      "subtitle": {
+        "en": "Blönduós"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 197268786
+        },
+        "location": {
+          "lat": 65.657026,
+          "lon": -20.284591
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "name": "Húnabyggð town hall",
+            "name:en": "Húnabyggð town hall",
+            "ref:HNITNUM": "10003020"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
