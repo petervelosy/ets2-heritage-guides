@@ -5713,6 +5713,50 @@
           }
         }
       }
+    },
+    {
+      "id": "l117",
+      "title": {
+        "en": "Prestbakki Church",
+        "is": "Prestsbakkakirkja"
+      },
+      "subtitle": {
+        "en": "Hrútafjörður, near Hólmavík"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 314486930
+        },
+        "location": {
+          "lat": 65.315151,
+          "lon": -21.192919
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "name": "Prestsbakkakirkja",
+            "religion": "christian"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
