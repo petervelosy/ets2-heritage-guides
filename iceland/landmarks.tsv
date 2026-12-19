@@ -63,8 +63,8 @@ n	city	locality	name_en	name_local	osm
 64	Vík í Mýrdal		Víkurfjara black sand beach	Víkurfjara	relation/17808179
 65	Þingvellir		Þingvellir National Park	Þjóðgarðurinn á Þingvöllum	relation/14737456
 66	Haukadalur		Strokkur Geyser	Strokkur	node/270943513
-67	Haukadalur		Gullfoss Waterfall	Gullfoss	node/2051929076
-68	Seljaland		Seljalandsfoss Waterfall	Seljalandsfoss	node/2427040668
+67	Haukadalur		Gullfoss	Gullfoss	node/2051929076
+68	Seljaland		Seljalandsfoss	Seljalandsfoss	node/2427040668
 69	Breiðamerkursandur		Jökulsárlón	Jökulsárlón	relation/9044202
 70	Bárðardalur		Goðafoss	Goðafoss	node/5227736663
 71	Jökuldalur		Stuðlagil	Stuðlagil	node/4356487496
@@ -143,3 +143,4 @@ n	city	locality	name_en	name_local	osm
 145	Vík í Mýrdal		Dyrhólaey	Dyrhólaey	node/4380957990
 146	Vík í Mýrdal	Mýrdalur	Skeiðflöt Church	Skeiðflatarkirkja	way/506132496
 147	Vík í Mýrdal	Skógar	Skógafoss	Skógafoss	node/270937065
+148	Seljaland		Westman Islands	Vestmannaeyjar	relation/3342236

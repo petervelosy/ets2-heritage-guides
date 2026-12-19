@@ -3225,8 +3225,7 @@
     {
       "id": "l67",
       "title": {
-        "en": "Gullfoss Waterfall",
-        "is": "Gullfoss"
+        "en": "Gullfoss"
       },
       "subtitle": {
         "en": "Haukadalur"
@@ -3291,8 +3290,7 @@
     {
       "id": "l68",
       "title": {
-        "en": "Seljalandsfoss Waterfall",
-        "is": "Seljalandsfoss"
+        "en": "Seljalandsfoss"
       },
       "subtitle": {
         "en": "Seljaland"
@@ -7352,6 +7350,74 @@
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Skogafoss-02-2018-gje.jpg/960px-Skogafoss-02-2018-gje.jpg",
           "from": "wikidata",
           "file": "File:Skogafoss-02-2018-gje.jpg"
+        }
+      }
+    },
+    {
+      "id": "l148",
+      "title": {
+        "en": "Westman Islands",
+        "is": "Vestmannaeyjar"
+      },
+      "subtitle": {
+        "en": "Seljaland"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 3342236
+        },
+        "wikidata": "Q187251",
+        "location": {
+          "lat": 63.414059,
+          "lon": -20.331791
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Vestmannaeyjar018.JPG/960px-Vestmannaeyjar018.JPG",
+          "credit": "Hansueli Krapf / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Vestmannaeyjar018.JPG",
+          "width": 960,
+          "height": 720
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Vestmannaeyjar",
+            "name:de": "Westmännerinseln",
+            "name:en": "Westman Islands",
+            "name:es": "Islas Vestman",
+            "name:fr": "Îles Vestmann",
+            "name:is": "Vestmannaeyjar",
+            "name:lt": "Vestmanaejaras",
+            "name:ru": "Вестманнаэйяр",
+            "name:sv": "Västmannaöarna",
+            "name:th": "แวสต์มานาเอย์ยาร์",
+            "place": "archipelago",
+            "wikidata": "Q187251",
+            "wikipedia": "is:Vestmannaeyjar"
+          }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Vestmannaeyjar018.JPG/960px-Vestmannaeyjar018.JPG",
+          "from": "wikidata",
+          "file": "File:Vestmannaeyjar018.JPG"
         }
       }
     }
