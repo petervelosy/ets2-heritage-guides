@@ -6380,6 +6380,50 @@
           }
         }
       }
+    },
+    {
+      "id": "l130",
+      "title": {
+        "en": "Hotel Reykjahlíð",
+        "is": "Hótel Reykjahlíð"
+      },
+      "subtitle": {
+        "en": "Reykjahlíð"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 250160848
+        },
+        "location": {
+          "lat": 65.642427,
+          "lon": -16.913512
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "name": "Hotel Reykjahlíð",
+            "ref:HNITNUM": "10077978",
+            "tourism": "hotel"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
