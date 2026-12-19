@@ -65,9 +65,9 @@ n	city	locality	name_en	name_local	osm
 66	Haukadalur		Strokkur Geyser	Strokkur	node/270943513
 67	Haukadalur		Gullfoss Waterfall	Gullfoss	node/2051929076
 68	Seljaland		Seljalandsfoss Waterfall	Seljalandsfoss	node/2427040668
-69	Breiðamerkursandur		Jökulsárlón Glacier Lagoon	Jökulsárlón	relation/9044202
+69	Breiðamerkursandur		Jökulsárlón	Jökulsárlón	relation/9044202
 70	Bárðardalur		Goðafoss	Goðafoss	node/5227736663
-71	Jökuldalur		Stuðlagil Canyon	Stuðlagil	node/4356487496
+71	Jökuldalur		Stuðlagil	Stuðlagil	node/4356487496
 73	Keflavík	Keflavík Airport	Keflavík Airport fuel storage facility		way/416172781
 74	Njarðvík		Njarðvík Harbour	Njarðvíkurhöfn	relation/19845279
 75	Grindavík		Blue Lagoon	Bláa lónið	relation/6402507
@@ -76,14 +76,14 @@ n	city	locality	name_en	name_local	osm
 78	Ólafsvík	Grundarfjörður	Kirkjufell	Kirkjufell	node/311763129
 79	Blönduós	Varmahlíð	Stephan G. Stephansson Memorial	Stephan G. Stephansson	node/8200341317
 80	Reykjahlíð		Hverir	Hverir	node/3281788218
-81	Egilsstaðir	Stöðvarfjörður	Stöðvarfjörður Fjord	Stöðvarfjörður	relation/8357167
+81	Egilsstaðir	Stöðvarfjörður	Stöðvarfjörður	Stöðvarfjörður	relation/8357167
 82	Seyðisfjörður		Blue Church (Seyðisfjarðarkirkja)	Seyðisfjarðarkirkja	way/197586739
 83	Borgarnes		Borgarfjörður Bridge	Borgarfjarðarbrú	way/1117593731
 84	Reykjavík		Government House	Stjórnarráðið	way/61941999
 85	Reykjavík		Icelandic Phallological Museum	Hið Íslenzka Reðasafn	node/1511563888
 86	Reykjavík		Reykjavík Art Museum	Listasafn Reykjavíkur	node/688998258
 87	Reykjavík	Örfirisey	Örfirisey Oil Terminal	Örfirisey	way/1192537403
-88	Þingvellir		Lake Þingvallavatn	Þingvallavatn	relation/37637
+88	Þingvellir		Þingvallavatn	Þingvallavatn	relation/37637
 89	Þingvellir		Þingvellir	Þingvellir	node/316032856
 90	Þingvellir		Þingvellir Church	Þingvallakirkja	way/169907367
 91	Þingvellir		Þingvallabær	Þingvallabær	way/169907361
@@ -123,6 +123,6 @@ n	city	locality	name_en	name_local	osm
 125	Blönduós	Varmahlíð	Glaumbær Church	Glaumbæjarkirkja	way/431230433
 126	Akureyri		Akureyri Swimming Pool	Sundlaug Akureyrar	way/707096987
 127	Reykjahlíð	Bjarnarflag	Bjarnarflag Geothermal Station	Bjarnarflagsvirkjun	node/4959523731
-128	Reykjahlíð		Lake Mývatn	Mývatn	relation/191040
+128	Reykjahlíð		Mývatn	Mývatn	relation/191040
 129	Reykjahlíð	Bjarnarflag	Blue pond at Bjarnarflag		way/74169850
 130	Reykjahlíð		Hotel Reykjahlíð	Hótel Reykjahlíð	way/250160848
