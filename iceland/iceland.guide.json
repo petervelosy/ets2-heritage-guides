@@ -7246,6 +7246,51 @@
           "file": "File:Hjorleifshofdi. Berg och klippor pa Islands sydkust.jpg"
         }
       }
+    },
+    {
+      "id": "l146",
+      "title": {
+        "en": "Skeiðflöt Church",
+        "is": "Skeiðflatarkirkja"
+      },
+      "subtitle": {
+        "en": "Mýrdalur, near Vík í Mýrdal"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 506132496
+        },
+        "location": {
+          "lat": 63.433708,
+          "lon": -19.181093
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "name": "Skeiðflatarkirkja",
+            "ref:HNITNUM": "10062735",
+            "religion": "christian"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
