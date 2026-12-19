@@ -4,14 +4,18 @@ GuideJSON guides to the real-world landmarks that Euro Truck Simulator 2 recreat
 
 | Country | Guide | Open on the map |
 |---|---|---|
-| Romania (Road to the Black Sea) | [romania/romania.guide.json](romania/romania.guide.json) | [basilicalheritage.com/map?guide=…/romania.guide.json](https://basilicalheritage.com/map?guide=https://raw.githubusercontent.com/petervelosy/ets2-heritage-guides/main/romania/romania.guide.json) |
-| Iceland | [iceland/iceland.guide.json](iceland/iceland.guide.json) | [basilicalheritage.com/map?guide=…/iceland.guide.json](https://basilicalheritage.com/map?guide=https://raw.githubusercontent.com/petervelosy/ets2-heritage-guides/main/iceland/iceland.guide.json) |
+| Romania (Road to the Black Sea) | [romania/romania.guide.json](romania/romania.guide.json) | [basilicalheritage.com/guides/ets2/romania](https://basilicalheritage.com/guides/ets2/romania) |
+| Iceland | [iceland/iceland.guide.json](iceland/iceland.guide.json) | [basilicalheritage.com/guides/ets2/iceland](https://basilicalheritage.com/guides/ets2/iceland) |
 
 On a phone with Basilical Heritage installed, the link opens the app. Elsewhere it opens the web map.
 
+The guides are published on basilicalheritage.com, each in a folder with the files it names, for example `https://basilicalheritage.com/guides/ets2/iceland/iceland.guide.json` and its `roads.geojson`. Another GuideJSON viewer can read them from there.
+
 ## Editing on GitHub
 
-Open a guide file, press the pencil, change it and commit. The link above shows the change within a few minutes, because GitHub caches raw files for about five minutes. To try a branch before merging it, replace `main` in the link with the branch's name.
+Open a guide file, press the pencil, change it and commit. A change reaches the links above once the guide is published again: from a clone of the app's repository, `deploy/publish-guides.sh iceland` (see its `deploy/README.md`, "The ETS2 guides"). The site then shows it within five minutes.
+
+To try a change before publishing it, open the guide from GitHub: `https://basilicalheritage.com/map?guide=https://raw.githubusercontent.com/petervelosy/ets2-heritage-guides/<branch or commit>/iceland/iceland.guide.json`. GitHub caches raw files for about five minutes, so a commit hash shows a change at once where a branch's name may not.
 
 What you can change by hand:
 - a landmark's `title`, `subtitle` and `content` (text in paragraphs, by language);
