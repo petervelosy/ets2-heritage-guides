@@ -6690,6 +6690,46 @@
           }
         }
       }
+    },
+    {
+      "id": "l136",
+      "title": {
+        "en": "Alcoa Fjarðaál"
+      },
+      "subtitle": {
+        "en": "Reyðarfjörður, near Egilsstaðir"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "relation",
+          "id": 12040013
+        },
+        "location": {
+          "lat": 65.029058,
+          "lon": -14.117629
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "landuse": "industrial",
+            "name": "Alcoa Fjarðaál"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
