@@ -5537,6 +5537,49 @@
           "file": "File:Súðavíkurkirkja 2025 0968.jpg"
         }
       }
+    },
+    {
+      "id": "l113",
+      "title": {
+        "en": "Memorial to Álftafjörður Fishermen Lost at Sea",
+        "is": "Minnismerki um Álftfirðinga sem hvíla í votri gröf"
+      },
+      "subtitle": {
+        "en": "Súðavík, near Ísafjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 6611904588
+        },
+        "location": {
+          "lat": 66.025471,
+          "lon": -22.990546
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "historic": "memorial",
+            "name": "Minnismerki um Álftfirðinga sem hvíla í votri gröf",
+            "name:en": "Memorial of Fishermen from Alftafjördur Lost at Sea",
+            "website": "https://www.facebook.com/p/Minnisvar%C3%B0i-um-drukkna%C3%B0a-sj%C3%B3menn-fr%C3%A1-S%C3%BA%C3%B0av%C3%ADk-100054369018138/"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
