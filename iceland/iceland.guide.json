@@ -6221,6 +6221,61 @@
           }
         }
       }
+    },
+    {
+      "id": "l127",
+      "title": {
+        "en": "Bjarnarflag Geothermal Station",
+        "is": "Bjarnarflagsvirkjun"
+      },
+      "subtitle": {
+        "en": "Bjarnarflag, near Reykjahlíð"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 4959523731
+        },
+        "location": {
+          "lat": 65.643356,
+          "lon": -16.846233
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Bjarnarflag-pjt.jpg/960px-Bjarnarflag-pjt.jpg",
+          "credit": "Pjt56 / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Bjarnarflag-pjt.jpg",
+          "width": 960,
+          "height": 636
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "generator:output:electricity": "5 MW",
+            "generator:source": "geothermal",
+            "generator:type": "steam_turbine",
+            "operator": "Landsvirkjun",
+            "power": "generator"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
