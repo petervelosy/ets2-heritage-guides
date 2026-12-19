@@ -5954,6 +5954,45 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l122",
+      "title": {
+        "en": "Quarry"
+      },
+      "subtitle": {
+        "en": "Blönduós"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 1276597658
+        },
+        "location": {
+          "lat": 65.651339,
+          "lon": -20.266981
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "landuse": "quarry"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
