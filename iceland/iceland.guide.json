@@ -6060,6 +6060,123 @@
           "file": "File:Víðimýrarkirkja 5.jpg"
         }
       }
+    },
+    {
+      "id": "l124",
+      "title": {
+        "en": "Glaumbær Turf Farm Museum",
+        "is": "Glaumbær"
+      },
+      "subtitle": {
+        "en": "Varmahlíð, near Blönduós"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 431230441
+        },
+        "wikidata": "Q1530105",
+        "location": {
+          "lat": 65.610987,
+          "lon": -19.50469
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Glaumbaer-50-Museum-Kirche-2018-gje.jpg/960px-Glaumbaer-50-Museum-Kirche-2018-gje.jpg",
+          "credit": "Gerd Eichmann / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Glaumbaer-50-Museum-Kirche-2018-gje.jpg",
+          "width": 960,
+          "height": 305
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "charge": "2200 ISK",
+            "email": "byggdasafn@skagafjordur.is",
+            "fee": "yes",
+            "museum": "local",
+            "name": "Glaumbær",
+            "name:ru": "Глаумбаер",
+            "opening_hours": "Oct 21-Mar 31 \"Appointment\"; Apr 01-May 19,Sep 21-Oct 20 Mo-Fr 10:00-16:00; May 20-Sep 20 10:00-18:00; PH \"Like normal day\"",
+            "phone": "+354 453 6173",
+            "start_date": "1952-06-15",
+            "tourism": "museum",
+            "website": "https://www.glaumbaer.is/",
+            "wheelchair": "no",
+            "wikidata": "Q1530105",
+            "wikipedia": "is:Byggðasafn Skagfirðinga"
+          },
+          "top": 10
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Glaumbaer-50-Museum-Kirche-2018-gje.jpg/960px-Glaumbaer-50-Museum-Kirche-2018-gje.jpg",
+          "from": "wikidata",
+          "file": "File:Glaumbaer-50-Museum-Kirche-2018-gje.jpg"
+        }
+      }
+    },
+    {
+      "id": "l125",
+      "title": {
+        "en": "Glaumbær Church",
+        "is": "Glaumbæjarkirkja"
+      },
+      "subtitle": {
+        "en": "Varmahlíð, near Blönduós"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 431230433
+        },
+        "location": {
+          "lat": 65.611315,
+          "lon": -19.504786
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "historic": "church",
+            "name": "Glaumbæjarkirkja",
+            "ref:HNITNUM": "10050662",
+            "religion": "christian"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
