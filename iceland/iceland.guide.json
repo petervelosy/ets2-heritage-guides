@@ -34,7 +34,7 @@
     }
   ],
   "created": "2026-12-17",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "region": {
     "name": {
       "en": "Iceland"
@@ -5283,6 +5283,91 @@
             "historic": "memorial",
             "inscription": "Þetta minnismerki\ner reist\ntil heiðurs öllum þeim\nsem eiga og hafa átt leið\num fjörðinn okkar\nog dregið björg í bú\n- Sjómannadagsráð Patreksfjarðar\n\nÞeir, sem hurfu\ní djúpin,\nhvíla ekki þar,\nbrjóstum\nástvina sinna.\n- Jón úr Vör",
             "name": "Sjòmannadagruinn 1995"
+          }
+        }
+      }
+    },
+    {
+      "id": "l108",
+      "title": {
+        "en": "Flókalundur Hotel",
+        "is": "Hótel Flókalundur"
+      },
+      "subtitle": {
+        "en": "Vatnsfjörður, near Patreksfjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 374487267
+        },
+        "location": {
+          "lat": 65.57634,
+          "lon": -23.168506
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "yes",
+            "name": "Flókalundur",
+            "ref:HNITNUM": "10005484",
+            "tourism": "hotel"
+          },
+          "top": 10
+        }
+      }
+    },
+    {
+      "id": "l109",
+      "title": {
+        "en": "Dynjandi"
+      },
+      "subtitle": {
+        "en": "Arnarfjörður, near Ísafjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 796779210
+        },
+        "location": {
+          "lat": 65.732781,
+          "lon": -23.199248
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Dynjandi",
+            "waterway": "waterfall",
+            "wheelchair": "yes"
           }
         }
       }
