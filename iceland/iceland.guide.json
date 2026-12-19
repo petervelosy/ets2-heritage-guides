@@ -7182,6 +7182,70 @@
           "file": "File:Reynisdrangar basalt rocks.jpg"
         }
       }
+    },
+    {
+      "id": "l145",
+      "title": {
+        "en": "Dyrhólaey"
+      },
+      "subtitle": {
+        "en": "Vík í Mýrdal"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 4380957990
+        },
+        "wikidata": "Q968999",
+        "location": {
+          "lat": 63.398833,
+          "lon": -19.126631
+        }
+      },
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hjorleifshofdi._Berg_och_klippor_pa_Islands_sydkust.jpg/960px-Hjorleifshofdi._Berg_och_klippor_pa_Islands_sydkust.jpg",
+          "credit": "Helgi Thorsteinsson / Wikimedia Commons",
+          "license": "CC BY 2.5 dk",
+          "source": "https://commons.wikimedia.org/wiki/File:Hjorleifshofdi._Berg_och_klippor_pa_Islands_sydkust.jpg",
+          "width": 960,
+          "height": 720
+        }
+      ],
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Dyrhólaey",
+            "name:es": "Acantilados",
+            "name:ru": "Дирхоулаэй",
+            "name:zh-Hans": "迪霍拉里",
+            "natural": "arch",
+            "tourism": "attraction",
+            "website": "https://www.south.is/en/moya/toy/index/place/dyrholaey",
+            "wheelchair": "limited",
+            "wikidata": "Q968999",
+            "wikipedia": "de:Dyrhólaey"
+          }
+        },
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hjorleifshofdi._Berg_och_klippor_pa_Islands_sydkust.jpg/960px-Hjorleifshofdi._Berg_och_klippor_pa_Islands_sydkust.jpg",
+          "from": "wikidata",
+          "file": "File:Hjorleifshofdi. Berg och klippor pa Islands sydkust.jpg"
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
