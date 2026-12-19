@@ -7662,6 +7662,48 @@
           "top": 3
         }
       }
+    },
+    {
+      "id": "l154",
+      "title": {
+        "en": "Hótel Geysir"
+      },
+      "subtitle": {
+        "en": "Haukadalur"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 194193817
+        },
+        "location": {
+          "lat": 64.309984,
+          "lon": -20.299745
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "building": "hotel",
+            "name": "Hótel Geysir",
+            "tourism": "hotel"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
