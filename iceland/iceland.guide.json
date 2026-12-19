@@ -5580,6 +5580,53 @@
           }
         }
       }
+    },
+    {
+      "id": "l114",
+      "title": {
+        "en": "Arctic Fox Centre",
+        "is": "Melrakkasetur Íslands"
+      },
+      "subtitle": {
+        "en": "Súðavík, near Ísafjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 6820443458
+        },
+        "location": {
+          "lat": 66.030402,
+          "lon": -22.991375
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "email": "Melrakki@melrakki.is",
+            "name": "Melrakkasetur Íslands",
+            "name:en": "Arctic Fox Centre",
+            "opening_hours": "Mo-Su 09:00-16:00",
+            "phone": "+354 456 4922",
+            "tourism": "museum",
+            "website": "https://www.melrakki.is/"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
