@@ -6859,6 +6859,54 @@
           }
         }
       }
+    },
+    {
+      "id": "l139",
+      "title": {
+        "en": "Höfn Town Hall",
+        "is": "Ráðhúsið"
+      },
+      "subtitle": {
+        "en": "Höfn"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 193117961
+        },
+        "wikidata": "Q55809503",
+        "location": {
+          "lat": 64.25314,
+          "lon": -15.21159
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "townhall",
+            "building": "yes",
+            "contact:phone": "+354 470 8000",
+            "name": "Ráðhúsið",
+            "ref:HNITNUM": "10064319",
+            "website": "https://www.hornafjordur.is/",
+            "wikidata": "Q55809503"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
