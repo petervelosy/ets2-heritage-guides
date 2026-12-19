@@ -6528,6 +6528,88 @@
           "file": "File:Husavikwhalemuseum.jpg"
         }
       }
+    },
+    {
+      "id": "l132",
+      "title": {
+        "en": "Heiðarvatn"
+      },
+      "subtitle": {
+        "en": "Fjarðarheiði, near Seyðisfjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 561858967
+        },
+        "location": {
+          "lat": 65.25007,
+          "lon": -14.183132
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Heiðarvatn",
+            "natural": "water",
+            "water": "reservoir"
+          }
+        }
+      }
+    },
+    {
+      "id": "l133",
+      "title": {
+        "en": "Monument to Þorbjörn Arnoddsson"
+      },
+      "subtitle": {
+        "en": "Fjarðarheiði, near Seyðisfjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "node",
+          "id": 5739413125
+        },
+        "location": {
+          "lat": 65.230848,
+          "lon": -14.079499
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "historic": "monument",
+            "inscription": "This memorial was erected by the people of Seyðisfjörður to remember the great traveller Þorbjörn Arnoddsson. He was a pioneer of winter travel over Fjarðarheiði mountain pass. Born 13.3.1897. Dead 31.8.1976.",
+            "name": "Monument to Þorbjörn Arnoddsson"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
