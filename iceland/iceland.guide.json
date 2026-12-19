@@ -7580,6 +7580,46 @@
           "file": "File:Burfellsvirkjun naermynd.jpg"
         }
       }
+    },
+    {
+      "id": "l152",
+      "title": {
+        "en": "Dagmálatjörn"
+      },
+      "subtitle": {
+        "en": "Haukadalur"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 1203871853
+        },
+        "location": {
+          "lat": 64.26868,
+          "lon": -20.338989
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "name": "Dagmálatjörn",
+            "natural": "water"
+          }
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
