@@ -5627,6 +5627,51 @@
           "top": 10
         }
       }
+    },
+    {
+      "id": "l115",
+      "title": {
+        "en": "Eyri Church",
+        "is": "Eyrarkirkja"
+      },
+      "subtitle": {
+        "en": "Álftafjörður, near Ísafjörður"
+      },
+      "anchor": {
+        "type": "osm",
+        "osm": {
+          "type": "way",
+          "id": 281165089
+        },
+        "location": {
+          "lat": 66.00862,
+          "lon": -22.924007
+        }
+      },
+      "content": {
+        "en": []
+      },
+      "sources": [
+        {
+          "id": "wiki",
+          "title": "Euro Truck Simulator 2 - Iceland",
+          "url": "https://truck-simulator.fandom.com/wiki/Euro_Truck_Simulator_2_-_Iceland",
+          "publisher": "Truck Simulator Wiki",
+          "license": "CC-BY-SA-3.0"
+        }
+      ],
+      "extensions": {
+        "osm": {
+          "tags": {
+            "amenity": "place_of_worship",
+            "building": "church",
+            "name": "Eyrarkirkja",
+            "ref:HNITNUM": "10006161",
+            "religion": "christian"
+          },
+          "top": 10
+        }
+      }
     }
   ],
   "roads": "roads.geojson",
